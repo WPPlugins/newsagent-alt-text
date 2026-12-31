@@ -1,0 +1,920 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: newsagent-alt-text\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Parts of this page"
+msgstr "Части этой страницы"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Go"
+msgstr "Перейти"
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Dictate"
+msgstr "Надиктовать"
+
+msgid "Stop dictating"
+msgstr "Остановить диктовку"
+
+msgid "Listening"
+msgstr "Слушаю"
+
+msgid "Speak: the words appear in the field. Press again to stop."
+msgstr "Говорите: слова появляются в поле. Чтобы остановить, нажмите ещё раз."
+
+msgid "The browser turns the voice into text; Chrome, for example, sends the sound to Google. The plugin does not get the sound."
+msgstr "Голос в текст превращает браузер: например, Chrome отправляет звук в Google. Плагин звук не получает."
+
+msgid "Clear the field"
+msgstr "Очистить поле"
+
+msgid "The field is empty."
+msgstr "Поле пустое."
+
+msgid "Bring the text back"
+msgstr "Вернуть текст"
+
+msgid "Bring back the first request"
+msgstr "Вернуть начальный запрос"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Saving…"
+msgstr "Сохранение…"
+
+msgid "Saved"
+msgstr "Сохранено"
+
+msgid "Saved. What you wrote after that is not saved yet."
+msgstr "Сохранено. То, что вы написали после этого, ещё не сохранено."
+
+msgid "Not saved. Your text is still here, try again."
+msgstr "Не сохранено. Ваш текст остался здесь, попробуйте ещё раз."
+
+msgid "This text is not saved yet."
+msgstr "Этот текст ещё не сохранён."
+
+msgid "The field is full. The words after this did not fit in."
+msgstr "Поле заполнено. Слова, сказанные дальше, в него не поместились."
+
+msgid "The browser does not let this page use the microphone. Allow it next to the address of the page and press again."
+msgstr "Браузер не разрешает этой странице пользоваться микрофоном. Разрешите доступ к нему рядом с адресом страницы и нажмите ещё раз."
+
+msgid "The browser could not turn the voice into text."
+msgstr "Браузер не смог превратить голос в текст."
+
+msgid "This browser cannot turn the voice into text."
+msgstr "Этот браузер не умеет превращать голос в текст."
+
+msgid "In Windows, click in the field, press Win + H and speak."
+msgstr "В Windows щёлкните в поле, нажмите Win + H и говорите."
+
+msgid "On a Mac, click in the field, open the Edit menu, choose Start Dictation and speak."
+msgstr "На Mac щёлкните в поле, откройте меню «Правка», выберите «Начать диктовку» и говорите."
+
+msgid "You can dictate with the microphone on the keyboard of the phone."
+msgstr "Надиктовать можно с помощью микрофона на клавиатуре телефона."
+
+msgid "Collapse"
+msgstr "Свернуть"
+
+msgid "Show %1$s more (shown: %2$s of %3$s)"
+msgstr "Показать ещё %1$s (показано %2$s из %3$s)"
+
+msgid "Not saved yet: what was chosen before still works. Press “%s”."
+msgstr "Ещё не сохранено: пока действует прежний выбор. Нажмите «%s»."
+
+msgid "While this page was open, another setting was changed in another tab or by another person. That change stays too."
+msgstr "Пока эта страница была открыта, другую настройку изменили в другой вкладке или это сделал другой человек. То изменение тоже осталось."
+
+msgid "Not saved yet. While this page was open, the same setting was changed in another tab or by another person, and that newer choice works now."
+msgstr "Ещё не сохранено. Пока эта страница была открыта, эту же настройку изменили в другой вкладке или это сделал другой человек. Сейчас действует тот, более новый выбор."
+
+msgid "Your choice is still on this page. Do you want it to take the place of the newer one? Press “%s” again. To keep the newer one, reload the page."
+msgstr "Ваш выбор всё ещё на этой странице. Хотите, чтобы действовал он? Нажмите «%s» ещё раз. Хотите оставить более новый? Обновите страницу."
+
+msgid "Reload the page"
+msgstr "Обновить страницу"
+
+msgid "on your site"
+msgstr "на вашем сайте"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Stopped"
+msgstr "Остановлено"
+
+msgid "There has been no answer for a while. You can wait longer or reload the page."
+msgstr "Ответа нет уже давно. Можно подождать ещё или перезагрузить страницу."
+
+msgid "Question %1$s of %2$s"
+msgstr "Вопрос %1$s из %2$s"
+
+msgid "Find in the list"
+msgstr "Найти в списке"
+
+msgid "Untick all"
+msgstr "Снять все"
+
+msgid "Somebody has changed or removed it meanwhile. Reload the page to see how it stands now."
+msgstr "Тем временем кто-то это изменил или убрал. Обновите страницу, чтобы увидеть, как всё выглядит сейчас."
+
+msgid "Not touched"
+msgstr "Не тронуто"
+
+msgid "Not touched, because somebody has changed them meanwhile: %s."
+msgstr "Не тронуто, потому что тем временем их кто-то изменил: %s."
+
+msgid "Not brought back, because something else stands there already: %s."
+msgstr "Не возвращено, потому что там уже стоит другое: %s."
+
+msgid "First tick the rows"
+msgstr "Сначала отметьте строки"
+
+msgid "Removing…"
+msgstr "Убираем…"
+
+msgid "Bring back"
+msgstr "Вернуть"
+
+msgid "Bringing back…"
+msgstr "Возвращаем…"
+
+msgid "Nothing is found. Write only a part of the word, or try another word."
+msgstr "Ничего не найдено. Напишите только часть слова или попробуйте другое слово."
+
+msgid "This list is empty."
+msgstr "Этот список пуст."
+
+msgid "Your site did not answer. Reload the page."
+msgstr "Ваш сайт не ответил. Обновите страницу."
+
+msgid "Removed: %s. Your site stopped answering: press again."
+msgstr "Убрано: %s. Ваш сайт перестал отвечать: нажмите ещё раз."
+
+msgid "Removed: %s. Your site could not save the rest. Press the button again."
+msgstr "Убрано: %s. Остальное ваш сайт не смог сохранить. Нажмите кнопку ещё раз."
+
+msgid "Brought back: %s. Your site could not save the rest. Press the button again."
+msgstr "Возвращено: %s. Остальное ваш сайт не смог сохранить. Нажмите кнопку ещё раз."
+
+msgid "Your site could not save this. Press the button again."
+msgstr "Ваш сайт не смог это сохранить. Нажмите кнопку ещё раз."
+
+msgid "Your site stopped answering. Press the button again."
+msgstr "Ваш сайт перестал отвечать. Нажмите кнопку ещё раз."
+
+msgid "This page has been open so long that your site does not accept its buttons any more. What is done stays done. Reload the page and press again."
+msgstr "Эта страница открыта так долго, что ваш сайт больше не принимает её кнопки. То, что уже сделано, остаётся сделанным. Обновите страницу и нажмите ещё раз."
+
+msgid "You are signed out of your site, so it did not accept this press. What is done stays done. Sign in again and open this page anew."
+msgstr "Вы вышли из учётной записи на своём сайте, поэтому он не принял это нажатие. То, что уже сделано, остаётся сделанным. Войдите снова и откройте эту страницу заново."
+
+msgid "Your site stopped answering. Press “Bring back” again."
+msgstr "Ваш сайт перестал отвечать. Нажмите «Вернуть» ещё раз."
+
+msgid "Removing: {d} of %s"
+msgstr "Убираем: {d} из %s"
+
+msgid "Bringing back: {d} of %s"
+msgstr "Возвращаем: {d} из %s"
+
+msgid "Show %s more (shown: {s} of {t})"
+msgstr "Показать ещё %s (показано {s} из {t})"
+
+msgid "Preparing the list…"
+msgstr "Готовлю список…"
+
+msgid "One moment…"
+msgstr "Подождите…"
+
+msgid "Opening the list…"
+msgstr "Открываем список…"
+
+msgid "Your site did not answer. Check the internet and press again."
+msgstr "Ваш сайт не ответил. Проверьте интернет и нажмите ещё раз."
+
+msgid "Your site did not answer, so we do not know whether this was saved. What you typed is still here. Reload the page and look."
+msgstr "Ваш сайт не ответил, поэтому неизвестно, сохранилось ли это. То, что вы напечатали, осталось здесь. Обновите страницу и посмотрите."
+
+msgid "Preparing the screen…"
+msgstr "Готовлю экран…"
+
+msgid "Up"
+msgstr "Наверх"
+
+msgid "Alt Text: picture descriptions"
+msgstr "Alt Text: описания картинок"
+
+msgid "Write to the developer"
+msgstr "Написать разработчику"
+
+msgid "(opens in a new tab)"
+msgstr "(откроется в новой вкладке)"
+
+msgid "The plugin Alt Text is ready."
+msgstr "Плагин Alt Text готов."
+
+msgid "In the paid plugin, artificial intelligence looks at the picture itself and describes it."
+msgstr "В платном плагине искусственный интеллект смотрит на саму картинку и описывает её."
+
+msgid "See what the paid plugin can do"
+msgstr "Посмотреть, что умеет платный плагин"
+
+msgid "Do not show this line again"
+msgstr "Больше не показывать эту строку"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Alt Text: settings"
+msgstr "Alt Text: настройки"
+
+msgid "You are not allowed to do this. Ask the person who runs the site."
+msgstr "Вам не разрешено это делать. Попросите того, кто управляет сайтом."
+
+msgid "The plugin is working…"
+msgstr "Плагин работает…"
+
+msgid "The language of the plugin"
+msgstr "Язык плагина"
+
+msgid "Save the settings"
+msgstr "Сохранить настройки"
+
+msgid "Descriptions made from the names of the pictures"
+msgstr "Описания из названий картинок"
+
+msgid "Google understands a picture by its description. The plugin makes such a description from the name of the picture, on your own site, and sends nothing anywhere for it."
+msgstr "Google понимает картинку по её описанию. Плагин составляет такое описание из названия картинки прямо на вашем сайте и никуда для этого ничего не отправляет."
+
+msgid "Pictures without a description"
+msgstr "Картинки без описания"
+
+msgid "New pictures"
+msgstr "Новые картинки"
+
+msgid "Make a description for new pictures by itself"
+msgstr "Пусть плагин сам составляет описание для новых картинок"
+
+msgid "A description that a picture already has does not change."
+msgstr "Описание, которое у картинки уже есть, не меняется."
+
+msgid "Button on the page of a picture"
+msgstr "Кнопка на странице картинки"
+
+msgid "Show the button “Make a description from the picture name”"
+msgstr "Показывать кнопку «Составить описание из названия картинки»"
+
+msgid "The button is switched on now. It stands on the page where one picture is edited, under the field for the description. The small window of “Media” does not have this button."
+msgstr "Сейчас кнопка включена. Она находится на странице, где редактируют одну картинку, под полем для описания. В маленьком окне «Медиафайлов» этой кнопки нет."
+
+msgid "The button is switched off now. The list of pictures without a description works without this button."
+msgstr "Сейчас кнопка выключена. Список картинок без описания работает и без этой кнопки."
+
+msgid "See this button on the page of your newest picture"
+msgstr "Посмотреть на эту кнопку на странице вашей самой новой картинки"
+
+msgid "If you delete the plugin"
+msgstr "Если вы удалите плагин"
+
+msgid "Also delete the settings of the plugin and its lists of the descriptions it made"
+msgstr "Удалить также настройки плагина и списки описаний, которые он составил"
+
+msgid "All descriptions of your pictures in “Media”"
+msgstr "Все описания ваших картинок в «Медиафайлах»"
+
+msgid "The settings of the plugin"
+msgstr "Настройки плагина"
+
+msgid "The lists of the descriptions the plugin made and you removed"
+msgstr "Списки описаний, которые плагин составил, а вы убрали"
+
+msgid "Descriptions of the pictures in the articles written before: they stay only in “Media”"
+msgstr "Описания картинок в статьях, написанных раньше: они останутся только в «Медиафайлах»"
+
+msgid "Install the plugin again, and everything is in its place. We advise you to leave it so."
+msgstr "Установите плагин снова, и всё окажется на своих местах. Советуем так и оставить."
+
+msgid "The lists of the descriptions the plugin made and you removed: you can no longer bring those back"
+msgstr "Списки описаний, которые плагин составил, а вы убрали: вернуть их будет уже нельзя"
+
+msgid "Will stay"
+msgstr "Останется"
+
+msgid "Will go"
+msgstr "Исчезнет"
+
+msgid "The settings are saved."
+msgstr "Настройки сохранены."
+
+msgid "Your site could not save the change. What was chosen before still works. Press “Save the settings” again."
+msgstr "Ваш сайт не смог сохранить изменение. Действует то, что было выбрано раньше. Нажмите «Сохранить настройки» ещё раз."
+
+msgid "This function is switched on now. You upload a picture, and the plugin makes a description from its name, if the name says what is in the picture. If you upload the picture into an article, it gets the description when you publish or update the article. A picture waits for you in the list of pictures without a description if its name is only the title of the article, has a number that may only count the pictures, or is in other letters than your site."
+msgstr "Сейчас эта функция включена. Вы загружаете картинку, и плагин составляет описание из её названия, если по названию понятно, что на картинке. Если вы загружаете картинку в статью, она получит описание, когда вы опубликуете или обновите статью. Картинка ждёт вас в списке картинок без описания, если её название только повторяет заголовок статьи, содержит номер, который может лишь считать картинки, или написано другими буквами, чем ваш сайт."
+
+msgid "This function is switched off now: the plugin does not make descriptions for new pictures."
+msgstr "Сейчас эта функция выключена: для новых картинок плагин не составляет описаний."
+
+msgid "Make a description from the picture name"
+msgstr "Составить описание из названия картинки"
+
+msgid "The plugin is making a description…"
+msgstr "Плагин составляет описание…"
+
+msgid "The plugin has made a description. Read it. If the description fits the picture, press “Update” on this page: without this the description is not saved."
+msgstr "Плагин составил описание. Прочитайте его. Если описание подходит к картинке, нажмите на этой странице «Обновить»: без этого описание не сохранится."
+
+msgid "This picture already has a description. The plugin does not change it."
+msgstr "У этой картинки уже есть описание. Плагин его не меняет."
+
+msgid "While the plugin was making a description, you began to write your own. Your description stays."
+msgstr "Пока плагин составлял описание, вы начали писать своё. Ваше описание осталось."
+
+msgid "Your site did not answer, and the plugin could not make a description. Try again."
+msgstr "Ваш сайт не ответил, и плагин не смог составить описание. Попробуйте ещё раз."
+
+msgid "This button is switched off in the settings of the plugin Alt Text."
+msgstr "Эта кнопка выключена в настройках плагина Alt Text."
+
+msgid "There is no such picture on the site."
+msgstr "Такой картинки на сайте нет."
+
+msgid "The name of the picture has letters this site cannot keep: %s. Write the description yourself, without these letters."
+msgstr "В названии картинки есть буквы, которые этот сайт не может сохранить: %s. Напишите описание сами, без этих букв."
+
+msgid "The name of the picture is written in other letters than your site, so it tells your readers nothing. Write the description yourself: one short sentence about what is in the picture."
+msgstr "Название картинки написано другими буквами, чем ваш сайт, поэтому читателям оно ничего не скажет. Напишите описание сами: одно короткое предложение о том, что на картинке."
+
+msgid "Several pictures on your site have the same name, only the number may differ. It does not say what is in this very picture. Write the description yourself: one short sentence about what is in the picture."
+msgstr "У нескольких картинок на вашем сайте одинаковое название, отличаться может только номер. По нему непонятно, что именно на этой картинке. Напишите описание сами: одно короткое предложение о том, что на картинке."
+
+msgid "The name of the picture does not say what is in it. Write the description yourself: one short sentence about what is in the picture."
+msgstr "По названию картинки непонятно, что на ней. Напишите описание сами: одно короткое предложение о том, что на картинке."
+
+msgid "the AI"
+msgstr "искусственный интеллект"
+
+msgid "All"
+msgstr "Все"
+
+msgid "Yours"
+msgstr "Ваши"
+
+msgid "From names"
+msgstr "Из названий"
+
+msgid "By the AI"
+msgstr "От ИИ"
+
+msgid "Removed"
+msgstr "Убранные"
+
+msgid "the plugin, from the name of the picture"
+msgstr "плагин, из названия картинки"
+
+msgid "you"
+msgstr "вы"
+
+msgid "a person: %s"
+msgstr "человек: %s"
+
+msgid "a person"
+msgstr "человек"
+
+msgid "a person or another plugin"
+msgstr "человек или другой плагин"
+
+msgid "All descriptions (%s)"
+msgstr "Все описания (%s)"
+
+msgid "What is in the picture?"
+msgstr "Что на картинке?"
+
+msgid "Save the description"
+msgstr "Сохранить описание"
+
+msgid "Close without saving"
+msgstr "Закрыть без сохранения"
+
+msgid "The field is empty. Write what is in the picture."
+msgstr "Поле пустое. Напишите, что на картинке."
+
+msgid "While you were writing, somebody else changed this description. You see the other text above the field, and your text is still in the field. If you press “Save the description”, your text replaces the other one."
+msgstr "Пока вы писали, кто-то другой изменил это описание. Другой текст вы видите над полем, а ваш текст по-прежнему в поле. Если вы нажмёте «Сохранить описание», другой текст будет заменён вашим."
+
+msgid "Your site could not save the description. Your text is still in the field: press “Save the description” again."
+msgstr "Ваш сайт не смог сохранить описание. Ваш текст по-прежнему в поле: нажмите «Сохранить описание» ещё раз."
+
+msgid "All descriptions of your pictures:"
+msgstr "Все описания ваших картинок:"
+
+msgid "Here is every picture that has a description, whoever wrote it. Beside each one you see who. You can find a description, change it, remove it and bring it back."
+msgstr "Здесь каждая картинка, у которой есть описание, кто бы его ни написал. Рядом с каждой видно, чьё оно. Описание можно найти, изменить, убрать и вернуть."
+
+msgid "The button that ticks all does not tick descriptions a person wrote. To remove such a description, tick it yourself or open “Yours”."
+msgstr "Кнопка, которая отмечает все, не отмечает описания, написанные человеком. Чтобы убрать такое описание, отметьте его сами или откройте «Ваши»."
+
+msgid "Change"
+msgstr "Изменить"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Who wrote it"
+msgstr "Кто написал"
+
+msgid "Picture"
+msgstr "Картинка"
+
+msgid "Where it stands"
+msgstr "Где стоит"
+
+msgid "The picture “%s” has no description now."
+msgstr "У картинки «%s» теперь нет описания."
+
+msgid "A person has written another description of this picture, so it stays: “%s”."
+msgstr "Человек написал для этой картинки другое описание, поэтому оно остаётся: «%s»."
+
+msgid "The plugin does not have the old words of this picture any more. Write a new description."
+msgstr "У плагина больше нет прежнего описания этой картинки. Напишите новое."
+
+msgid "For example: two gold rings on a wooden table"
+msgstr "Например: два золотых кольца на деревянном столе"
+
+msgid "Change the description"
+msgstr "Изменить описание"
+
+msgid "Put it back as it was"
+msgstr "Вернуть как было"
+
+msgid "It is as it was: this picture has no description."
+msgstr "Всё как было: у этой картинки нет описания."
+
+msgid "Saved: this picture has a description now."
+msgstr "Сохранено: теперь у этой картинки есть описание."
+
+msgid "Your site could not save the change. What is done stays done: press the button again, and the rest follows."
+msgstr "Ваш сайт не смог сохранить изменение. То, что уже сделано, остаётся сделанным: нажмите кнопку ещё раз, и плагин доделает остальное."
+
+msgid "Pictures ticked: %s"
+msgstr "Отмечено картинок: %s"
+
+msgid "Untick all pictures"
+msgstr "Снять все галочки"
+
+msgid "Add descriptions to the ticked pictures"
+msgstr "Добавить описания к отмеченным картинкам"
+
+msgid "Nothing is ticked yet: tick “It fits”."
+msgstr "Пока ничего не отмечено: поставьте галочку «Подходит»."
+
+msgid "Adding: %1$s of %2$s"
+msgstr "Добавляю: %1$s из %2$s"
+
+msgid "Removing: %1$s of %2$s"
+msgstr "Убираю: %1$s из %2$s"
+
+msgid "Bringing back: %1$s of %2$s"
+msgstr "Возвращаю: %1$s из %2$s"
+
+msgid "Not touched, because somebody has described them meanwhile: %s."
+msgstr "Не тронуто, потому что тем временем их описал человек: %s."
+
+msgid "Not described, because they are no longer on the site or their name has changed: %s."
+msgstr "Не описано, потому что этих картинок уже нет на сайте или их название изменилось: %s."
+
+msgid "While you were looking at this page, the number of pictures without a description changed. Nothing was added. Look at the new number and press the button again."
+msgstr "Пока вы смотрели на эту страницу, число картинок без описания изменилось. Ничего не добавлено. Посмотрите на новое число и нажмите кнопку ещё раз."
+
+msgid "Descriptions removed: %s"
+msgstr "Убрано описаний: %s"
+
+msgid "Not removed, because a person has changed them: %s."
+msgstr "Не убрано, потому что их изменил человек: %s."
+
+msgid "Descriptions brought back: %s"
+msgstr "Возвращено описаний: %s"
+
+msgid "Do not close this page."
+msgstr "Не закрывайте эту страницу."
+
+msgid "Descriptions added: %s"
+msgstr "Добавлено описаний: %s"
+
+msgid "Your site could not do it: the description still stands on the picture. Press the button again."
+msgstr "Ваш сайт не смог это сделать: описание всё ещё стоит у картинки. Нажмите кнопку ещё раз."
+
+msgid "Show these descriptions"
+msgstr "Показать эти описания"
+
+msgid "Every picture of this list has a description now."
+msgstr "У каждой картинки из этого списка теперь есть описание."
+
+msgid "Find a picture"
+msgstr "Найти картинку"
+
+msgid "For example: apples"
+msgstr "Например: яблоки"
+
+msgid "Nothing is found. Try only a part of the word."
+msgstr "Ничего не найдено. Попробуйте только часть слова."
+
+msgid "While you were writing, the plugin added a description of its own. You see it above the field, and your text is still in the field. If you press “Save the description”, your text replaces it."
+msgstr "Пока вы писали, плагин добавил своё описание. Вы видите его над полем, а ваш текст по-прежнему в поле. Если вы нажмёте «Сохранить описание», ваш текст заменит его."
+
+msgid "Your site could not save the descriptions. The descriptions already added stay. Press the button again: the plugin goes on with the rest."
+msgstr "Ваш сайт не смог сохранить описания. Уже добавленные описания остаются. Нажмите кнопку ещё раз: плагин продолжит с остальными."
+
+msgid "Your site did not answer. The descriptions already added stay. Press the button again: the plugin goes on with the rest."
+msgstr "Ваш сайт не ответил. Уже добавленные описания остаются. Нажмите кнопку ещё раз: плагин продолжит с остальными."
+
+msgid "Your site stopped answering. What is done stays done: press the button again, and the rest follows."
+msgstr "Ваш сайт перестал отвечать. То, что уже сделано, остаётся сделанным: нажмите кнопку ещё раз, и плагин доделает остальное."
+
+msgid "Descriptions not added: %s"
+msgstr "Не добавлено описаний: %s"
+
+msgid "Nothing is saved yet. The sign “<” stands right before a letter, and a browser takes that for code. Put a space after “<” and press “Save the description” again."
+msgstr "Пока ничего не сохранено. Знак «<» стоит прямо перед буквой, а браузер принимает такое за код. Поставьте пробел после «<» и снова нажмите «Сохранить описание»."
+
+msgid "This will take about %s minute."
+msgid_plural "This will take about %s minutes."
+msgstr[0] "Это займёт примерно %s минуту."
+msgstr[1] "Это займёт примерно %s минуты."
+msgstr[2] "Это займёт примерно %s минут."
+
+msgid "About %s minute is left."
+msgid_plural "About %s minutes are left."
+msgstr[0] "Осталась примерно %s минута."
+msgstr[1] "Осталось примерно %s минуты."
+msgstr[2] "Осталось примерно %s минут."
+
+msgid "Add a description to %s picture"
+msgid_plural "Add descriptions to %s pictures"
+msgstr[0] "Добавить описание к %s картинке"
+msgstr[1] "Добавить описания к %s картинкам"
+msgstr[2] "Добавить описания к %s картинкам"
+
+msgid "Tick %s picture"
+msgid_plural "Tick all %s pictures"
+msgstr[0] "Отметить %s картинку"
+msgstr[1] "Отметить все %s картинки"
+msgstr[2] "Отметить все %s картинок"
+
+msgid "picture: the plugin proposes a description made from its name"
+msgid_plural "pictures: the plugin proposes descriptions made from their names"
+msgstr[0] "картинка: плагин предлагает описание, составленное из её названия"
+msgstr[1] "картинки: плагин предлагает описания, составленные из их названий"
+msgstr[2] "картинок: плагин предлагает описания, составленные из их названий"
+
+msgid "%s picture: check the description"
+msgid_plural "%s pictures: check the descriptions"
+msgstr[0] "%s картинка: проверьте описание"
+msgstr[1] "%s картинки: проверьте описания"
+msgstr[2] "%s картинок: проверьте описания"
+
+msgid "No such pictures are left"
+msgstr "Таких картинок не осталось"
+
+msgid "%s picture: describe it yourself"
+msgid_plural "%s pictures: describe them yourself"
+msgstr[0] "%s картинка: опишите её сами"
+msgstr[1] "%s картинки: опишите их сами"
+msgstr[2] "%s картинок: опишите их сами"
+
+msgid "%s description is ready"
+msgid_plural "%s descriptions are ready"
+msgstr[0] "%s описание готово"
+msgstr[1] "%s описания готовы"
+msgstr[2] "%s описаний готовы"
+
+msgid "There is no description yet"
+msgstr "Описаний пока нет"
+
+msgid "picture is waiting for your description"
+msgid_plural "pictures are waiting for your description"
+msgstr[0] "картинка ждёт вашего описания"
+msgstr[1] "картинки ждут вашего описания"
+msgstr[2] "картинок ждут вашего описания"
+
+msgid "Put it back as it was: remove %s description"
+msgid_plural "Put it back as it was: remove %s descriptions"
+msgstr[0] "Вернуть как было: убрать %s описание"
+msgstr[1] "Вернуть как было: убрать %s описания"
+msgstr[2] "Вернуть как было: убрать %s описаний"
+
+msgid "Bring back %s description"
+msgid_plural "Bring back %s descriptions"
+msgstr[0] "Вернуть %s описание"
+msgstr[1] "Вернуть %s описания"
+msgstr[2] "Вернуть %s описаний"
+
+msgid "Remove the ticked %s description"
+msgid_plural "Remove the ticked %s descriptions"
+msgstr[0] "Убрать %s отмеченное описание"
+msgstr[1] "Убрать %s отмеченных описания"
+msgstr[2] "Убрать %s отмеченных описаний"
+
+msgid "All descriptions"
+msgstr "Все описания"
+
+msgid "Let your pictures bring readers from Google"
+msgstr "Пусть ваши картинки приводят читателей из Google"
+
+msgid "Describe the pictures yourself, without AI"
+msgstr "Опишите картинки сами, без ИИ"
+
+msgid "Descriptions from the names of the pictures, without AI"
+msgstr "Описания из названий картинок, без ИИ"
+
+msgid "The names of your pictures do not say what is in them, so the best description is yours. Write or dictate one short sentence about each picture. The plugin puts it into “Media” and into the articles where this picture stands. This costs nothing."
+msgstr "По названиям ваших картинок непонятно, что на них, поэтому лучшее описание дадите вы. Напишите или надиктуйте одно короткое предложение о каждой картинке. Плагин поставит его в «Медиафайлы» и в статьи, где стоит эта картинка. Это ничего не стоит."
+
+msgid "The plugin does not look at the picture itself, but at its name. If a picture is called “Gold ring”, the plugin makes a description out of it. A name like “IMG_2045” says nothing, so it is better that you describe such a picture. This costs nothing, and nothing is sent anywhere."
+msgstr "Плагин смотрит не на саму картинку, а на её название. Если картинка называется «Золотое кольцо», плагин составит из этого описание. А название «IMG_2045» ничего не говорит, поэтому такую картинку лучше описать вам. Это ничего не стоит, и никуда ничего не отправляется."
+
+msgid "Every picture you may change has a description"
+msgstr "У всех картинок, которые вам разрешено менять, есть описание"
+
+msgid "Every picture on your site has a description"
+msgstr "У каждой картинки на вашем сайте есть описание"
+
+msgid "There are no pictures on your site yet"
+msgstr "На вашем сайте пока нет картинок"
+
+msgid "There is nothing to do now. When you upload a new picture, open this page again."
+msgstr "Сейчас делать ничего не нужно. Когда загрузите новую картинку, откройте эту страницу снова."
+
+msgid "Pictures of other people"
+msgstr "Картинки других людей"
+
+msgid "The plugin makes descriptions for new pictures by itself, from their names. You can switch this off in the settings."
+msgstr "Плагин сам составляет описания для новых картинок из их названий. Отключить это можно в настройках."
+
+msgid "The plugin can also make descriptions for new pictures by itself, from their names. You switch this on in the settings."
+msgstr "Плагин может и сам составлять описания для новых картинок из их названий. Включить это можно в настройках."
+
+msgid "Open the settings of the plugin"
+msgstr "Открыть настройки плагина"
+
+msgid "What you get"
+msgstr "Что вы получите"
+
+msgid "New readers from Google."
+msgstr "Новые читатели из Google."
+
+msgid "Google understands your pictures better and can show them in its search."
+msgstr "Google лучше поймёт ваши картинки и сможет показывать их в своём поиске."
+
+msgid "Blind people can use your site too."
+msgstr "Незрячие люди тоже смогут пользоваться вашим сайтом."
+
+msgid "Their program reads the description of a picture aloud."
+msgstr "Их программа читает описание картинки вслух."
+
+msgid "How it works"
+msgstr "Как это работает"
+
+msgid "You write or dictate one short sentence about a picture, for example “Two gold rings on a wooden table”."
+msgstr "Вы пишете или диктуете одно короткое предложение о картинке, например «Два золотых кольца на деревянном столе»."
+
+msgid "The plugin makes a short description of a picture from its name, for example “Two gold rings on a wooden table”."
+msgstr "Плагин составляет короткое описание картинки из её названия, например «Два золотых кольца на деревянном столе»."
+
+msgid "You only check it."
+msgstr "Вы только проверяете его."
+
+msgid "On the page itself the description is not seen."
+msgstr "На самой странице описания не видно."
+
+msgid "Descriptions a person wrote do not change."
+msgstr "Описания, которые написал человек, не меняются."
+
+msgid "%s picture without a description was uploaded by another person, and you may not change it. An editor or an administrator of the site can describe it."
+msgid_plural "%s pictures without a description were uploaded by other people, and you may not change them. An editor or an administrator of the site can describe them."
+msgstr[0] "%s картинку без описания загрузил другой человек, и вам не разрешено её менять. Описать её может редактор или администратор сайта."
+msgstr[1] "%s картинки без описания загрузили другие люди, и вам не разрешено их менять. Описать их может редактор или администратор сайта."
+msgstr[2] "%s картинок без описания загрузили другие люди, и вам не разрешено их менять. Описать их может редактор или администратор сайта."
+
+msgid "The plugin understood the name"
+msgstr "Плагин понял название"
+
+msgid "Waiting for your words"
+msgstr "Ждут ваших слов"
+
+msgid "Read the description. Does it fit the picture? Tick “It fits”: only the ticked descriptions are added."
+msgstr "Прочитайте описание. Подходит к картинке? Поставьте галочку «Подходит»: добавляются только отмеченные описания."
+
+msgid "They are made only from the names, nobody has looked at the pictures."
+msgstr "Они составлены только из названий, на сами картинки никто не смотрел."
+
+msgid "You can change your mind later: every description you add here stands on the tab “All descriptions”, and there you remove one or all of them."
+msgstr "Передумать можно и позже: каждое описание, которое вы здесь добавляете, находится на вкладке «Все описания», и там можно убрать одно или все."
+
+msgid "Look at the picture, write or dictate one short sentence and press “Save the description”."
+msgstr "Посмотрите на картинку, напишите или надиктуйте одно короткое предложение и нажмите «Сохранить описание»."
+
+msgid "The name is written in other letters than your site, for example “%s”."
+msgstr "Название написано другими буквами, чем ваш сайт, например «%s»."
+
+msgid "Several pictures have the same name, only the number may differ, for example “%s”."
+msgstr "У нескольких картинок одинаковое название, отличаться может только номер, например «%s»."
+
+msgid "The name does not say what is in the picture, for example “%s”."
+msgstr "По названию непонятно, что на картинке, например «%s»."
+
+msgid "This site cannot keep these letters of the name “%1$s”: %2$s. Write the description without them."
+msgstr "Этот сайт не может сохранить такие буквы из названия «%1$s»: %2$s. Напишите описание без них."
+
+msgid "Why the plugin does not offer a description of its own:"
+msgstr "Почему плагин не предлагает своего описания:"
+
+msgid "Show the picture bigger"
+msgstr "Показать картинку крупнее"
+
+msgid "This is the title of an article. Does it fit the picture?"
+msgstr "Это название статьи. Подходит ли оно к картинке?"
+
+msgid "This description is made from the name of the picture. Does it fit?"
+msgstr "Это описание составлено из названия картинки. Подходит?"
+
+msgid "It fits"
+msgstr "Подходит"
+
+msgid "Open the page of this picture"
+msgstr "Открыть страницу этой картинки"
+
+msgid "I will write it myself"
+msgstr "Напишу сам"
+
+msgid "In the article: %s"
+msgstr "В статье: %s"
+
+msgid "On the page: %s"
+msgstr "На странице: %s"
+
+msgid "Show more pictures"
+msgstr "Показать ещё картинки"
+
+msgid "Done: %s picture now has a description."
+msgid_plural "Done: %s pictures now have descriptions."
+msgstr[0] "Готово: у %s картинки теперь есть описание."
+msgstr[1] "Готово: у %s картинок теперь есть описания."
+msgstr[2] "Готово: у %s картинок теперь есть описания."
+
+msgid "You have not ticked any picture, so no description was added. Tick “It fits” beside a picture and press the button again."
+msgstr "Вы не отметили ни одной картинки, поэтому ни одно описание не добавлено. Отметьте «Подходит» рядом с картинкой и нажмите кнопку ещё раз."
+
+msgid "Your site could not save the changes. The descriptions of the pictures have not changed. Try again."
+msgstr "Ваш сайт не смог сохранить изменения. Описания картинок не изменились. Попробуйте ещё раз."
+
+msgid "Find a description"
+msgstr "Найти описание"
+
+msgid "Which descriptions to show"
+msgstr "Какие описания показать"
+
+msgid "Nothing is found here. Try only a part of the word, or press “All” above."
+msgstr "Здесь ничего не найдено. Попробуйте только часть слова или нажмите вверху «Все»."
+
+msgid "Tick %s description"
+msgid_plural "Tick all %s descriptions"
+msgstr[0] "Отметить %s описание"
+msgstr[1] "Отметить все %s описания"
+msgstr[2] "Отметить все %s описаний"
+
+msgid "%s description ticked"
+msgid_plural "%s descriptions ticked"
+msgstr[0] "Отмечено: %s описание"
+msgstr[1] "Отмечено: %s описания"
+msgstr[2] "Отмечено: %s описаний"
+
+msgid "A description you remove can be brought back at once."
+msgstr "Убранное описание можно сразу вернуть."
+
+msgid "Tick the description “{w}”"
+msgstr "Отметить описание «{w}»"
+
+msgid "Remove the description"
+msgstr "Убрать описание"
+
+msgid "%s description by a person is not ticked."
+msgid_plural "%s descriptions by a person are not ticked."
+msgstr[0] "%s описание человека не отмечено"
+msgstr[1] "%s описания человека не отмечены"
+msgstr[2] "%s описаний человека не отмечено"
+
+msgid "There are no such descriptions now. Choose another list above, or first describe the pictures."
+msgstr "Сейчас таких описаний нет. Выберите выше другой список или сначала опишите картинки."
+
+msgid "The description is removed"
+msgstr "Описание убрано"
+
+msgid "%s description is removed"
+msgid_plural "%s descriptions are removed"
+msgstr[0] "Убрано %s описание"
+msgstr[1] "Убрано %s описания"
+msgstr[2] "Убрано %s описаний"
+
+msgid "%s description is back"
+msgid_plural "%s descriptions are back"
+msgstr[0] "%s описание снова на месте"
+msgstr[1] "%s описания снова на месте"
+msgstr[2] "%s описаний снова на месте"
+
+msgid "Where your descriptions stand"
+msgstr "Где стоят ваши описания"
+
+msgid "A description also reaches the pictures that already stand in your articles, old articles too. You do not have to open them."
+msgstr "Описание доходит и до картинок, которые уже стоят в ваших статьях, даже в старых. Открывать эти статьи не нужно."
+
+msgid "The text of your articles does not change."
+msgstr "Текст ваших статей не меняется."
+
+msgid "If a person wrote a description of a picture in the article itself, that description stays there."
+msgstr "Если человек написал описание картинки в самой статье, там остаётся это описание."
+
+msgid "If you switch off the plugin, the descriptions stay in “Media”, but the pictures in the articles written before are without them again."
+msgstr "Если выключить плагин, описания останутся в «Медиафайлах», но картинки в написанных раньше статьях снова будут без них."
+
+msgid "Your site shows readers kept copies of its pages"
+msgstr "Ваш сайт показывает читателям сохранённые копии своих страниц"
+
+msgid "The plugin %s keeps these copies. Until it makes them anew, Google and readers get the old pages, without the new descriptions."
+msgstr "Эти копии хранит плагин %s. Пока он не сделает их заново, Google и читатели получают старые страницы, без новых описаний."
+
+msgid "When you have finished with the descriptions, press the button."
+msgstr "Когда закончите с описаниями, нажмите кнопку."
+
+msgid "When you have finished with the descriptions, ask the person who runs the site to clear the cache."
+msgstr "Когда закончите с описаниями, попросите того, кто управляет сайтом, очистить кеш."
+
+msgid "Asking for new pages…"
+msgstr "Прошу обновить страницы…"
+
+msgid "Show the new descriptions on all pages"
+msgstr "Показать новые описания на всех страницах"
+
+msgid "Done: the plugin %s makes every page anew when somebody opens it, with the descriptions."
+msgstr "Готово: плагин %s сделает каждую страницу заново, уже с описаниями, когда кто-то её откроет."
+
+msgid "The plugin %s did not do it. Open its page and press the button that clears the cache there."
+msgstr "Плагин %s этого не сделал. Откройте его страницу и нажмите там кнопку, которая очищает кеш."
+
+msgid "We do not know which plugin or hosting keeps these copies, so we cannot make them anew ourselves. When you have finished with the descriptions, clear the cache in the place where it was switched on."
+msgstr "Мы не знаем, какой плагин или хостинг хранит эти копии, поэтому не можем сделать их заново сами. Когда закончите с описаниями, очистите кеш там, где его включили."
+
+msgid "This site cannot keep these letters: %s. Write the description without them. Your text is still in the field."
+msgstr "Этот сайт не может сохранить такие буквы: %s. Напишите описание без них. Ваш текст остался в поле."
+
+msgid "Now the plugin speaks: %s"
+msgstr "Теперь язык плагина: %s"
+
+msgid "The language has not changed: your site did not save the choice. Press once more."
+msgstr "Язык не сменился: ваш сайт не сохранил выбор. Нажмите ещё раз."
+
+msgid "The language will change as soon as this work is finished."
+msgstr "Язык сменится, как только закончится эта работа."
+
+msgid "What you typed here is not saved yet and would be lost. Save it first, or press once more to change the language without it."
+msgstr "То, что вы здесь ввели, ещё не сохранено и пропадёт. Сначала сохраните или нажмите ещё раз, чтобы сменить язык без этого."
+
+msgid "Language of the plugin"
+msgstr "Язык плагина"
+
+msgid "In which language should the plugin talk to you?"
+msgstr "На каком языке плагин должен говорить с вами?"
+
+msgid "As in WordPress: %s"
+msgstr "Как в WordPress: %s"
+
+msgid "Show in this language"
+msgstr "Показывать на этом языке"
+
+msgid "You have chosen %1$s. This plugin does not speak it yet, so it speaks %2$s."
+msgstr "Вы выбрали язык %1$s. Этот плагин его ещё не знает, поэтому говорит на языке %2$s."
+
+msgid "Chosen once, it works in every Newsagent plugin that has this choice. It is only for you: WordPress and other people on the site keep their language."
+msgstr "Достаточно выбрать один раз: этот язык будет в каждом плагине Newsagent, где есть такой выбор. Выбор только ваш: у WordPress и у других людей на сайте язык остаётся свой."
+
+msgid "Two copies of the plugin Alt Text are switched on, and only the first copy works. Switch off the second copy."
+msgstr "Включены две копии плагина Alt Text, а работает только первая. Выключите вторую копию."
+
+msgid "Finds the pictures without a description, for Google and for blind people. Makes a description out of a clear name; the others you write or dictate on one page. Does not change descriptions a person wrote."
+msgstr "Находит картинки без описания, чтобы их понимали Google и незрячие люди. Из понятного названия сам составляет описание, остальные вы пишете или диктуете на одной странице. Описания, написанные человеком, не меняет."
+
+msgid "Newsagent Alt Text"
+msgstr "Newsagent Alt Text"

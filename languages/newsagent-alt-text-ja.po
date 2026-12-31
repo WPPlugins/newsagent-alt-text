@@ -1,0 +1,882 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: newsagent-alt-text\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Parts of this page"
+msgstr "このページの各部分"
+
+msgid "Back"
+msgstr "戻る"
+
+msgid "Go"
+msgstr "移動"
+
+msgid "Open"
+msgstr "開く"
+
+msgid "Dictate"
+msgstr "音声入力"
+
+msgid "Stop dictating"
+msgstr "音声入力を停止"
+
+msgid "Listening"
+msgstr "聞き取り中"
+
+msgid "Speak: the words appear in the field. Press again to stop."
+msgstr "話してください。言葉が入力欄に表示されます。止めるには、もう一度押してください。"
+
+msgid "The browser turns the voice into text; Chrome, for example, sends the sound to Google. The plugin does not get the sound."
+msgstr "音声を文字に変えるのはブラウザーです。たとえば Chrome は音声を Google に送ります。プラグインが音声を受け取ることはありません。"
+
+msgid "Clear the field"
+msgstr "入力欄を空にする"
+
+msgid "The field is empty."
+msgstr "入力欄は空です。"
+
+msgid "Bring the text back"
+msgstr "テキストを元に戻す"
+
+msgid "Bring back the first request"
+msgstr "最初の依頼文に戻す"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Saving…"
+msgstr "保存中…"
+
+msgid "Saved"
+msgstr "保存しました"
+
+msgid "Saved. What you wrote after that is not saved yet."
+msgstr "保存しました。その後に書いた内容は、まだ保存されていません。"
+
+msgid "Not saved. Your text is still here, try again."
+msgstr "保存できませんでした。テキストは入力欄に残っています。もう一度お試しください。"
+
+msgid "This text is not saved yet."
+msgstr "このテキストはまだ保存されていません。"
+
+msgid "The field is full. The words after this did not fit in."
+msgstr "入力欄がいっぱいです。これより後の言葉は入りきりませんでした。"
+
+msgid "The browser does not let this page use the microphone. Allow it next to the address of the page and press again."
+msgstr "ブラウザーが、このページでのマイクの使用を許可していません。ページのアドレスの横で許可してから、もう一度押してください。"
+
+msgid "The browser could not turn the voice into text."
+msgstr "ブラウザーが音声を文字に変えられませんでした。"
+
+msgid "This browser cannot turn the voice into text."
+msgstr "このブラウザーは音声を文字に変えることができません。"
+
+msgid "In Windows, click in the field, press Win + H and speak."
+msgstr "Windows では、入力欄をクリックし、Win + H キーを押して話してください。"
+
+msgid "On a Mac, click in the field, open the Edit menu, choose Start Dictation and speak."
+msgstr "Mac では、入力欄をクリックし、「編集」メニューを開いて「音声入力を開始」を選んでから話してください。"
+
+msgid "You can dictate with the microphone on the keyboard of the phone."
+msgstr "スマートフォンでは、キーボードのマイクを使って音声入力できます。"
+
+msgid "Collapse"
+msgstr "折りたたむ"
+
+msgid "Show %1$s more (shown: %2$s of %3$s)"
+msgstr "さらに%1$s件を表示（表示中：%3$s件中%2$s件）"
+
+msgid "Not saved yet: what was chosen before still works. Press “%s”."
+msgstr "まだ保存されていません。今は前に選んだ設定が使われています。「%s」を押してください。"
+
+msgid "While this page was open, another setting was changed in another tab or by another person. That change stays too."
+msgstr "このページを開いている間に、別の設定が別のタブで、またはほかの人によって変更されました。その変更もそのまま残っています。"
+
+msgid "Not saved yet. While this page was open, the same setting was changed in another tab or by another person, and that newer choice works now."
+msgstr "まだ保存されていません。このページを開いている間に、同じ設定が別のタブで、またはほかの人によって変更されました。今はその新しい選択が有効です。"
+
+msgid "Your choice is still on this page. Do you want it to take the place of the newer one? Press “%s” again. To keep the newer one, reload the page."
+msgstr "あなたの選択はこのページに残っています。新しい選択と置き換えますか？もう一度「%s」を押してください。新しい選択を残す場合は、ページを再読み込みしてください。"
+
+msgid "Reload the page"
+msgstr "ページを再読み込み"
+
+msgid "on your site"
+msgstr "あなたのサイト上"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Stopped"
+msgstr "停止しました"
+
+msgid "There has been no answer for a while. You can wait longer or reload the page."
+msgstr "しばらく応答がありません。このまま待つか、ページを再読み込みしてください。"
+
+msgid "Question %1$s of %2$s"
+msgstr "質問 %1$s / %2$s"
+
+msgid "Find in the list"
+msgstr "一覧から探す"
+
+msgid "Untick all"
+msgstr "すべてのチェックを外す"
+
+msgid "Somebody has changed or removed it meanwhile. Reload the page to see how it stands now."
+msgstr "その間に、誰かがこれを変更または削除しました。今の状態を見るには、ページを再読み込みしてください。"
+
+msgid "Not touched"
+msgstr "変更していません"
+
+msgid "Not touched, because somebody has changed them meanwhile: %s."
+msgstr "その間に誰かが変更したため、手を付けませんでした：%s件。"
+
+msgid "Not brought back, because something else stands there already: %s."
+msgstr "すでに別の内容があるため、元に戻しませんでした：%s件。"
+
+msgid "First tick the rows"
+msgstr "まず行にチェックを付けてください"
+
+msgid "Removing…"
+msgstr "削除中…"
+
+msgid "Bring back"
+msgstr "元に戻す"
+
+msgid "Bringing back…"
+msgstr "元に戻しています…"
+
+msgid "Nothing is found. Write only a part of the word, or try another word."
+msgstr "見つかりませんでした。言葉の一部だけを入力するか、別の言葉でお試しください。"
+
+msgid "This list is empty."
+msgstr "この一覧は空です。"
+
+msgid "Your site did not answer. Reload the page."
+msgstr "サイトから応答がありません。ページを再読み込みしてください。"
+
+msgid "Removed: %s. Your site stopped answering: press again."
+msgstr "削除済み：%s件。サイトが応答しなくなりました。もう一度押してください。"
+
+msgid "Removed: %s. Your site could not save the rest. Press the button again."
+msgstr "削除しました：%s件。残りはサイトが保存できませんでした。もう一度ボタンを押してください。"
+
+msgid "Brought back: %s. Your site could not save the rest. Press the button again."
+msgstr "元に戻しました：%s件。残りはサイトが保存できませんでした。もう一度ボタンを押してください。"
+
+msgid "Your site could not save this. Press the button again."
+msgstr "サイトがこれを保存できませんでした。もう一度ボタンを押してください。"
+
+msgid "Your site stopped answering. Press the button again."
+msgstr "サイトからの応答がなくなりました。もう一度ボタンを押してください。"
+
+msgid "This page has been open so long that your site does not accept its buttons any more. What is done stays done. Reload the page and press again."
+msgstr "このページは長い間開いたままだったため、サイトはこのページのボタン操作を受け付けなくなりました。終わった分はそのままです。ページを再読み込みして、もう一度押してください。"
+
+msgid "You are signed out of your site, so it did not accept this press. What is done stays done. Sign in again and open this page anew."
+msgstr "サイトからログアウトしているため、今の操作は受け付けられませんでした。終わった分はそのままです。もう一度ログインして、このページを開き直してください。"
+
+msgid "Your site stopped answering. Press “Bring back” again."
+msgstr "サイトが応答しなくなりました。もう一度「元に戻す」を押してください。"
+
+msgid "Removing: {d} of %s"
+msgstr "削除中：%s件中{d}件"
+
+msgid "Bringing back: {d} of %s"
+msgstr "元に戻しています：%s件中{d}件"
+
+msgid "Show %s more (shown: {s} of {t})"
+msgstr "さらに%s件を表示（表示中：{t}件中{s}件）"
+
+msgid "Preparing the list…"
+msgstr "一覧を準備しています…"
+
+msgid "One moment…"
+msgstr "少々お待ちください…"
+
+msgid "Opening the list…"
+msgstr "一覧を開いています…"
+
+msgid "Your site did not answer. Check the internet and press again."
+msgstr "サイトから応答がありません。インターネットの接続を確認して、もう一度押してください。"
+
+msgid "Your site did not answer, so we do not know whether this was saved. What you typed is still here. Reload the page and look."
+msgstr "サイトから応答がなかったため、保存できたかどうかわかりません。入力した内容は入力欄に残っています。ページを再読み込みして確認してください。"
+
+msgid "Preparing the screen…"
+msgstr "画面を準備しています…"
+
+msgid "Up"
+msgstr "上へ"
+
+msgid "Alt Text: picture descriptions"
+msgstr "Alt Text：画像の説明"
+
+msgid "Write to the developer"
+msgstr "開発者に連絡する"
+
+msgid "(opens in a new tab)"
+msgstr "（新しいタブで開きます）"
+
+msgid "The plugin Alt Text is ready."
+msgstr "プラグイン Alt Text の準備ができました。"
+
+msgid "In the paid plugin, artificial intelligence looks at the picture itself and describes it."
+msgstr "有料版のプラグインでは、AI（人工知能）が画像そのものを見て説明します。"
+
+msgid "See what the paid plugin can do"
+msgstr "有料版のプラグインでできることを見る"
+
+msgid "Do not show this line again"
+msgstr "この行を今後表示しない"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Alt Text: settings"
+msgstr "Alt Text：設定"
+
+msgid "You are not allowed to do this. Ask the person who runs the site."
+msgstr "あなたにはこの操作の権限がありません。サイトを管理している人に頼んでください。"
+
+msgid "The plugin is working…"
+msgstr "プラグインが作業中です…"
+
+msgid "The language of the plugin"
+msgstr "プラグインの言語"
+
+msgid "Save the settings"
+msgstr "設定を保存"
+
+msgid "Descriptions made from the names of the pictures"
+msgstr "画像の名前から作る説明"
+
+msgid "Google understands a picture by its description. The plugin makes such a description from the name of the picture, on your own site, and sends nothing anywhere for it."
+msgstr "Google は説明を読んで画像を理解します。プラグインは、あなたのサイト内で画像の名前からそうした説明を作ります。そのためにどこかへ何かを送ることはありません。"
+
+msgid "Pictures without a description"
+msgstr "説明のない画像"
+
+msgid "New pictures"
+msgstr "新しい画像"
+
+msgid "Make a description for new pictures by itself"
+msgstr "新しい画像の説明をプラグインに自動で作らせる"
+
+msgid "A description that a picture already has does not change."
+msgstr "画像にすでに付いている説明は変わりません。"
+
+msgid "Button on the page of a picture"
+msgstr "画像のページに出すボタン"
+
+msgid "Show the button “Make a description from the picture name”"
+msgstr "「画像の名前から説明を作る」ボタンを表示する"
+
+msgid "The button is switched on now. It stands on the page where one picture is edited, under the field for the description. The small window of “Media” does not have this button."
+msgstr "現在、このボタンは有効です。画像を個別に編集するページの、説明の入力欄の下にあります。「メディア」の小さいウィンドウにはこのボタンはありません。"
+
+msgid "The button is switched off now. The list of pictures without a description works without this button."
+msgstr "現在、このボタンは無効です。説明のない画像の一覧は、このボタンがなくても使えます。"
+
+msgid "See this button on the page of your newest picture"
+msgstr "いちばん新しい画像のページでこのボタンを見る"
+
+msgid "If you delete the plugin"
+msgstr "プラグインを削除するとき"
+
+msgid "Also delete the settings of the plugin and its lists of the descriptions it made"
+msgstr "プラグインの設定と、プラグインが作った説明の一覧も削除する"
+
+msgid "All descriptions of your pictures in “Media”"
+msgstr "「メディア」にある画像のすべての説明"
+
+msgid "The settings of the plugin"
+msgstr "プラグインの設定"
+
+msgid "The lists of the descriptions the plugin made and you removed"
+msgstr "プラグインが作り、あなたが削除した説明の一覧"
+
+msgid "Descriptions of the pictures in the articles written before: they stay only in “Media”"
+msgstr "以前に書いた記事の画像の説明：「メディア」にだけ残ります"
+
+msgid "Install the plugin again, and everything is in its place. We advise you to leave it so."
+msgstr "プラグインをもう一度インストールすれば、すべて元どおりになります。このままにしておくことをおすすめします。"
+
+msgid "The lists of the descriptions the plugin made and you removed: you can no longer bring those back"
+msgstr "プラグインが作り、あなたが削除した説明の一覧：削除した説明はもう元に戻せなくなります"
+
+msgid "Will stay"
+msgstr "残るもの"
+
+msgid "Will go"
+msgstr "消えるもの"
+
+msgid "The settings are saved."
+msgstr "設定を保存しました。"
+
+msgid "Your site could not save the change. What was chosen before still works. Press “Save the settings” again."
+msgstr "サイトが変更を保存できませんでした。今は前に選んだ設定が使われています。もう一度「設定を保存」を押してください。"
+
+msgid "This function is switched on now. You upload a picture, and the plugin makes a description from its name, if the name says what is in the picture. If you upload the picture into an article, it gets the description when you publish or update the article. A picture waits for you in the list of pictures without a description if its name is only the title of the article, has a number that may only count the pictures, or is in other letters than your site."
+msgstr "現在、この機能は有効です。画像をアップロードすると、名前から何が写っているかわかる場合は、プラグインがその名前から説明を作ります。記事の中に画像をアップロードした場合は、記事を公開または更新したときに説明が付きます。名前が記事のタイトルそのままの画像、名前に画像を数えるだけかもしれない番号がある画像、サイトと違う文字で名前が付いた画像は、説明のない画像の一覧であなたを待ちます。"
+
+msgid "This function is switched off now: the plugin does not make descriptions for new pictures."
+msgstr "現在、この機能は無効です。プラグインは新しい画像の説明を作りません。"
+
+msgid "Make a description from the picture name"
+msgstr "画像の名前から説明を作る"
+
+msgid "The plugin is making a description…"
+msgstr "プラグインが説明を作っています…"
+
+msgid "The plugin has made a description. Read it. If the description fits the picture, press “Update” on this page: without this the description is not saved."
+msgstr "プラグインが説明を作りました。内容を読んでください。説明が画像に合っていれば、このページの「更新」を押してください。押さないと説明は保存されません。"
+
+msgid "This picture already has a description. The plugin does not change it."
+msgstr "この画像にはすでに説明があります。プラグインは説明を変更しません。"
+
+msgid "While the plugin was making a description, you began to write your own. Your description stays."
+msgstr "プラグインが説明を作っている間に、ご自分で説明を書き始めました。書いた説明はそのまま残ります。"
+
+msgid "Your site did not answer, and the plugin could not make a description. Try again."
+msgstr "サイトから応答がなく、プラグインは説明を作れませんでした。もう一度お試しください。"
+
+msgid "This button is switched off in the settings of the plugin Alt Text."
+msgstr "このボタンは、プラグイン Alt Text の設定で無効になっています。"
+
+msgid "There is no such picture on the site."
+msgstr "そのような画像はサイトにありません。"
+
+msgid "The name of the picture has letters this site cannot keep: %s. Write the description yourself, without these letters."
+msgstr "画像の名前に、このサイトで保存できない文字があります：%s。これらの文字を使わずに、ご自分で説明を書いてください。"
+
+msgid "The name of the picture is written in other letters than your site, so it tells your readers nothing. Write the description yourself: one short sentence about what is in the picture."
+msgstr "画像の名前がサイトと違う文字で書かれているため、読者には何も伝わりません。ご自分で説明を書いてください。画像に写っているものを短い一文で表します。"
+
+msgid "Several pictures on your site have the same name, only the number may differ. It does not say what is in this very picture. Write the description yourself: one short sentence about what is in the picture."
+msgstr "サイトには同じ名前の画像がいくつかあり、違うのは番号だけのこともあります。名前からは、この画像に何が写っているかわかりません。ご自分で説明を書いてください。画像に写っているものを短い一文で表します。"
+
+msgid "The name of the picture does not say what is in it. Write the description yourself: one short sentence about what is in the picture."
+msgstr "画像の名前からは、何が写っているかわかりません。ご自分で説明を書いてください。画像に写っているものを短い一文で表します。"
+
+msgid "the AI"
+msgstr "AI（人工知能）"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "Yours"
+msgstr "自分で作成"
+
+msgid "From names"
+msgstr "名前から"
+
+msgid "By the AI"
+msgstr "AI が作成"
+
+msgid "Removed"
+msgstr "削除済み"
+
+msgid "the plugin, from the name of the picture"
+msgstr "プラグイン（画像の名前から）"
+
+msgid "you"
+msgstr "あなた"
+
+msgid "a person: %s"
+msgstr "人：%s"
+
+msgid "a person"
+msgstr "人"
+
+msgid "a person or another plugin"
+msgstr "人または別のプラグイン"
+
+msgid "All descriptions (%s)"
+msgstr "すべての説明（%s）"
+
+msgid "What is in the picture?"
+msgstr "画像には何が写っていますか？"
+
+msgid "Save the description"
+msgstr "説明を保存"
+
+msgid "Close without saving"
+msgstr "保存せずに閉じる"
+
+msgid "The field is empty. Write what is in the picture."
+msgstr "入力欄が空です。画像に何が写っているかを書いてください。"
+
+msgid "While you were writing, somebody else changed this description. You see the other text above the field, and your text is still in the field. If you press “Save the description”, your text replaces the other one."
+msgstr "書いている間に、ほかの人がこの説明を変更しました。ほかの人のテキストは入力欄の上に表示され、あなたのテキストは入力欄に残っています。「説明を保存」を押すと、ほかの人のテキストはあなたのテキストに置き換わります。"
+
+msgid "Your site could not save the description. Your text is still in the field: press “Save the description” again."
+msgstr "サイトが説明を保存できませんでした。テキストは入力欄に残っています。もう一度「説明を保存」を押してください。"
+
+msgid "All descriptions of your pictures:"
+msgstr "画像のすべての説明："
+
+msgid "Here is every picture that has a description, whoever wrote it. Beside each one you see who. You can find a description, change it, remove it and bring it back."
+msgstr "ここには、誰が書いたかに関係なく、説明の付いた画像がすべて表示されます。それぞれの横に、誰の説明かが表示されます。説明は、探す、変更する、削除する、元に戻すことができます。"
+
+msgid "The button that ticks all does not tick descriptions a person wrote. To remove such a description, tick it yourself or open “Yours”."
+msgstr "すべてにチェックを付けるボタンは、人が書いた説明にはチェックを付けません。そのような説明を削除するには、自分でチェックを付けるか、「自分で作成」を開いてください。"
+
+msgid "Change"
+msgstr "変更"
+
+msgid "Description"
+msgstr "説明"
+
+msgid "Who wrote it"
+msgstr "書いた人"
+
+msgid "Picture"
+msgstr "画像"
+
+msgid "Where it stands"
+msgstr "使われている場所"
+
+msgid "The picture “%s” has no description now."
+msgstr "画像「%s」の説明はなくなりました。"
+
+msgid "A person has written another description of this picture, so it stays: “%s”."
+msgstr "この画像には人が別の説明を書いたため、その説明を残します：「%s」。"
+
+msgid "The plugin does not have the old words of this picture any more. Write a new description."
+msgstr "この画像の以前の説明は、もうプラグインに残っていません。新しい説明を書いてください。"
+
+msgid "For example: two gold rings on a wooden table"
+msgstr "例：木のテーブルの上の二つの金の指輪"
+
+msgid "Change the description"
+msgstr "説明を変更する"
+
+msgid "Put it back as it was"
+msgstr "元に戻す"
+
+msgid "It is as it was: this picture has no description."
+msgstr "元に戻りました。この画像には説明がありません。"
+
+msgid "Saved: this picture has a description now."
+msgstr "保存しました。この画像に説明が付きました。"
+
+msgid "Your site could not save the change. What is done stays done: press the button again, and the rest follows."
+msgstr "サイトが変更を保存できませんでした。終わった分はそのままです。もう一度ボタンを押すと、残りの作業が続きます。"
+
+msgid "Pictures ticked: %s"
+msgstr "チェックを付けた画像：%s枚"
+
+msgid "Untick all pictures"
+msgstr "すべての画像のチェックを外す"
+
+msgid "Add descriptions to the ticked pictures"
+msgstr "チェックを付けた画像に説明を追加する"
+
+msgid "Nothing is ticked yet: tick “It fits”."
+msgstr "まだ何もチェックされていません。「合っている」にチェックを付けてください。"
+
+msgid "Adding: %1$s of %2$s"
+msgstr "追加中：%2$s件中%1$s件"
+
+msgid "Removing: %1$s of %2$s"
+msgstr "削除中：%2$s件中%1$s件"
+
+msgid "Bringing back: %1$s of %2$s"
+msgstr "元に戻しています：%2$s件中%1$s件"
+
+msgid "Not touched, because somebody has described them meanwhile: %s."
+msgstr "その間に誰かが説明を書いたため、手を付けませんでした：%s件。"
+
+msgid "Not described, because they are no longer on the site or their name has changed: %s."
+msgstr "画像がサイトからなくなったか名前が変わったため、説明を付けませんでした：%s件。"
+
+msgid "While you were looking at this page, the number of pictures without a description changed. Nothing was added. Look at the new number and press the button again."
+msgstr "このページを見ている間に、説明のない画像の数が変わりました。何も追加していません。新しい数を確認して、もう一度ボタンを押してください。"
+
+msgid "Descriptions removed: %s"
+msgstr "削除した説明：%s件"
+
+msgid "Not removed, because a person has changed them: %s."
+msgstr "人が変更したため、削除しませんでした：%s件。"
+
+msgid "Descriptions brought back: %s"
+msgstr "元に戻した説明：%s件"
+
+msgid "Do not close this page."
+msgstr "このページを閉じないでください。"
+
+msgid "Descriptions added: %s"
+msgstr "追加した説明：%s件"
+
+msgid "Your site could not do it: the description still stands on the picture. Press the button again."
+msgstr "サイトで削除できませんでした。説明は画像に付いたままです。もう一度ボタンを押してください。"
+
+msgid "Show these descriptions"
+msgstr "これらの説明を表示"
+
+msgid "Every picture of this list has a description now."
+msgstr "この一覧の画像には、すべて説明が付きました。"
+
+msgid "Find a picture"
+msgstr "画像を探す"
+
+msgid "For example: apples"
+msgstr "例：りんご"
+
+msgid "Nothing is found. Try only a part of the word."
+msgstr "見つかりませんでした。言葉の一部だけでお試しください。"
+
+msgid "While you were writing, the plugin added a description of its own. You see it above the field, and your text is still in the field. If you press “Save the description”, your text replaces it."
+msgstr "書いている間に、プラグインが説明を追加しました。その説明は入力欄の上に表示され、あなたのテキストは入力欄に残っています。「説明を保存」を押すと、その説明はあなたのテキストに置き換わります。"
+
+msgid "Your site could not save the descriptions. The descriptions already added stay. Press the button again: the plugin goes on with the rest."
+msgstr "サイトが説明を保存できませんでした。追加済みの説明はそのまま残ります。もう一度ボタンを押すと、プラグインが残りの作業を続けます。"
+
+msgid "Your site did not answer. The descriptions already added stay. Press the button again: the plugin goes on with the rest."
+msgstr "サイトから応答がありません。追加済みの説明はそのまま残ります。もう一度ボタンを押すと、プラグインが残りの作業を続けます。"
+
+msgid "Your site stopped answering. What is done stays done: press the button again, and the rest follows."
+msgstr "サイトが応答しなくなりました。終わった分はそのままです。もう一度ボタンを押すと、残りの作業が続きます。"
+
+msgid "Descriptions not added: %s"
+msgstr "追加できなかった説明：%s件"
+
+msgid "Nothing is saved yet. The sign “<” stands right before a letter, and a browser takes that for code. Put a space after “<” and press “Save the description” again."
+msgstr "まだ何も保存されていません。記号「<」が文字のすぐ前にあるため、ブラウザがコードと見なします。「<」の後にスペースを入れて、もう一度「説明を保存」を押してください。"
+
+msgid "This will take about %s minute."
+msgid_plural "This will take about %s minutes."
+msgstr[0] "所要時間は約%s分です。"
+
+msgid "About %s minute is left."
+msgid_plural "About %s minutes are left."
+msgstr[0] "残り約%s分です。"
+
+msgid "Add a description to %s picture"
+msgid_plural "Add descriptions to %s pictures"
+msgstr[0] "%s枚の画像に説明を追加する"
+
+msgid "Tick %s picture"
+msgid_plural "Tick all %s pictures"
+msgstr[0] "全%s枚の画像にチェックを付ける"
+
+msgid "picture: the plugin proposes a description made from its name"
+msgid_plural "pictures: the plugin proposes descriptions made from their names"
+msgstr[0] "枚の画像：プラグインが名前から作った説明を提案しています"
+
+msgid "%s picture: check the description"
+msgid_plural "%s pictures: check the descriptions"
+msgstr[0] "%s枚の画像：説明を確認してください"
+
+msgid "No such pictures are left"
+msgstr "そうした画像はもうありません"
+
+msgid "%s picture: describe it yourself"
+msgid_plural "%s pictures: describe them yourself"
+msgstr[0] "%s枚の画像：ご自分で説明してください"
+
+msgid "%s description is ready"
+msgid_plural "%s descriptions are ready"
+msgstr[0] "%s件の説明があります"
+
+msgid "There is no description yet"
+msgstr "説明はまだありません"
+
+msgid "picture is waiting for your description"
+msgid_plural "pictures are waiting for your description"
+msgstr[0] "枚の画像があなたの説明を待っています"
+
+msgid "Put it back as it was: remove %s description"
+msgid_plural "Put it back as it was: remove %s descriptions"
+msgstr[0] "元に戻す：%s件の説明を削除"
+
+msgid "Bring back %s description"
+msgid_plural "Bring back %s descriptions"
+msgstr[0] "%s件の説明を元に戻す"
+
+msgid "Remove the ticked %s description"
+msgid_plural "Remove the ticked %s descriptions"
+msgstr[0] "チェックを付けた%s件の説明を削除する"
+
+msgid "All descriptions"
+msgstr "すべての説明"
+
+msgid "Let your pictures bring readers from Google"
+msgstr "画像で Google から読者を呼び込みましょう"
+
+msgid "Describe the pictures yourself, without AI"
+msgstr "AI を使わず、自分で画像を説明する"
+
+msgid "Descriptions from the names of the pictures, without AI"
+msgstr "AI を使わず、画像の名前から作る説明"
+
+msgid "The names of your pictures do not say what is in them, so the best description is yours. Write or dictate one short sentence about each picture. The plugin puts it into “Media” and into the articles where this picture stands. This costs nothing."
+msgstr "画像の名前からは何が写っているかわからないため、いちばん良い説明を付けられるのはあなたです。画像ごとに短い一文を書くか、音声で入力してください。プラグインがそれを「メディア」と、この画像がある記事に入れます。費用はかかりません。"
+
+msgid "The plugin does not look at the picture itself, but at its name. If a picture is called “Gold ring”, the plugin makes a description out of it. A name like “IMG_2045” says nothing, so it is better that you describe such a picture. This costs nothing, and nothing is sent anywhere."
+msgstr "プラグインは画像そのものではなく、名前を見ます。画像の名前が「金の指輪」なら、プラグインはそこから説明を作ります。「IMG_2045」のような名前では何もわからないので、そうした画像はご自分で説明するほうがよいでしょう。費用はかからず、どこにも何も送られません。"
+
+msgid "Every picture you may change has a description"
+msgstr "あなたが変更できる画像には、すべて説明があります"
+
+msgid "Every picture on your site has a description"
+msgstr "サイトの画像には、すべて説明があります"
+
+msgid "There are no pictures on your site yet"
+msgstr "サイトにはまだ画像がありません"
+
+msgid "There is nothing to do now. When you upload a new picture, open this page again."
+msgstr "今することはありません。新しい画像をアップロードしたら、このページをもう一度開いてください。"
+
+msgid "Pictures of other people"
+msgstr "ほかの人の画像"
+
+msgid "The plugin makes descriptions for new pictures by itself, from their names. You can switch this off in the settings."
+msgstr "プラグインは、新しい画像の名前から自動で説明を作ります。この機能は設定でオフにできます。"
+
+msgid "The plugin can also make descriptions for new pictures by itself, from their names. You switch this on in the settings."
+msgstr "プラグインは、新しい画像の名前から自動で説明を作ることもできます。この機能は設定でオンにします。"
+
+msgid "Open the settings of the plugin"
+msgstr "プラグインの設定を開く"
+
+msgid "What you get"
+msgstr "得られるもの"
+
+msgid "New readers from Google."
+msgstr "Google からの新しい読者。"
+
+msgid "Google understands your pictures better and can show them in its search."
+msgstr "Google が画像をよりよく理解し、検索結果に表示できるようになります。"
+
+msgid "Blind people can use your site too."
+msgstr "目の見えない人もサイトを利用できます。"
+
+msgid "Their program reads the description of a picture aloud."
+msgstr "そうした人が使うソフトは、画像の説明を読み上げます。"
+
+msgid "How it works"
+msgstr "しくみ"
+
+msgid "You write or dictate one short sentence about a picture, for example “Two gold rings on a wooden table”."
+msgstr "画像について短い一文を書くか、音声で入力します。たとえば「木のテーブルの上の二つの金の指輪」です。"
+
+msgid "The plugin makes a short description of a picture from its name, for example “Two gold rings on a wooden table”."
+msgstr "プラグインが画像の名前から短い説明を作ります。たとえば「木のテーブルの上の二つの金の指輪」です。"
+
+msgid "You only check it."
+msgstr "あなたは確認するだけです。"
+
+msgid "On the page itself the description is not seen."
+msgstr "ページ上には説明は表示されません。"
+
+msgid "Descriptions a person wrote do not change."
+msgstr "人が書いた説明は変わりません。"
+
+msgid "%s picture without a description was uploaded by another person, and you may not change it. An editor or an administrator of the site can describe it."
+msgid_plural "%s pictures without a description were uploaded by other people, and you may not change them. An editor or an administrator of the site can describe them."
+msgstr[0] "説明のない画像%s枚は、ほかの人がアップロードしたもので、あなたは変更できません。サイトの編集者か管理者が説明を付けられます。"
+
+msgid "The plugin understood the name"
+msgstr "プラグインが名前を理解できた画像"
+
+msgid "Waiting for your words"
+msgstr "あなたの言葉を待っている画像"
+
+msgid "Read the description. Does it fit the picture? Tick “It fits”: only the ticked descriptions are added."
+msgstr "説明を読んでください。画像に合っていますか？「合っている」にチェックを付けてください。チェックを付けた説明だけがサイトに追加されます。"
+
+msgid "They are made only from the names, nobody has looked at the pictures."
+msgstr "説明は名前だけから作られていて、画像そのものは誰も見ていません。"
+
+msgid "You can change your mind later: every description you add here stands on the tab “All descriptions”, and there you remove one or all of them."
+msgstr "あとから考えを変えることもできます。ここで追加した説明はすべて「すべての説明」タブにあり、そこで一つずつ、またはすべて削除できます。"
+
+msgid "Look at the picture, write or dictate one short sentence and press “Save the description”."
+msgstr "画像を見て、短い一文を書くか音声で入力し、「説明を保存」を押してください。"
+
+msgid "The name is written in other letters than your site, for example “%s”."
+msgstr "名前がサイトと違う文字で書かれています。たとえば「%s」です。"
+
+msgid "Several pictures have the same name, only the number may differ, for example “%s”."
+msgstr "いくつかの画像が同じ名前で、違うのは番号だけのこともあります。たとえば「%s」です。"
+
+msgid "The name does not say what is in the picture, for example “%s”."
+msgstr "名前からは何が写っているかわかりません。たとえば「%s」です。"
+
+msgid "This site cannot keep these letters of the name “%1$s”: %2$s. Write the description without them."
+msgstr "このサイトでは、名前「%1$s」の中のこれらの文字を保存できません：%2$s。これらを使わずに説明を書いてください。"
+
+msgid "Why the plugin does not offer a description of its own:"
+msgstr "プラグインがこれらの画像に説明を提案しない理由："
+
+msgid "Show the picture bigger"
+msgstr "画像を大きく表示する"
+
+msgid "This is the title of an article. Does it fit the picture?"
+msgstr "これは記事のタイトルです。画像に合っていますか？"
+
+msgid "This description is made from the name of the picture. Does it fit?"
+msgstr "この説明は画像の名前から作られています。合っていますか？"
+
+msgid "It fits"
+msgstr "合っている"
+
+msgid "Open the page of this picture"
+msgstr "この画像のページを開く"
+
+msgid "I will write it myself"
+msgstr "自分で書く"
+
+msgid "In the article: %s"
+msgstr "記事：%s"
+
+msgid "On the page: %s"
+msgstr "固定ページ：%s"
+
+msgid "Show more pictures"
+msgstr "画像をさらに表示"
+
+msgid "Done: %s picture now has a description."
+msgid_plural "Done: %s pictures now have descriptions."
+msgstr[0] "完了しました。%s枚の画像に説明が付きました。"
+
+msgid "You have not ticked any picture, so no description was added. Tick “It fits” beside a picture and press the button again."
+msgstr "どの画像にもチェックが付いていないため、説明は追加されませんでした。画像の横の「合っている」にチェックを付けて、もう一度ボタンを押してください。"
+
+msgid "Your site could not save the changes. The descriptions of the pictures have not changed. Try again."
+msgstr "サイトが変更を保存できませんでした。画像の説明は変わっていません。もう一度お試しください。"
+
+msgid "Find a description"
+msgstr "説明を探す"
+
+msgid "Which descriptions to show"
+msgstr "表示する説明の種類"
+
+msgid "Nothing is found here. Try only a part of the word, or press “All” above."
+msgstr "ここでは見つかりませんでした。言葉の一部だけで探すか、上の「すべて」を押してください。"
+
+msgid "Tick %s description"
+msgid_plural "Tick all %s descriptions"
+msgstr[0] "全%s件の説明にチェックを付ける"
+
+msgid "%s description ticked"
+msgid_plural "%s descriptions ticked"
+msgstr[0] "%s件の説明にチェック中"
+
+msgid "A description you remove can be brought back at once."
+msgstr "削除した説明は、すぐに元に戻せます。"
+
+msgid "Tick the description “{w}”"
+msgstr "説明「{w}」にチェックを付ける"
+
+msgid "Remove the description"
+msgstr "説明を削除"
+
+msgid "%s description by a person is not ticked."
+msgid_plural "%s descriptions by a person are not ticked."
+msgstr[0] "人が書いた説明%s件はチェックなし"
+
+msgid "There are no such descriptions now. Choose another list above, or first describe the pictures."
+msgstr "今はそのような説明はありません。上の別の一覧を選ぶか、先に画像に説明を付けてください。"
+
+msgid "The description is removed"
+msgstr "説明を削除しました"
+
+msgid "%s description is removed"
+msgid_plural "%s descriptions are removed"
+msgstr[0] "%s件の説明を削除しました"
+
+msgid "%s description is back"
+msgid_plural "%s descriptions are back"
+msgstr[0] "%s件の説明が元に戻りました"
+
+msgid "Where your descriptions stand"
+msgstr "説明が使われている場所"
+
+msgid "A description also reaches the pictures that already stand in your articles, old articles too. You do not have to open them."
+msgstr "説明は、すでに記事に入っている画像にも反映されます。古い記事も同じです。記事を開く必要はありません。"
+
+msgid "The text of your articles does not change."
+msgstr "記事の本文は変わりません。"
+
+msgid "If a person wrote a description of a picture in the article itself, that description stays there."
+msgstr "記事の中で人が画像の説明を書いた場合は、その説明がそのまま残ります。"
+
+msgid "If you switch off the plugin, the descriptions stay in “Media”, but the pictures in the articles written before are without them again."
+msgstr "プラグインを停止しても、説明は「メディア」に残りますが、以前に書いた記事の画像は、また説明のない状態になります。"
+
+msgid "Your site shows readers kept copies of its pages"
+msgstr "サイトは、保存しておいたページのコピーを読者に表示しています"
+
+msgid "The plugin %s keeps these copies. Until it makes them anew, Google and readers get the old pages, without the new descriptions."
+msgstr "このコピーを保存しているのはプラグイン %s です。コピーが作り直されるまで、Google と読者には新しい説明のない古いページが表示されます。"
+
+msgid "When you have finished with the descriptions, press the button."
+msgstr "説明の作業が終わったら、ボタンを押してください。"
+
+msgid "When you have finished with the descriptions, ask the person who runs the site to clear the cache."
+msgstr "説明の作業が終わったら、サイトを管理している人にキャッシュの削除を頼んでください。"
+
+msgid "Asking for new pages…"
+msgstr "新しいページを依頼しています…"
+
+msgid "Show the new descriptions on all pages"
+msgstr "すべてのページに新しい説明を表示する"
+
+msgid "Done: the plugin %s makes every page anew when somebody opens it, with the descriptions."
+msgstr "完了しました。プラグイン %s は、誰かがページを開くたびに、説明を入れてそのページを作り直します。"
+
+msgid "The plugin %s did not do it. Open its page and press the button that clears the cache there."
+msgstr "プラグイン %s ではできませんでした。そのプラグインのページを開いて、キャッシュを削除するボタンを押してください。"
+
+msgid "We do not know which plugin or hosting keeps these copies, so we cannot make them anew ourselves. When you have finished with the descriptions, clear the cache in the place where it was switched on."
+msgstr "どのプラグインやレンタルサーバーがこのコピーを保存しているのかわからないため、こちらでは作り直せません。説明の作業が終わったら、キャッシュを有効にした場所でキャッシュを削除してください。"
+
+msgid "This site cannot keep these letters: %s. Write the description without them. Your text is still in the field."
+msgstr "このサイトではこれらの文字を保存できません：%s。これらを使わずに説明を書いてください。入力した文章は入力欄に残っています。"
+
+msgid "Now the plugin speaks: %s"
+msgstr "プラグインの言語：%s"
+
+msgid "The language has not changed: your site did not save the choice. Press once more."
+msgstr "言語は変わっていません。サイトが選択を保存できませんでした。もう一度押してください。"
+
+msgid "The language will change as soon as this work is finished."
+msgstr "この作業が終わると、言語が切り替わります。"
+
+msgid "What you typed here is not saved yet and would be lost. Save it first, or press once more to change the language without it."
+msgstr "ここに入力した内容はまだ保存されていないため、失われます。先に保存するか、もう一度押すと保存せずに言語を切り替えます。"
+
+msgid "Language of the plugin"
+msgstr "プラグインの言語"
+
+msgid "In which language should the plugin talk to you?"
+msgstr "プラグインの表示言語を選んでください"
+
+msgid "As in WordPress: %s"
+msgstr "WordPress と同じ：%s"
+
+msgid "Show in this language"
+msgstr "この言語で表示"
+
+msgid "You have chosen %1$s. This plugin does not speak it yet, so it speaks %2$s."
+msgstr "%1$s が選ばれていますが、このプラグインはまだ対応していないため、%2$s で表示します。"
+
+msgid "Chosen once, it works in every Newsagent plugin that has this choice. It is only for you: WordPress and other people on the site keep their language."
+msgstr "一度選ぶだけで、この選択がある Newsagent のすべてのプラグインに反映されます。あなただけの設定です。WordPress とサイトのほかの人の言語は変わりません。"
+
+msgid "Two copies of the plugin Alt Text are switched on, and only the first copy works. Switch off the second copy."
+msgstr "プラグイン Alt Text が二つ有効になっていますが、動くのは一つ目だけです。二つ目を停止してください。"
+
+msgid "Finds the pictures without a description, for Google and for blind people. Makes a description out of a clear name; the others you write or dictate on one page. Does not change descriptions a person wrote."
+msgstr "説明のない画像を見つけ、Google や目の見えない人に伝わるようにします。わかりやすい名前からは説明を作り、そのほかは一つのページで書くか音声で入力します。人が書いた説明は変えません。"
+
+msgid "Newsagent Alt Text"
+msgstr "Newsagent Alt Text"

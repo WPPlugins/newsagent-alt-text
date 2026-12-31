@@ -1,0 +1,53 @@
+/* Text field block 1.1.0: one field, microphone and bin in its corner. Works from left to right and from right to left. */
+.nsat-field { display: block; max-width: 720px; margin: 0 0 14px; text-align: start; }
+.nsat-field [hidden] { display: none !important; }
+.nsat-field__frame { position: relative; }
+.nsat-field .nsat-field__text { display: block; box-sizing: border-box; width: 100%; max-width: none; min-height: 0; margin: 0; padding: 12px 14px; border: 2px solid #8c8f94; border-radius: 10px; background: #fff; color: #1d2327; font-family: inherit; font-size: 16px; line-height: 1.5; box-shadow: none; }
+.nsat-field.is-tall .nsat-field__text { min-height: 124px; padding-block-end: 62px; overflow: hidden; resize: none; }
+.nsat-field.is-line .nsat-field__text { height: 56px; padding: 0 116px 0 14px; } /* left and right: the text may run the other way than the page */
+[dir="rtl"] .nsat-field.is-line .nsat-field__text { padding: 0 14px 0 116px; }
+.nsat-field .nsat-field__text::placeholder { color: #646970; opacity: 1; }
+.nsat-field .nsat-field__text:focus { border-color: #2271b1; outline: 2px solid transparent; box-shadow: 0 0 0 1px #2271b1; }
+.nsat-field.is-listening .nsat-field__text { border-color: #7c3aed; box-shadow: 0 0 0 1px #22d3ee, 0 0 14px rgba(56, 189, 248, .45); }
+
+.nsat-field__bar { position: absolute; inset-block-end: 8px; inset-inline: 10px 8px; display: flex; align-items: center; justify-content: flex-end; gap: 6px; pointer-events: none; }
+.nsat-field.is-line .nsat-field__bar { inset-inline-start: auto; inset-block-end: 6px; }
+.nsat-field button { box-sizing: border-box; margin: 0; font-family: inherit; line-height: 1.3; cursor: pointer; pointer-events: auto; }
+.nsat-field__mic, .nsat-field__bin { display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex: 0 0 auto; min-width: 44px; height: 44px; padding: 0 10px; border: 0; border-radius: 22px; }
+.nsat-field__mic { background: #e7f1fb; color: #135e96; }
+.nsat-field__bin { background: #f0f0f1; color: #50575e; }
+.nsat-field__mic:hover { background: #cfe3f6; }
+.nsat-field__bin:hover { background: #fbe3e3; color: #b32d2e; }
+.nsat-field .nsat-field__bin:disabled { background: transparent; color: #a7aaad; cursor: default; }
+.nsat-field button:focus-visible { outline: 3px solid #2271b1; outline-offset: 2px; }
+.nsat-field__mic svg, .nsat-field__bin svg { width: 24px; height: 24px; fill: currentColor; }
+.nsat-field__waves, .nsat-field__hears { display: none; }
+.nsat-field.is-listening .nsat-field__mic { padding: 0 16px; background: linear-gradient(90deg, #0e7490, #7c3aed); color: #fff; }
+.nsat-field.is-listening .nsat-field__mic svg { display: none; }
+.nsat-field.is-listening .nsat-field__waves { display: inline-flex; align-items: center; gap: 3px; height: 22px; }
+.nsat-field__waves span { width: 4px; height: 100%; border-radius: 2px; background: #fff; transform: scaleY(.3); animation: nsat-field-wave .9s ease-in-out infinite; }
+.nsat-field__waves span:nth-child(2) { animation-delay: -.25s; }
+.nsat-field__waves span:nth-child(3) { animation-delay: -.5s; }
+.nsat-field__waves span:nth-child(4) { animation-delay: -.7s; }
+.nsat-field.is-tall.is-listening .nsat-field__hears { display: inline; font-size: 16px; font-weight: 700; }
+@keyframes nsat-field-wave { 0%, 100% { transform: scaleY(.3); } 50% { transform: scaleY(1); } }
+
+.nsat-field__back { min-height: 44px; padding: 0 14px; border: 2px solid #2271b1; border-radius: 22px; background: #fff; color: #135e96; font-size: 15px; font-weight: 600; }
+.nsat-field__back:hover { background: #e7f1fb; }
+.nsat-field .nsat-field__first { margin-block-start: 8px; }
+.nsat-field .nsat-field__first:disabled { border-color: #c3c4c7; background: #f6f7f7; color: #646970; cursor: default; }
+.nsat-field__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; }
+.nsat-field .nsat-field__save { min-height: 44px; margin-block-start: 8px; padding: 8px 22px; border: 2px solid #2271b1; border-radius: 8px; background: #2271b1; color: #fff; font-size: 16px; font-weight: 600; }
+.nsat-field .nsat-field__save:hover { background: #135e96; border-color: #135e96; }
+.nsat-field .nsat-field__save.is-saved { border-color: #00602f; background: #e6f6ec; color: #00602f; cursor: default; }
+.nsat-field .nsat-field__save.is-saved::before { content: "\2713"; margin-inline-end: 6px; }
+.nsat-field .nsat-field__status { flex: 1 1 240px; margin: 6px 0 0; padding: 0; color: #50575e; font-size: 14px; line-height: 1.45; overflow-wrap: anywhere; }
+.nsat-field .nsat-field__status:empty { display: none; }
+.nsat-field .nsat-field__status.is-bad { color: #a02622; font-weight: 600; }
+.nsat-field .nsat-field__status.is-good { color: #00602f; font-weight: 600; }
+
+@media (max-width: 600px) { .nsat-field { max-width: none; } }
+@media (prefers-reduced-motion: reduce) {
+	.nsat-field__waves span { animation: none; transform: scaleY(.6); }
+	.nsat-field__waves span:nth-child(2n) { transform: scaleY(1); }
+}

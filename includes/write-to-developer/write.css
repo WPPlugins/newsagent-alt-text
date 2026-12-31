@@ -1,0 +1,23 @@
+/* The button «Write to the developer»: the same in every plugin that uses it. */
+.wrap .page-title-action.newsagent-write {
+	display: inline-block;
+	white-space: normal;
+}
+/* Under a message; also a span, where a script puts it inside a paragraph. */
+.newsagent-write-line {
+	display: block;
+	margin: 8px 0;
+}
+@media screen and (max-width: 782px) {
+	.wrap .page-title-action.newsagent-write,
+	.newsagent-write.button {
+		box-sizing: border-box;
+		min-height: 44px;
+		padding: 10px 14px;
+		line-height: 1.5;
+		white-space: normal;
+	}
+	.wrap .page-title-action.newsagent-write {
+		margin: 4px 0 8px;
+	}
+}

@@ -1,0 +1,30 @@
+/* Stay block 1.5.0: the button while the site works, the answer in the place of a row. */
+.nsat-stay-bars { display: inline-flex; align-items: flex-end; gap: 3px; width: 28px; height: 20px; margin-inline-end: 8px; vertical-align: -4px; }
+.nsat-stay-bars i { flex: 1; height: 100%; border-radius: 2px; background: currentColor; transform: scaleY(.3); transform-origin: 50% 100%; animation: nsat-stay-eq .8s ease-in-out infinite; }
+.nsat-stay-bars i:nth-child(2) { animation-delay: -.2s; }
+.nsat-stay-bars i:nth-child(3) { animation-delay: -.45s; }
+.nsat-stay-bars i:nth-child(4) { animation-delay: -.6s; }
+@keyframes nsat-stay-eq { 0%, 100% { transform: scaleY(.25); opacity: .65; } 50% { transform: scaleY(1); opacity: 1; } }
+.nsat-stay-busy { cursor: progress !important; pointer-events: none; }
+.nsat-stay-wait { min-height: 52px; margin: 0; padding: 14px; font-size: 16px; font-weight: 600; }
+.wrap .nsat-stay-row, .wrap .nsat-stay-row > td { background: #edfaef; vertical-align: middle; animation: nsat-stay-in .7s ease-out; }
+.wrap .nsat-stay-row [data-nsat-told] { margin: 0; border: 0; background: transparent; box-shadow: none; }
+.wrap .nsat-stay-up { display: inline-flex; align-items: center; min-height: 44px; margin: 0 0 10px; padding: 8px 18px; border: 1px solid #2271b1; border-radius: 4px; background: #e7f1fb; color: #135e96; font-family: inherit; font-size: 16px; font-weight: 600; line-height: 1.3; cursor: pointer; }
+.wrap .nsat-stay-up:hover { background: #d3e5f6; }
+.wrap .nsat-stay-up:focus-visible { outline: 3px solid #2271b1; outline-offset: 2px; }
+/* Until the scripts have drawn the screen, one line says so. A browser without scripts shows the screen at once; a script that never comes does not hide it for ever. */
+.nsat-stay-prep { display: none; }
+@media (scripting: enabled) {
+	[data-nsat-wait] > .nsat-stay-prep { display: flex; align-items: center; min-height: 60vh; margin: 0; padding: 0 28px; background: #fff; color: #1d2327; font-size: 20px; font-weight: 600; animation: nsat-stay-off 0s linear 45s forwards; }
+	[data-nsat-wait] > .nsat-stay-prep ~ * { visibility: hidden; height: 0; overflow: hidden; animation: nsat-stay-on 0s linear 45s forwards; }
+	[data-nsat-wait] > .nsat-stay-prep ~ .notice { visibility: visible; height: auto; }
+}
+@keyframes nsat-stay-off { to { display: none; min-height: 0; visibility: hidden; font-size: 0; } }
+@keyframes nsat-stay-on { to { visibility: visible; height: auto; overflow: visible; } }
+.wrap [data-nsat-told]:focus { outline: none; }
+.wrap [data-nsat-told]:focus-visible { outline: 2px solid #00602f; outline-offset: 2px; }
+@keyframes nsat-stay-in { from { background: #9be7a8; } }
+@media (prefers-reduced-motion: reduce) {
+	.nsat-stay-bars i { animation: none; transform: scaleY(.6); }
+	.wrap .nsat-stay-row, .wrap .nsat-stay-row > td { animation: none; }
+}

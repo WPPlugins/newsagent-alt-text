@@ -1,0 +1,105 @@
+/* Look block 1.4.0: one white sheet, a clear line before every section, links on one vertical line, what opens looks like a bar. */
+.nsat-look { --nsat-blue: var(--wp-admin-theme-color, #2271b1); --nsat-deep: var(--wp-admin-theme-color-darker-20, #135e96); color-scheme: only light; box-sizing: border-box; max-width: 1060px; margin: 0; padding: 24px 28px 36px; border: 1px solid #c3c4c7; border-top: 0; background: #fff; color: #1d2327; font-size: 16px; line-height: 1.5; text-align: start; }
+.nsat-look *, .nsat-look *::before, .nsat-look *::after { box-sizing: border-box; }
+.nsat-look [hidden] { display: none !important; }
+.nsat-look > section, .nsat-look > .nsat-sec, .nsat-look > form > section { max-width: none; min-width: 0; margin: 40px -28px 0; padding: 30px 28px 0; border: 0; border-top: 4px solid #1d2327; border-radius: 0; background: transparent; box-shadow: none; scroll-margin-top: 40px; }
+.nsat-look > .is-first, .nsat-look > form:first-child > .is-first { margin-top: 0; padding-top: 0; border-top: 0; }
+/* A part with nothing in it, or with nothing that is shown, is no empty card (1.4.0). */
+.nsat-look section:empty { display: none !important; }
+.nsat-look section:has(> [hidden]):not(:has(> :not([hidden]))) { display: none !important; }
+.nsat-look h2 { margin: 0 0 10px; padding: 0; font-size: 24px; font-weight: 600; line-height: 1.25; text-wrap: balance; overflow-wrap: anywhere; }
+.nsat-look h3 { margin: 20px 0 6px; font-size: 18px; line-height: 1.3; overflow-wrap: anywhere; }
+.nsat-look p, .nsat-look li, .nsat-look dd, .nsat-look label, .nsat-look .description { color: #1d2327; font-size: 16px; line-height: 1.5; overflow-wrap: anywhere; }
+.nsat-look p { max-width: 820px; margin: 0 0 12px; }
+.nsat-look .nsat-motion__count { color: #e6f1ff; } /* the running panel is dark */
+.nsat-look .notice.inline { box-sizing: border-box; max-width: 820px; }
+.nsat-look .description, .nsat-look .nsat-quiet { color: #50575e; font-size: 15px; }
+.nsat-look ul.nsat-dots { max-width: 820px; margin: 0 0 14px; padding-inline-start: 22px; list-style: disc; }
+.nsat-look ul.nsat-dots li { margin: 0 0 6px; }
+.nsat-look .button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; height: auto; margin: 0; padding: 8px 18px; font-size: 16px; font-weight: 600; line-height: 1.35; white-space: normal; vertical-align: middle; }
+.nsat-look .button.button-hero { min-height: 56px; margin-bottom: 14px; padding: 14px 30px; font-size: 19px; line-height: 1.35; }
+.nsat-look .button:disabled, .nsat-look .button[disabled] { border-color: #c3c4c7 !important; background: #f6f7f7 !important; color: #646970 !important; }
+.nsat-look :is(button, a, input, select, summary):focus-visible { outline: 3px solid var(--nsat-blue); outline-offset: 2px; }
+
+/* A tick and a round choice are drawn here, so that no dark theme of a browser or of Windows fills an empty one. */
+.nsat-look input[type="checkbox"], .nsat-look input[type="radio"] { -webkit-appearance: none; appearance: none; flex: 0 0 auto; display: inline-block; width: 24px; min-width: 24px; height: 24px; margin: 0; padding: 0; border: 2px solid #50575e; border-radius: 4px; background: #fff none center / 18px 18px no-repeat; box-shadow: none; vertical-align: middle; cursor: pointer; forced-color-adjust: none; }
+.nsat-look input[type="radio"] { border-radius: 50%; }
+.nsat-look input[type="checkbox"]::before, .nsat-look input[type="radio"]::before { content: none; }
+.nsat-look input[type="checkbox"]:checked { border-color: var(--nsat-blue); background-color: var(--nsat-blue); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M3.5 9.5l3.6 3.6 7.4-8' fill='none' stroke='%23fff' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+.nsat-look input[type="checkbox"]:indeterminate { border-color: var(--nsat-blue); background-color: var(--nsat-blue); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 9h10' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E"); }
+.nsat-look input[type="radio"]:checked { border-color: var(--nsat-blue); background-image: radial-gradient(var(--nsat-blue) 0 58%, transparent 62%); background-size: 16px 16px; }
+.nsat-look input:disabled { opacity: .55; cursor: default; }
+.nsat-look select, .nsat-look input[type="text"]:not([class*="field__"]), .nsat-look input[type="number"], .nsat-look input[type="password"] { max-width: 100%; min-height: 44px; padding: 0 12px; border: 1px solid #8c8f94; border-radius: 4px; background-color: #fff; color: #1d2327; font-size: 16px; }
+.nsat-look select { padding-inline-end: 30px; }
+.nsat-look .nsat-check { display: flex; gap: 12px; align-items: center; max-width: 820px; min-height: 44px; font-size: 16px; cursor: pointer; }
+.nsat-look .nsat-check small { color: #50575e; font-size: 15px; }
+
+/* GOES: every link on its own line, all on one vertical line at the left. */
+.nsat-look .nsat-go { display: grid; gap: 3px; max-width: 820px; margin: 0 0 18px; padding: 0; list-style: none; }
+.nsat-look .nsat-go li { margin: 0; }
+.nsat-look .nsat-go a { display: flex; align-items: center; min-height: 44px; padding: 8px 14px; background: #eef1fd; color: var(--nsat-deep); font-size: 16px; font-weight: 600; line-height: 1.4; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.nsat-look .nsat-go a:hover { background: #dde3fb; }
+.nsat-look .nsat-go.is-names { margin-bottom: 12px; }
+.nsat-look .nsat-go.is-names a { font-size: 16px; font-weight: 400; }
+.nsat-look .notice .nsat-go { margin: 8px 0; }
+
+/* OPENS on the spot: a bar as wide as the text and as tall as a button. Opened, it stays seen while the list is scrolled. */
+.nsat-look .nsat-open { max-width: 820px; margin: 0 0 22px; border: 1px solid var(--nsat-blue); border-radius: 10px; background: #fff; }
+.nsat-look .nsat-open[open] { padding: 0 14px 14px; }
+.nsat-look .nsat-open.is-wide { max-width: none; }
+.nsat-look .nsat-open > summary, .nsat-look .nsat-open-end { display: flex; justify-content: space-between; align-items: center; gap: 14px; width: 100%; min-height: 52px; margin: 0; padding: 10px 14px; border: 1px solid var(--nsat-blue); border-radius: 2px; background: #fff; color: var(--nsat-blue); font-family: inherit; font-size: 17px; font-weight: 600; line-height: 1.3; text-align: start; text-decoration: none; list-style: none; cursor: pointer; }
+.nsat-look .nsat-open > summary::-webkit-details-marker { display: none; }
+.nsat-look .nsat-open > summary { width: auto; border: 0; border-radius: 9px; }
+.nsat-look .nsat-open > summary .nsat-name { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+.nsat-look .nsat-open > summary .nsat-shown, .nsat-look .nsat-open > summary .nsat-shut { flex: none; margin-inline-end: -6px; font-size: 16px; }
+.nsat-look .nsat-open > summary::after { content: "\25BC"; flex: none; font-size: 15px; }
+.nsat-look .nsat-open[open] > summary::after { content: "\25B2"; }
+.nsat-look .nsat-open > summary:hover, .nsat-look .nsat-open-end:hover { background: #eef1fd; }
+.nsat-look .nsat-open[open] > summary { position: sticky; z-index: 6; top: var(--nsat-top, 32px); margin: 0 -14px 14px; border-bottom: 1px solid var(--nsat-blue); border-radius: 9px 9px 0 0; background: #e4e9fd; }
+.nsat-look .nsat-open > summary .nsat-shut, .nsat-look .nsat-open[open] > summary .nsat-shown { display: none; }
+.nsat-look .nsat-open[open] > summary .nsat-shut { display: inline; }
+.nsat-look .nsat-open-end { margin-top: 10px; border-radius: 8px; background: #e4e9fd; }
+.nsat-look .nsat-open-more { display: flex; align-items: center; width: 100%; min-height: 48px; margin: 8px 0 0; padding: 10px 14px; border: 1px solid var(--nsat-blue); border-radius: 2px; background: #fff; color: var(--nsat-blue); font-family: inherit; font-size: 16px; font-weight: 600; text-align: start; cursor: pointer; }
+
+/* An answer: green when it is done, seen at once. */
+.nsat-look .nsat-good { display: block; max-width: 820px; margin: 12px 0; padding: 12px 16px; border-inline-start: 6px solid #00602f; background: #edfaef; }
+.nsat-look .nsat-good p { margin: 0 0 8px; color: #00441f; }
+.nsat-look .nsat-good p:first-child { color: #00602f; font-size: 17px; font-weight: 700; }
+.nsat-look .nsat-good p:last-child { margin-bottom: 0; }
+
+/* Changed and not saved yet: said beside the changed thing, with the button that saves it. */
+.nsat-look .nsat-unsaved { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; max-width: 820px; margin: 8px 0 12px; padding: 12px 16px; border-inline-start: 6px solid #996800; background: #fcf6e3; }
+/* Its room stays while the button of the form is in sight. */
+.nsat-look [data-nsat-spent], .nsat-look [data-nsat-hush] { visibility: hidden; }
+.nsat-look .notice.inline.nsat-asks { border-inline-start: 6px solid #996800; background: #fcf6e3; }
+.nsat-look .nsat-unsaved p { flex: 1 1 280px; margin: 0; color: #4a3200; font-weight: 600; }
+
+.nsat-look .nsat-speak-set .nsat-speak-set__note { font-size: 15px; }
+
+/* Languages: a list to read, not to press. */
+.nsat-look .nsat-langs { columns: 200px auto; gap: 24px; max-width: 820px; margin: 0 0 16px; padding: 0; list-style: none; cursor: default; }
+.nsat-look .nsat-langs li { break-inside: avoid; margin: 0; padding: 5px 0; line-height: 1.4; }
+.nsat-look .nsat-langs small { color: #50575e; font-size: 15px; }
+.nsat-look .nsat-langs .is-mine, .nsat-look .nsat-langs .is-mine small { color: #00602f; font-weight: 600; }
+
+/* One of the languages is chosen: cards to press. */
+.nsat-look .nsat-choose { min-width: 0; margin: 0 0 16px; padding: 0; border: 0; }
+.nsat-look .nsat-choose__cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; max-width: 1000px; }
+.nsat-look .nsat-choose label { position: relative; display: grid; grid-template-columns: 24px minmax(0, 1fr); align-items: center; gap: 2px 10px; min-height: 72px; padding: 10px 12px; border: 2px solid #8c8f94; border-radius: 4px; background: #fff; cursor: pointer; }
+.nsat-look .nsat-choose label:hover { border-color: var(--nsat-blue); background: #eef1fd; }
+.nsat-look .nsat-choose label:has(input:checked), .nsat-look .nsat-choose label.is-chosen { border-color: #00602f; background: #edfaef; }
+.nsat-look .nsat-choose label:has(input:focus-visible) { outline: 3px solid var(--nsat-blue); outline-offset: 2px; }
+.nsat-look .nsat-choose input[type="radio"]:checked { border-color: #00602f; background: #00602f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M3.5 9.5l3.6 3.6 7.4-8' fill='none' stroke='%23fff' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 16px 16px no-repeat; }
+.nsat-look .nsat-choose b { display: table; font-size: 18px; font-weight: 600; line-height: 1.25; }
+.nsat-look .nsat-choose small { display: block; color: #50575e; font-size: 15px; line-height: 1.35; }
+
+@media (max-width: 782px) {
+	.nsat-look { --nsat-top: 46px; padding: 14px 12px 28px; border-top: 1px solid #c3c4c7; }
+	.nsat-look > section, .nsat-look > .nsat-sec, .nsat-look > form > section { margin: 22px -12px 0; padding: 18px 12px 0; }
+	.nsat-look > .is-first, .nsat-look > form:first-child > .is-first { margin-top: 0; padding-top: 0; }
+	.nsat-look h2 { font-size: 22px; }
+	.nsat-look .button.button-hero { width: 100%; padding-inline: 14px; font-size: 18px; }
+	.nsat-look .nsat-choose__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.nsat-look .nsat-unsaved .button { width: 100%; }
+}
+@media (max-width: 600px) { .nsat-look { --nsat-top: 0px; } }

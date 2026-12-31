@@ -1,0 +1,22 @@
+/* Up block 1.0.4: one big button at the lower right (lower left in Arabic and Hebrew); on a phone in a strip of its own. */
+.nsat-up { position: fixed; z-index: 90; inset-inline-end: 16px; bottom: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: inline-flex; align-items: center; justify-content: center; gap: 10px; box-sizing: border-box; min-width: 56px; min-height: 56px; margin: 0; padding: 8px 20px; border: 2px solid #fff; border-radius: 8px; background: var(--wp-admin-theme-color, #2271b1); color: #fff; box-shadow: 0 2px 10px rgba(0, 0, 0, .35); font-family: inherit; font-size: 19px; font-weight: 700; line-height: 1.2; white-space: nowrap; cursor: pointer; transform: translate(var(--nsat-up-aside, 0), var(--nsat-up-lift, 0)); }
+.nsat-up[hidden] { display: none; }
+/* A place of its own: a strip across the bottom, the page ends above it. Till then the strip is no box at all. */
+.nsat-up-place { display: contents; }
+.nsat-up-place.is-own { position: fixed; z-index: 90; left: 0; right: 0; bottom: 0; display: flex; justify-content: flex-end; box-sizing: border-box; padding: 7px 16px; padding-bottom: calc(7px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid #8c8f94; background: #fff; }
+.nsat-up-place[hidden], .nsat-up-spare[hidden] { display: none; }
+.nsat-up-place.is-own .nsat-up { position: static; box-shadow: none; transform: none; pointer-events: auto; }
+.nsat-up-spare { clear: both; height: 71px; height: calc(71px + env(safe-area-inset-bottom, 0px)); }
+.nsat-up-own { scroll-padding-bottom: 80px; }
+.nsat-up.is-going { pointer-events: none; }
+.nsat-up:hover { background: var(--wp-admin-theme-color-darker-20, #135e96); color: #fff; }
+.nsat-up:focus-visible { outline: 3px solid #1d2327; outline-offset: 2px; }
+.nsat-up svg { flex: none; width: 22px; height: 22px; fill: currentColor; }
+/* The way back to the place he came from: the same place, quieter. */
+.nsat-up.is-back { border-color: var(--wp-admin-theme-color, #2271b1); background: #e7f1fb; color: var(--wp-admin-theme-color-darker-20, #135e96); }
+.nsat-up.is-back:hover { background: #d3e5f6; }
+.nsat-up.is-back svg { transform: rotate(180deg); }
+.nsat-up.is-moved { animation: nsat-up-in .18s ease-out; }
+@keyframes nsat-up-in { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .nsat-up.is-moved { animation: none; } }
+@media print { .nsat-up-place, .nsat-up-spare { display: none !important; } }

@@ -1,0 +1,143 @@
+/* Newsagent Alt Text - admin styles. The sheet, the lines between sections, ticks and buttons: assets/look. */
+.nsat-wrap [hidden] { display: none !important; }
+.nsat-wrap .page-title-action { white-space: normal; }
+/* The button on the page of a picture. */
+.nsat-under { display: block; } /* under the field on every width and in every WordPress, as the settings say */
+.nsat-button { margin-top: 6px; }
+.nsat-message { color: #50575e; font-size: 13px; margin-top: 5px; }
+.nsat-message:empty { display: none; }
+
+.nsat-look .nsat-jump .button { gap: 8px; }
+.nsat-look .nsat-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+.nsat-look .nsat-huge { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; margin-bottom: 8px; }
+.nsat-look .nsat-num { color: #d63638; font-size: 60px; line-height: 1; font-variant-numeric: tabular-nums; }
+.nsat-look section:has(.is-over) .nsat-num { color: #00602f; }
+.nsat-look .nsat-num:empty { display: none; } /* nothing left: the words stand at the edge like the rest */
+.nsat-look .nsat-check { margin: 0 0 8px; }
+.nsat-search { max-width: none; }
+.nsat-look .nsat-search label { display: block; margin: 0 0 6px; font-size: 16px; font-weight: 600; }
+
+.nsat-look .nsat-pics { max-width: none; margin: 12px 0 0; padding: 0; list-style: none; border: 1px solid var(--nsat-page-edge); }
+.nsat-look .nsat-pics:empty { display: none; }
+.nsat-look .nsat-item { display: flex; gap: 14px; margin: 0; padding: 14px; border-top: 1px solid var(--nsat-page-edge); background: #fff; }
+.nsat-look .nsat-item:first-child { border-top: 0; }
+.nsat-look .nsat-item[data-done] { background: #edfaef; }
+.nsat-look .nsat-item .nsat-zoom { flex: 0 0 auto; cursor: zoom-in; }
+.nsat-look .nsat-item .nsat-zoom img { display: block; width: 110px; height: 110px; border-radius: 12px; object-fit: cover; background: #f0f0f1; }
+.nsat-look .nsat-body { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.nsat-look .nsat-body p { margin: 0 0 8px; }
+.nsat-look .nsat-file { display: block; color: #50575e; font-size: 16px; }
+.nsat-look .nsat-text { font-size: 18px; font-weight: 600; line-height: 1.35; }
+.nsat-look .nsat-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.nsat-look .nsat-fits { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 16px; border: 1px solid var(--nsat-blue, #2271b1); border-radius: 12px; font-weight: 600; cursor: pointer; }
+.nsat-look .nsat-go-in { margin: 0 0 8px; padding: 0; list-style: none; }
+.nsat-look .nsat-go-in li { margin: 0; }
+.nsat-look .nsat-go-in a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; text-underline-offset: 3px; }
+.nsat-look .nsat-bigger { display: block; max-width: 100%; height: auto; max-height: 70vh; margin: 0 0 10px; object-fit: contain; }
+.nsat-look .nsat-write label, .nsat-look .nsat-change label { display: block; margin: 4px 0 6px; font-size: 16px; font-weight: 600; }
+.nsat-look .nsat-note { font-weight: 600; }
+.nsat-look .nsat-note:empty { display: none; }
+.nsat-look .nsat-ok { color: #00602f; font-weight: 700; }
+.nsat-look .nsat-more { max-width: none; margin: 0; }
+.nsat-look .nsat-more .button { justify-content: flex-start; width: 100%; min-height: 52px; font-size: 16px; }
+.nsat-look .nsat-none { padding: 14px; font-size: 16px; }
+.nsat-look .nsat-pages { margin: 12px 0; }
+.nsat-look .nsat-pages .page-numbers { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; justify-content: center; }
+
+/* «Tick all», above the list. */
+.nsat-look .nsat-all { display: flex; align-items: center; gap: 12px; max-width: none; min-height: 52px; margin: 12px 0 0; padding: 6px 14px; border: 1px solid var(--nsat-page-edge); border-bottom: 0; background: #f0f6fc; font-size: 16px; font-weight: 600; cursor: pointer; }
+.nsat-look .nsat-all + .nsat-pics { margin-top: 0; }
+.nsat-page .nsat-look .nsat-all.is-next { background: var(--nsat-page-blue); color: #fff; } /* nothing is ticked: this is the next thing to press */
+.nsat-look .nsat-act .button:disabled { border-color: #8c8f94; background: #f0f0f1; color: #50575e; opacity: 1; cursor: default; }
+.nsat-look .nsat-many:not(:empty) { padding-inline-start: 12px; border-inline-start: 1px solid #8c8f94; font-weight: 400; }
+
+/* The button that adds stays in sight while the list is scrolled; what it says stands above it, in a place of one height. */
+.nsat-look .nsat-act { position: sticky; z-index: 5; bottom: 0; max-width: none; margin: 0 0 16px; padding: 10px 14px 12px; border: 1px solid var(--nsat-page-edge); background: #f0f6fc; }
+.nsat-look .is-writing .nsat-act, .nsat-look .nsat-all.is-next ~ .nsat-act { position: static; } /* nothing to add yet: it does not cover what is to be pressed */
+.nsat-look .nsat-line { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 16px; min-height: 44px; font-size: 16px; line-height: 1.35; }
+.nsat-look .nsat-line .nsat-each { display: block; }
+.nsat-look .nsat-line.is-good { color: #00602f; font-weight: 700; }
+.nsat-look .nsat-line.is-bad { color: #a02622; font-weight: 600; }
+.nsat-look .nsat-ok.is-bad { color: #a02622; }
+.nsat-look .nsat-act[hidden] { display: none; }
+.nsat-look .nsat-line a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; text-underline-offset: 3px; }
+.nsat-look .nsat-act .nsat-row { min-height: 52px; }
+.nsat-look .nsat-act .button { flex: 1 1 280px; min-height: 52px; font-size: 17px; }
+
+.nsat-look .nsat-change { grid-column: 1 / -1; padding: 6px 0; }
+.nsat-look .nsat-change img { display: block; width: 160px; max-width: 100%; height: auto; margin: 0 0 10px; border-radius: 12px; }
+.nsat-look .nsat-pick { max-width: none; margin: 0 0 12px; padding: 0; list-style: none; border: 1px solid var(--nsat-page-edge); }
+.nsat-look .nsat-pick label { display: flex; gap: 12px; align-items: center; min-height: 44px; padding: 6px 12px; }
+
+.nsat-look .nsat-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: none; margin: 12px 0 16px; }
+.nsat-look .nsat-two > div { padding: 14px 16px; border: 1px solid var(--nsat-page-edge); }
+.nsat-look .nsat-two h3 { margin: 0 0 8px; }
+.nsat-look .nsat-two .nsat-dots { margin: 0; }
+.nsat-look .nsat-two .is-stays { background: #edfaef; }
+.nsat-look .nsat-two .is-goes { background: #fdf0f0; }
+.nsat-look .nsat-case { display: none; max-width: none; }
+.nsat-look .nsat-case.is-now { display: block; }
+@supports selector(:has(*)) {
+	.nsat-look #nsat-delete .nsat-case { display: none; }
+	.nsat-look #nsat-delete:has(input:checked) .is-all, .nsat-look #nsat-delete:not(:has(input:checked)) .is-keep { display: block; }
+}
+.nsat-look .nsat-save { padding-bottom: 4px; }
+
+@media (max-width: 782px) {
+	.nsat-look .nsat-num { font-size: 46px; }
+	.nsat-look .nsat-two { grid-template-columns: minmax(0, 1fr); }
+	.nsat-look .nsat-item { gap: 10px; padding: 12px 10px; }
+	.nsat-look .nsat-item .nsat-zoom img { width: 72px; height: 72px; }
+	.nsat-look .nsat-item:not(.is-writing) .nsat-offer > .nsat-row { margin-inline-start: -82px; }
+	.nsat-look #nsat-blank .nsat-row { margin-inline-start: 0 !important; }
+	.nsat-look .nsat-huge { display: block; }
+	.nsat-look .nsat-wide { display: none; } /* every card says it */
+	.nsat-look .nsat-line:not(.is-good):not(.is-bad) { min-height: 44px; font-size: 16px; } /* room for two lines, and for two in the button: a tick moves nothing */
+	.nsat-look .nsat-item:not([data-done]).is-writing, .nsat-look #nsat-blank .nsat-item { flex-wrap: wrap; }
+	.nsat-look .nsat-item.is-writing .nsat-body, .nsat-look #nsat-blank .nsat-body { flex-basis: 100%; }
+	.nsat-look .nsat-short { display: none; } /* said once more under «What you get»; here the pictures come first */
+	.nsat-look .nsat-search label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } /* the example in the field says it */
+	.nsat-look .nsat-row > .button, .nsat-look .nsat-row > .nsat-fits { flex: 1 1 0; justify-content: center; padding-inline: 4px; font-size: 16px; }
+	.nsat-look .nsat-act { padding: 6px 10px 10px; }
+	.nsat-look .nsat-act .button { flex-basis: 100%; min-height: 68px; padding-inline: 8px; font-size: 16px; }
+	.nsat-look .nsat-all { box-sizing: border-box; min-height: 72px; padding: 6px 10px; } /* room for the number that comes with a tick: nothing below moves */
+	.nsat-look .is-first .nsat-jump .button { flex: 1 1 100%; justify-content: flex-start; }
+}
+/* What a press opens comes in with a short move: the button itself is gone by then. */
+.nsat-write, .nsat-change, .nsat-bigger { animation: nsat-in 0.35s ease-out; }
+@keyframes nsat-in { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .nsat-write, .nsat-change, .nsat-bigger { animation: none; } }
+
+.nsat-wrap .nav-tab-wrapper { margin-bottom: 0; }
+.nsat-look .nsat-cards { margin-top: 18px; }
+
+/* At home in the block page: its corners, its air. */
+.nsat-page .nsat-look .nsat-page__row { margin: 14px 0 0; }
+.nsat-page .nsat-look .nsat-page__inner h3, .nsat-page .nsat-look .nsat-page__row h3, .nsat-page .nsat-look h4 { margin: 0 0 6px; font-size: var(--nsat-page-h4); font-weight: 700; line-height: 1.3; }
+.nsat-page .nsat-look .nsat-pics { overflow: clip; border-radius: var(--nsat-page-round-in); }
+.nsat-page .nsat-look .nsat-all { border-radius: var(--nsat-page-round-in) var(--nsat-page-round-in) 0 0; background: var(--nsat-page-light); }
+.nsat-page .nsat-look .nsat-all + .nsat-pics { border-radius: 0; }
+.nsat-page .nsat-look .nsat-act { border-radius: 0 0 var(--nsat-page-round-in) var(--nsat-page-round-in); background: var(--nsat-page-light); }
+.nsat-page .nsat-look .nsat-two > div { padding: 20px 24px; border-radius: var(--nsat-page-round-in); }
+.nsat-page .nsat-look .nsat-two h3 { font-size: var(--nsat-page-h4); }
+.nsat-page .nsat-look .nsat-fits { min-height: 52px; border: 2px solid var(--nsat-blue); border-radius: var(--nsat-page-round-btn); }
+.nsat-page .nsat-picks dt, .nsat-page .nsat-picks dd, .nsat-page .nsat-picks button { font-size: 16px; }
+.nsat-page .nsat-look section > .nsat-page__row { grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); }
+@media (max-width: 782px) { /* the longest name of a language in one line */
+	.nsat-page .nsat-look .nsat-choose label { grid-template-columns: 22px minmax(0, 1fr); align-items: start; gap: 2px 8px; padding: 12px 10px; }
+	.nsat-page .nsat-look .nsat-choose input[type="radio"] { width: 22px; min-width: 22px; height: 22px; }
+	.nsat-page .nsat-look .nsat-choose small { margin-inline-start: -30px; font-size: 15px; } /* under the round choice too */
+}
+@media (max-width: 782px) { /* a phone: the cards with the work first, how it is done under them */
+	.nsat-wrap .nsat-look > section.is-first:has(> .nsat-cards) { display: flex; flex-direction: column; }
+	.nsat-wrap .nsat-look > section.is-first:has(> .nsat-cards) > p { order: 9; margin: 16px 0 0; }
+}
+
+/* On a phone the name of the plugin has a line of its own, under the languages. */
+@media (max-width: 600px) {
+	.nsat-page.nsat-page > .wp-header-end { margin: -10px 0 0; }
+	.nsat-page.nsat-page > .nav-tab-wrapper { padding-top: 2px !important; } /* the blue button stands on the first screen */
+}
+
+/* A refusal has nothing green, the frame of the keyboard included. */
+.wrap .notice-error[data-nsat-told]:focus-visible { outline-color: #b32d2e; }

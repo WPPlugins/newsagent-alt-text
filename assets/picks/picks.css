@@ -1,0 +1,83 @@
+/* List with ticks 1.3.1: find, tick, take away many or one, bring back. A row never changes its height or place. */
+.nsat-picks { --nsat-blue: var(--wp-admin-theme-color, #2271b1); --nsat-deep: var(--wp-admin-theme-color-darker-20, #135e96); display: block; text-align: start; }
+.nsat-picks *, .nsat-picks *::before { box-sizing: border-box; }
+.nsat-picks [hidden] { display: none !important; }
+.nsat-picks p { margin: 0; padding: 0; }
+.nsat-picks button { font-family: inherit; cursor: pointer; }
+.nsat-picks button:focus-visible, .nsat-picks a:focus-visible, .nsat-picks input:focus-visible { outline: 3px solid var(--nsat-blue); outline-offset: 2px; }
+.nsat-picks__find { display: block; margin: 0 0 6px; font-size: 16px !important; font-weight: 600; }
+.nsat-picks__by { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.nsat-picks__by button { min-height: 44px; padding: 6px 14px; border: 1px solid #8c8f94; border-radius: 22px; background: #fff; color: #1d2327; font-size: 15px; }
+.nsat-picks__by button[aria-pressed="true"] { border-color: var(--nsat-deep); background: var(--nsat-deep); color: #fff; font-weight: 600; }
+.nsat-picks__bar { position: sticky; z-index: 5; top: var(--nsat-top, 32px); display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: repeat(2, minmax(48px, auto)); align-items: center; gap: 4px 16px; min-height: 122px; padding: 10px 14px; border: 1px solid #8c8f94; background: #f0f6fc; }
+.nsat-picks__all { display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 16px; font-weight: 600; }
+.nsat-picks__go, .nsat-picks__back, .nsat-picks__one, .nsat-picks__change { min-height: 44px; padding: 8px 16px; border: 1px solid var(--nsat-blue); border-radius: 4px; background: #fff; color: var(--nsat-deep); font-size: 15px; font-weight: 600; line-height: 1.3; }
+.nsat-picks__go { min-width: 300px; background: var(--nsat-blue); color: #fff; }
+.nsat-picks__go:disabled { border-color: #c3c4c7; background: #dcdcde; color: #50575e; cursor: default; }
+/* Nothing to tick there: only the words and «Bring back all» stand in the strip, without an empty half. */
+.nsat-picks__bar.is-gone .nsat-picks__all, .nsat-picks__bar.is-gone .nsat-picks__go { display: none; }
+.nsat-picks__bar.is-gone { grid-template-rows: none; min-height: 0; }
+.nsat-picks__sorry { grid-column: 1 / -1; margin: 4px 0 0 !important; padding: 10px 14px !important; border: 1px solid #a02622; border-radius: 8px; background: #fff; color: #a02622; font-size: 16px; font-weight: 600; line-height: 1.4; }
+
+.nsat-picks__many:not(:empty) { padding-inline-start: 12px; border-inline-start: 1px solid #8c8f94; font-weight: 400; }
+.nsat-picks__prep { display: flex; align-items: center; min-height: 122px; margin: 0; padding: 18px 14px !important; border: 1px solid #8c8f94; font-size: 17px !important; font-weight: 600; }
+.nsat-picks__row.is-kept { display: block; background: #f0f6fc; }
+.nsat-picks__told.is-kept strong { color: #1d2327; }
+.nsat-picks__say { font-size: 15px; line-height: 1.35; }
+.nsat-picks__say.is-good { color: #00602f; font-size: 17px; font-weight: 700; }
+.nsat-picks__say.is-bad { color: #a02622; font-weight: 600; }
+.nsat-picks__back { justify-self: end; min-width: 300px; }
+.nsat-picks__rows { margin: 0; padding: 0; list-style: none; border: 1px solid #8c8f94; border-top: 0; background: #fff; }
+.nsat-picks__row { display: grid; grid-template-columns: 44px minmax(0, 1fr) 210px; align-items: center; gap: 4px 8px; min-height: 112px; margin: 0; padding: 10px 14px; border-top: 1px solid #a7aaad; }
+.nsat-picks__row:first-child { border-top: 0; }
+.nsat-picks__row.is-picked { background: #f0f6fc; }
+.nsat-picks__tick { display: flex; align-items: center; justify-content: center; align-self: stretch; margin-inline-start: -10px; cursor: pointer; }
+.nsat-picks__facts { display: grid; gap: 2px; margin: 0; font-size: 15px; line-height: 1.4; }
+.nsat-picks__facts > div { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 10px; }
+.nsat-picks__facts dt { margin: 0; color: #50575e; font-weight: 400; }
+.nsat-picks__facts dd { margin: 0; overflow-wrap: anywhere; }
+.nsat-picks__facts strong { font-size: 17px; }
+.nsat-picks__pic { display: block; width: 84px; height: 84px; border-radius: 4px; object-fit: cover; background: #f0f0f1; }
+.nsat-picks__row.has-pic .nsat-picks__mid { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 14px; align-items: center; }
+.nsat-picks__facts a { color: var(--nsat-deep); text-underline-offset: 3px; }
+.nsat-picks__note { margin-top: 4px !important; padding: 6px 10px; background: #fcf0e3; color: #6d3600; font-size: 14px; line-height: 1.4; }
+.nsat-picks__do { display: grid; gap: 6px; }
+.nsat-picks__change { border-color: #c3c4c7; }
+.nsat-picks__row.is-gone { grid-template-columns: 44px minmax(0, 1fr) 210px; background: #edfaef; }
+.nsat-picks__mark { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: #00602f; color: #fff; font-size: 19px; font-weight: 700; }
+.nsat-picks__told strong { display: block; color: #00602f; font-size: 17px; }
+.nsat-picks__told { font-size: 15px; line-height: 1.4; overflow-wrap: anywhere; }
+.nsat-picks__bars { display: inline-flex; align-items: flex-end; gap: 3px; height: 18px; margin-inline-end: 8px; vertical-align: -3px; }
+.nsat-picks__bars i { width: 4px; height: 100%; border-radius: 2px; background: currentColor; transform-origin: 50% 100%; animation: nsat-picks-eq .9s ease-in-out infinite; }
+.nsat-picks__bars i:nth-child(2) { animation-delay: -.25s; } .nsat-picks__bars i:nth-child(3) { animation-delay: -.5s; } .nsat-picks__bars i:nth-child(4) { animation-delay: -.7s; }
+@keyframes nsat-picks-eq { 0%, 100% { transform: scaleY(.3); } 50% { transform: scaleY(1); } }
+.nsat-picks__notes:not(:empty) { margin: 0 0 14px; padding: 14px 16px; background: #fcf0e3; }
+.nsat-picks .nsat-picks__notes p { color: #6d3600; font-size: 16px; }
+.nsat-picks__notes a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; }
+.nsat-picks__none { padding: 18px 14px; font-size: 16px; }
+.nsat-picks__more { display: block; width: 100%; min-height: 48px; margin: 10px 0 0; padding: 10px 14px; border: 1px solid var(--nsat-blue); border-radius: 4px; background: #e7f1fb; color: var(--nsat-deep); font-size: 16px; font-weight: 600; text-align: start; }
+@media (max-width: 782px) {
+	/* Every part of the strip has its place before anything is ticked: the number of the ticked a line of its own, the button two lines of words. A tick moves nothing. */
+	.nsat-picks__bar { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; align-content: start; min-height: 236px; padding: 8px 10px; }
+	.nsat-picks__all { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto 20px; align-content: center; gap: 0 12px; min-height: 48px; }
+	.nsat-picks__all .nsat-picks__many { grid-column: 2; padding: 0; border: 0; font-size: 15px; line-height: 20px; white-space: nowrap; }
+	.nsat-picks .nsat-picks__bar .nsat-picks__go { min-height: 60px; }
+	.nsat-picks__bar.is-gone { min-height: 0; }
+	.nsat-picks__bar.is-gone .nsat-picks__say { min-height: 0; }
+	.nsat-picks__bar:not(.is-needed) { position: static; } /* on a phone it stays in sight only while something is ticked */
+	.nsat-picks__go, .nsat-picks__back { justify-self: stretch; width: 100%; min-width: 0; }
+	.nsat-picks__row, .nsat-picks__row.is-gone { grid-template-columns: 40px minmax(0, 1fr); min-height: 150px; padding: 12px 10px; }
+	.nsat-picks__facts { gap: 7px; }
+	.nsat-picks__facts > div { grid-template-columns: minmax(0, 1fr); gap: 0; }
+	.nsat-picks__facts dt { font-size: 13px; line-height: 1.2; }
+	.nsat-picks__facts dd { line-height: 1.3; }
+	.nsat-picks__say { min-height: 41px; }
+	.nsat-picks__say.is-good { font-size: 16px; }
+	.nsat-picks__do { grid-column: 1 / -1; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); margin-top: 6px; }
+	.nsat-picks__do button { padding-inline: 6px; }
+	.nsat-picks__row.is-gone .nsat-picks__do { grid-template-columns: minmax(0, 1fr); align-self: end; }
+	.nsat-picks__facts a { display: block; }
+	.nsat-picks__facts > .is-link { position: relative; min-height: 44px; }
+	.nsat-picks__facts > .is-link a::after { content: ""; position: absolute; inset: 0; } /* the whole line of the link can be pressed */
+}
+@media (prefers-reduced-motion: reduce) { .nsat-picks__bars i { animation: none; transform: scaleY(.6); } }

@@ -1,0 +1,1301 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: newsagent-alt-text\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: newsagent-alt-text\n"
+
+#: assets/cards/cards.php:67
+msgid "Parts of this page"
+msgstr ""
+
+#: assets/cards/cards.php:67 assets/stay/stay.php:32 assets/up/up.php:23
+msgid "Back"
+msgstr ""
+
+#: assets/cards/cards.php:80
+msgid "Go"
+msgstr ""
+
+#: assets/cards/cards.php:80 assets/look/look.php:82 assets/page/page.php:54 includes/class-admin.php:132 includes/class-admin.php:176
+msgid "Open"
+msgstr ""
+
+#: assets/field/field.php:25
+msgid "Dictate"
+msgstr ""
+
+#: assets/field/field.php:26
+msgid "Stop dictating"
+msgstr ""
+
+#: assets/field/field.php:27
+msgid "Listening"
+msgstr ""
+
+#: assets/field/field.php:28
+msgid "Speak: the words appear in the field. Press again to stop."
+msgstr ""
+
+#: assets/field/field.php:29
+msgid "The browser turns the voice into text; Chrome, for example, sends the sound to Google. The plugin does not get the sound."
+msgstr ""
+
+#: assets/field/field.php:30
+msgid "Clear the field"
+msgstr ""
+
+#: assets/field/field.php:31
+msgid "The field is empty."
+msgstr ""
+
+#: assets/field/field.php:32
+msgid "Bring the text back"
+msgstr ""
+
+#: assets/field/field.php:33
+msgid "Bring back the first request"
+msgstr ""
+
+#: assets/field/field.php:34
+msgid "Save"
+msgstr ""
+
+#: assets/field/field.php:35 assets/look/look.php:117 includes/class-admin.php:412
+msgid "Saving…"
+msgstr ""
+
+#: assets/field/field.php:36
+msgid "Saved"
+msgstr ""
+
+#: assets/field/field.php:37
+msgid "Saved. What you wrote after that is not saved yet."
+msgstr ""
+
+#: assets/field/field.php:38
+msgid "Not saved. Your text is still here, try again."
+msgstr ""
+
+#: assets/field/field.php:39
+msgid "This text is not saved yet."
+msgstr ""
+
+#: assets/field/field.php:40
+msgid "The field is full. The words after this did not fit in."
+msgstr ""
+
+#: assets/field/field.php:41
+msgid "The browser does not let this page use the microphone. Allow it next to the address of the page and press again."
+msgstr ""
+
+#: assets/field/field.php:42
+msgid "The browser could not turn the voice into text."
+msgstr ""
+
+#: assets/field/field.php:43
+msgid "This browser cannot turn the voice into text."
+msgstr ""
+
+#: assets/field/field.php:44
+msgid "In Windows, click in the field, press Win + H and speak."
+msgstr ""
+
+#: assets/field/field.php:45
+msgid "On a Mac, click in the field, open the Edit menu, choose Start Dictation and speak."
+msgstr ""
+
+#: assets/field/field.php:46
+msgid "You can dictate with the microphone on the keyboard of the phone."
+msgstr ""
+
+#: assets/look/look.php:78 assets/page/page.php:54 assets/page/page.php:59
+msgid "Collapse"
+msgstr ""
+
+#. translators: 1: how many more rows come at a press, 2: how many are seen, 3: how many there are
+#: assets/look/look.php:81
+#, php-format
+msgid "Show %1$s more (shown: %2$s of %3$s)"
+msgstr ""
+
+#: assets/look/look.php:117
+#, php-format
+msgid "Not saved yet: what was chosen before still works. Press “%s”."
+msgstr ""
+
+#: assets/look/look.php:166
+msgid "While this page was open, another setting was changed in another tab or by another person. That change stays too."
+msgstr ""
+
+#: assets/look/look.php:171
+msgid "Not saved yet. While this page was open, the same setting was changed in another tab or by another person, and that newer choice works now."
+msgstr ""
+
+#. translators: %s: words of the button that saves
+#: assets/look/look.php:173
+#, php-format
+msgid "Your choice is still on this page. Do you want it to take the place of the newer one? Press “%s” again. To keep the newer one, reload the page."
+msgstr ""
+
+#: assets/look/look.php:174 assets/stay/stay.php:31
+msgid "Reload the page"
+msgstr ""
+
+#: assets/look/look.php:196 assets/look/look.php:215
+msgid "on your site"
+msgstr ""
+
+#: assets/motion/motion.php:25
+msgid "Done"
+msgstr ""
+
+#: assets/motion/motion.php:26
+msgid "Stopped"
+msgstr ""
+
+#: assets/motion/motion.php:27
+msgid "There has been no answer for a while. You can wait longer or reload the page."
+msgstr ""
+
+#. translators: 1: number of this question, 2: how many questions there are
+#: assets/page/page.php:39
+#, php-format
+msgid "Question %1$s of %2$s"
+msgstr ""
+
+#: assets/picks/picks.php:48
+msgid "Find in the list"
+msgstr ""
+
+#: assets/picks/picks.php:49
+msgid "Untick all"
+msgstr ""
+
+#: assets/picks/picks.php:50
+msgid "Somebody has changed or removed it meanwhile. Reload the page to see how it stands now."
+msgstr ""
+
+#: assets/picks/picks.php:51
+msgid "Not touched"
+msgstr ""
+
+#. translators: %s: number
+#: assets/picks/picks.php:53
+#, php-format
+msgid "Not touched, because somebody has changed them meanwhile: %s."
+msgstr ""
+
+#. translators: %s: number
+#: assets/picks/picks.php:55
+#, php-format
+msgid "Not brought back, because something else stands there already: %s."
+msgstr ""
+
+#: assets/picks/picks.php:56
+msgid "First tick the rows"
+msgstr ""
+
+#: assets/picks/picks.php:57
+msgid "Removing…"
+msgstr ""
+
+#: assets/picks/picks.php:58
+msgid "Bring back"
+msgstr ""
+
+#: assets/picks/picks.php:59
+msgid "Bringing back…"
+msgstr ""
+
+#: assets/picks/picks.php:61
+msgid "Nothing is found. Write only a part of the word, or try another word."
+msgstr ""
+
+#: assets/picks/picks.php:62
+msgid "This list is empty."
+msgstr ""
+
+#: assets/picks/picks.php:63 includes/class-library.php:188
+msgid "Your site did not answer. Reload the page."
+msgstr ""
+
+#. translators: %s: number; stands on a button and is followed by rows
+#: assets/picks/picks.php:65
+#, php-format
+msgid "Removed: %s. Your site stopped answering: press again."
+msgstr ""
+
+#. translators: %s: number
+#: assets/picks/picks.php:67 includes/class-library.php:987
+#, php-format
+msgid "Removed: %s. Your site could not save the rest. Press the button again."
+msgstr ""
+
+#. translators: %s: number
+#: assets/picks/picks.php:69 includes/class-library.php:989
+#, php-format
+msgid "Brought back: %s. Your site could not save the rest. Press the button again."
+msgstr ""
+
+#: assets/picks/picks.php:70
+msgid "Your site could not save this. Press the button again."
+msgstr ""
+
+#: assets/picks/picks.php:71
+msgid "Your site stopped answering. Press the button again."
+msgstr ""
+
+#: assets/picks/picks.php:72 assets/stay/stay.php:29 includes/class-library.php:258 includes/speak/speak.php:239
+msgid "This page has been open so long that your site does not accept its buttons any more. What is done stays done. Reload the page and press again."
+msgstr ""
+
+#: assets/picks/picks.php:73 assets/stay/stay.php:30 includes/class-library.php:259 includes/speak/speak.php:240
+msgid "You are signed out of your site, so it did not accept this press. What is done stays done. Sign in again and open this page anew."
+msgstr ""
+
+#: assets/picks/picks.php:74
+msgid "Your site stopped answering. Press “Bring back” again."
+msgstr ""
+
+#. translators: {d}: how many are done, %s: how many there are
+#: assets/picks/picks.php:76
+#, php-format
+msgid "Removing: {d} of %s"
+msgstr ""
+
+#. translators: {d}: number already brought back, %s: number of all; keep {d}
+#: assets/picks/picks.php:78
+#, php-format
+msgid "Bringing back: {d} of %s"
+msgstr ""
+
+#. translators: %s: how many more rows come at a press, {s}: how many are seen, {t}: how many there are
+#: assets/picks/picks.php:80
+#, php-format
+msgid "Show %s more (shown: {s} of {t})"
+msgstr ""
+
+#: assets/picks/picks.php:85
+msgid "Preparing the list…"
+msgstr ""
+
+#: assets/stay/stay.php:25
+msgid "One moment…"
+msgstr ""
+
+#: assets/stay/stay.php:26
+msgid "Opening the list…"
+msgstr ""
+
+#: assets/stay/stay.php:27
+msgid "Your site did not answer. Check the internet and press again."
+msgstr ""
+
+#: assets/stay/stay.php:28
+msgid "Your site did not answer, so we do not know whether this was saved. What you typed is still here. Reload the page and look."
+msgstr ""
+
+#: assets/stay/stay.php:42
+msgid "Preparing the screen…"
+msgstr ""
+
+#: assets/up/up.php:23
+msgid "Up"
+msgstr ""
+
+#: includes/class-admin.php:63
+msgid "Alt Text: picture descriptions"
+msgstr ""
+
+#: includes/class-admin.php:89 includes/class-admin.php:532
+msgid "Write to the developer"
+msgstr ""
+
+#: includes/class-admin.php:90 includes/class-admin.php:533
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/class-admin.php:132
+msgid "The plugin Alt Text is ready."
+msgstr ""
+
+#: includes/class-admin.php:145
+msgid "In the paid plugin, artificial intelligence looks at the picture itself and describes it."
+msgstr ""
+
+#: includes/class-admin.php:146
+msgid "See what the paid plugin can do"
+msgstr ""
+
+#: includes/class-admin.php:149
+msgid "Do not show this line again"
+msgstr ""
+
+#: includes/class-admin.php:174
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:202
+msgid "Alt Text: settings"
+msgstr ""
+
+#: includes/class-admin.php:229 includes/class-ajax.php:132 includes/class-all.php:214 includes/class-all.php:369 includes/class-library.php:186 includes/class-library.php:1208 includes/class-page.php:279
+msgid "You are not allowed to do this. Ask the person who runs the site."
+msgstr ""
+
+#: includes/class-admin.php:300 includes/class-all.php:216 includes/class-library.php:199 includes/class-library.php:416
+msgid "The plugin is working…"
+msgstr ""
+
+#: includes/class-admin.php:330
+msgid "The language of the plugin"
+msgstr ""
+
+#: includes/class-admin.php:333 includes/class-admin.php:412 includes/class-admin.php:421
+msgid "Save the settings"
+msgstr ""
+
+#: includes/class-admin.php:338
+msgid "Descriptions made from the names of the pictures"
+msgstr ""
+
+#: includes/class-admin.php:339
+msgid "Google understands a picture by its description. The plugin makes such a description from the name of the picture, on your own site, and sends nothing anywhere for it."
+msgstr ""
+
+#: includes/class-admin.php:342 includes/class-library.php:426
+msgid "Pictures without a description"
+msgstr ""
+
+#: includes/class-admin.php:345 includes/class-library.php:495
+msgid "New pictures"
+msgstr ""
+
+#: includes/class-admin.php:347
+msgid "Make a description for new pictures by itself"
+msgstr ""
+
+#: includes/class-admin.php:350
+msgid "A description that a picture already has does not change."
+msgstr ""
+
+#: includes/class-admin.php:352
+msgid "Button on the page of a picture"
+msgstr ""
+
+#: includes/class-admin.php:354
+msgid "Show the button “Make a description from the picture name”"
+msgstr ""
+
+#: includes/class-admin.php:355
+msgid "The button is switched on now. It stands on the page where one picture is edited, under the field for the description. The small window of “Media” does not have this button."
+msgstr ""
+
+#: includes/class-admin.php:355
+msgid "The button is switched off now. The list of pictures without a description works without this button."
+msgstr ""
+
+#: includes/class-admin.php:360
+msgid "See this button on the page of your newest picture"
+msgstr ""
+
+#: includes/class-admin.php:364
+msgid "If you delete the plugin"
+msgstr ""
+
+#: includes/class-admin.php:373
+msgid "Also delete the settings of the plugin and its lists of the descriptions it made"
+msgstr ""
+
+#: includes/class-admin.php:376 includes/class-admin.php:384
+msgid "All descriptions of your pictures in “Media”"
+msgstr ""
+
+#: includes/class-admin.php:377 includes/class-admin.php:387
+msgid "The settings of the plugin"
+msgstr ""
+
+#: includes/class-admin.php:378
+msgid "The lists of the descriptions the plugin made and you removed"
+msgstr ""
+
+#: includes/class-admin.php:380 includes/class-admin.php:386
+msgid "Descriptions of the pictures in the articles written before: they stay only in “Media”"
+msgstr ""
+
+#: includes/class-admin.php:381
+msgid "Install the plugin again, and everything is in its place. We advise you to leave it so."
+msgstr ""
+
+#: includes/class-admin.php:388
+msgid "The lists of the descriptions the plugin made and you removed: you can no longer bring those back"
+msgstr ""
+
+#: includes/class-admin.php:400
+msgid "Will stay"
+msgstr ""
+
+#: includes/class-admin.php:400
+msgid "Will go"
+msgstr ""
+
+#: includes/class-admin.php:415
+msgid "The settings are saved."
+msgstr ""
+
+#: includes/class-admin.php:423
+msgid "Your site could not save the change. What was chosen before still works. Press “Save the settings” again."
+msgstr ""
+
+#: includes/class-admin.php:462
+msgid "This function is switched on now. You upload a picture, and the plugin makes a description from its name, if the name says what is in the picture. If you upload the picture into an article, it gets the description when you publish or update the article. A picture waits for you in the list of pictures without a description if its name is only the title of the article, has a number that may only count the pictures, or is in other letters than your site."
+msgstr ""
+
+#: includes/class-admin.php:463
+msgid "This function is switched off now: the plugin does not make descriptions for new pictures."
+msgstr ""
+
+#: includes/class-admin.php:524
+msgid "Make a description from the picture name"
+msgstr ""
+
+#: includes/class-admin.php:525
+msgid "The plugin is making a description…"
+msgstr ""
+
+#: includes/class-admin.php:526
+msgid "The plugin has made a description. Read it. If the description fits the picture, press “Update” on this page: without this the description is not saved."
+msgstr ""
+
+#: includes/class-admin.php:527 includes/class-ajax.php:139
+msgid "This picture already has a description. The plugin does not change it."
+msgstr ""
+
+#: includes/class-admin.php:528
+msgid "While the plugin was making a description, you began to write your own. Your description stays."
+msgstr ""
+
+#: includes/class-admin.php:529
+msgid "Your site did not answer, and the plugin could not make a description. Try again."
+msgstr ""
+
+#: includes/class-ajax.php:123
+msgid "This button is switched off in the settings of the plugin Alt Text."
+msgstr ""
+
+#: includes/class-ajax.php:128 includes/class-all.php:369
+msgid "There is no such picture on the site."
+msgstr ""
+
+#. translators: %s: letters or signs, for example «ř ☕»
+#: includes/class-ajax.php:169
+#, php-format
+msgid "The name of the picture has letters this site cannot keep: %s. Write the description yourself, without these letters."
+msgstr ""
+
+#: includes/class-ajax.php:172
+msgid "The name of the picture is written in other letters than your site, so it tells your readers nothing. Write the description yourself: one short sentence about what is in the picture."
+msgstr ""
+
+#: includes/class-ajax.php:175
+msgid "Several pictures on your site have the same name, only the number may differ. It does not say what is in this very picture. Write the description yourself: one short sentence about what is in the picture."
+msgstr ""
+
+#: includes/class-ajax.php:177
+msgid "The name of the picture does not say what is in it. Write the description yourself: one short sentence about what is in the picture."
+msgstr ""
+
+#: includes/class-all.php:94
+msgid "the AI"
+msgstr ""
+
+#: includes/class-all.php:127
+msgid "All"
+msgstr ""
+
+#: includes/class-all.php:128
+msgid "Yours"
+msgstr ""
+
+#: includes/class-all.php:129
+msgid "From names"
+msgstr ""
+
+#: includes/class-all.php:130
+msgid "By the AI"
+msgstr ""
+
+#: includes/class-all.php:131
+msgid "Removed"
+msgstr ""
+
+#: includes/class-all.php:165
+msgid "the plugin, from the name of the picture"
+msgstr ""
+
+#: includes/class-all.php:170
+msgid "you"
+msgstr ""
+
+#: includes/class-all.php:170
+#, php-format
+msgid "a person: %s"
+msgstr ""
+
+#: includes/class-all.php:170
+msgid "a person"
+msgstr ""
+
+#: includes/class-all.php:172
+msgid "a person or another plugin"
+msgstr ""
+
+#. translators: %s: number of descriptions
+#: includes/class-all.php:187 includes/class-library.php:229
+#, php-format
+msgid "All descriptions (%s)"
+msgstr ""
+
+#: includes/class-all.php:211 includes/class-library.php:175
+msgid "What is in the picture?"
+msgstr ""
+
+#: includes/class-all.php:212 includes/class-library.php:176
+msgid "Save the description"
+msgstr ""
+
+#: includes/class-all.php:213 includes/class-library.php:177
+msgid "Close without saving"
+msgstr ""
+
+#: includes/class-all.php:215 includes/class-library.php:183
+msgid "The field is empty. Write what is in the picture."
+msgstr ""
+
+#: includes/class-all.php:217 includes/class-library.php:184
+msgid "While you were writing, somebody else changed this description. You see the other text above the field, and your text is still in the field. If you press “Save the description”, your text replaces the other one."
+msgstr ""
+
+#: includes/class-all.php:218 includes/class-library.php:185
+msgid "Your site could not save the description. Your text is still in the field: press “Save the description” again."
+msgstr ""
+
+#: includes/class-all.php:232
+msgid "All descriptions of your pictures:"
+msgstr ""
+
+#: includes/class-all.php:233
+msgid "Here is every picture that has a description, whoever wrote it. Beside each one you see who. You can find a description, change it, remove it and bring it back."
+msgstr ""
+
+#: includes/class-all.php:235
+msgid "The button that ticks all does not tick descriptions a person wrote. To remove such a description, tick it yourself or open “Yours”."
+msgstr ""
+
+#: includes/class-all.php:258 includes/class-library.php:993
+msgid "Change"
+msgstr ""
+
+#: includes/class-all.php:275
+msgid "Description"
+msgstr ""
+
+#: includes/class-all.php:276
+msgid "Who wrote it"
+msgstr ""
+
+#: includes/class-all.php:277
+msgid "Picture"
+msgstr ""
+
+#: includes/class-all.php:280
+msgid "Where it stands"
+msgstr ""
+
+#. translators: %s: file name of a picture
+#: includes/class-all.php:291
+#, php-format
+msgid "The picture “%s” has no description now."
+msgstr ""
+
+#. translators: %s: description of a picture
+#: includes/class-all.php:380 includes/class-library.php:1042
+#, php-format
+msgid "A person has written another description of this picture, so it stays: “%s”."
+msgstr ""
+
+#: includes/class-all.php:496
+msgid "The plugin does not have the old words of this picture any more. Write a new description."
+msgstr ""
+
+#: includes/class-library.php:149
+msgid "For example: two gold rings on a wooden table"
+msgstr ""
+
+#: includes/class-library.php:178
+msgid "Change the description"
+msgstr ""
+
+#: includes/class-library.php:179
+msgid "Put it back as it was"
+msgstr ""
+
+#: includes/class-library.php:180
+msgid "It is as it was: this picture has no description."
+msgstr ""
+
+#: includes/class-library.php:182
+msgid "Saved: this picture has a description now."
+msgstr ""
+
+#: includes/class-library.php:187
+msgid "Your site could not save the change. What is done stays done: press the button again, and the rest follows."
+msgstr ""
+
+#. translators: %s: number of pictures
+#: includes/class-library.php:192
+#, php-format
+msgid "Pictures ticked: %s"
+msgstr ""
+
+#: includes/class-library.php:194
+msgid "Untick all pictures"
+msgstr ""
+
+#: includes/class-library.php:195 includes/class-library.php:586
+msgid "Add descriptions to the ticked pictures"
+msgstr ""
+
+#: includes/class-library.php:196
+msgid "Nothing is ticked yet: tick “It fits”."
+msgstr ""
+
+#. translators: 1: descriptions done, 2: all of them
+#: includes/class-library.php:201
+#, php-format
+msgid "Adding: %1$s of %2$s"
+msgstr ""
+
+#. translators: 1: descriptions done, 2: all of them
+#: includes/class-library.php:203
+#, php-format
+msgid "Removing: %1$s of %2$s"
+msgstr ""
+
+#. translators: 1: descriptions done, 2: all of them
+#: includes/class-library.php:205
+#, php-format
+msgid "Bringing back: %1$s of %2$s"
+msgstr ""
+
+#. translators: %s: number of pictures
+#: includes/class-library.php:207 includes/class-library.php:932
+#, php-format
+msgid "Not touched, because somebody has described them meanwhile: %s."
+msgstr ""
+
+#. translators: %s: number of pictures
+#: includes/class-library.php:209 includes/class-library.php:934
+#, php-format
+msgid "Not described, because they are no longer on the site or their name has changed: %s."
+msgstr ""
+
+#: includes/class-library.php:210
+msgid "While you were looking at this page, the number of pictures without a description changed. Nothing was added. Look at the new number and press the button again."
+msgstr ""
+
+#. translators: %s: number of descriptions
+#: includes/class-library.php:214
+#, php-format
+msgid "Descriptions removed: %s"
+msgstr ""
+
+#. translators: %s: number of descriptions
+#: includes/class-library.php:216
+#, php-format
+msgid "Not removed, because a person has changed them: %s."
+msgstr ""
+
+#. translators: %s: number of descriptions
+#: includes/class-library.php:218
+#, php-format
+msgid "Descriptions brought back: %s"
+msgstr ""
+
+#: includes/class-library.php:219
+msgid "Do not close this page."
+msgstr ""
+
+#. translators: %s: number of descriptions
+#: includes/class-library.php:221
+#, php-format
+msgid "Descriptions added: %s"
+msgstr ""
+
+#: includes/class-library.php:222
+msgid "Your site could not do it: the description still stands on the picture. Press the button again."
+msgstr ""
+
+#: includes/class-library.php:223
+msgid "Show these descriptions"
+msgstr ""
+
+#: includes/class-library.php:230
+msgid "Every picture of this list has a description now."
+msgstr ""
+
+#: includes/class-library.php:231
+msgid "Find a picture"
+msgstr ""
+
+#: includes/class-library.php:232 includes/class-library.php:960
+msgid "For example: apples"
+msgstr ""
+
+#: includes/class-library.php:233
+msgid "Nothing is found. Try only a part of the word."
+msgstr ""
+
+#: includes/class-library.php:234
+msgid "While you were writing, the plugin added a description of its own. You see it above the field, and your text is still in the field. If you press “Save the description”, your text replaces it."
+msgstr ""
+
+#: includes/class-library.php:236 includes/class-library.php:940
+msgid "Your site could not save the descriptions. The descriptions already added stay. Press the button again: the plugin goes on with the rest."
+msgstr ""
+
+#: includes/class-library.php:237
+msgid "Your site did not answer. The descriptions already added stay. Press the button again: the plugin goes on with the rest."
+msgstr ""
+
+#: includes/class-library.php:238
+msgid "Your site stopped answering. What is done stays done: press the button again, and the rest follows."
+msgstr ""
+
+#. translators: %s: number of descriptions
+#: includes/class-library.php:247
+#, php-format
+msgid "Descriptions not added: %s"
+msgstr ""
+
+#: includes/class-library.php:257
+msgid "Nothing is saved yet. The sign “<” stands right before a letter, and a browser takes that for code. Put a space after “<” and press “Save the description” again."
+msgstr ""
+
+#. translators: %s: number of minutes
+#: includes/class-library.php:271
+#, php-format
+msgid "This will take about %s minute."
+msgid_plural "This will take about %s minutes."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of minutes
+#: includes/class-library.php:282
+#, php-format
+msgid "About %s minute is left."
+msgid_plural "About %s minutes are left."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of pictures
+#: includes/class-library.php:294
+#, php-format
+msgid "Add a description to %s picture"
+msgid_plural "Add descriptions to %s pictures"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of pictures
+#: includes/class-library.php:305
+#, php-format
+msgid "Tick %s picture"
+msgid_plural "Tick all %s pictures"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-library.php:316
+msgid "picture: the plugin proposes a description made from its name"
+msgid_plural "pictures: the plugin proposes descriptions made from their names"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of pictures; stands under «The plugin understood the name»
+#: includes/class-library.php:327
+#, php-format
+msgid "%s picture: check the description"
+msgid_plural "%s pictures: check the descriptions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-library.php:327 includes/class-library.php:338
+msgid "No such pictures are left"
+msgstr ""
+
+#. translators: %s: number of pictures; stands under «Waiting for your words»
+#: includes/class-library.php:338
+#, php-format
+msgid "%s picture: describe it yourself"
+msgid_plural "%s pictures: describe them yourself"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of descriptions
+#: includes/class-library.php:349
+#, php-format
+msgid "%s description is ready"
+msgid_plural "%s descriptions are ready"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-library.php:349
+msgid "There is no description yet"
+msgstr ""
+
+#: includes/class-library.php:360
+msgid "picture is waiting for your description"
+msgid_plural "pictures are waiting for your description"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of descriptions
+#: includes/class-library.php:376
+#, php-format
+msgid "Put it back as it was: remove %s description"
+msgid_plural "Put it back as it was: remove %s descriptions"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of descriptions
+#: includes/class-library.php:387 includes/class-library.php:1004
+#, php-format
+msgid "Bring back %s description"
+msgid_plural "Bring back %s descriptions"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of descriptions
+#: includes/class-library.php:398
+#, php-format
+msgid "Remove the ticked %s description"
+msgid_plural "Remove the ticked %s descriptions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-library.php:427 includes/class-library.php:556
+msgid "All descriptions"
+msgstr ""
+
+#: includes/class-library.php:468
+msgid "Let your pictures bring readers from Google"
+msgstr ""
+
+#: includes/class-library.php:468
+msgid "Describe the pictures yourself, without AI"
+msgstr ""
+
+#: includes/class-library.php:468
+msgid "Descriptions from the names of the pictures, without AI"
+msgstr ""
+
+#: includes/class-library.php:469
+msgid "The names of your pictures do not say what is in them, so the best description is yours. Write or dictate one short sentence about each picture. The plugin puts it into “Media” and into the articles where this picture stands. This costs nothing."
+msgstr ""
+
+#: includes/class-library.php:469
+msgid "The plugin does not look at the picture itself, but at its name. If a picture is called “Gold ring”, the plugin makes a description out of it. A name like “IMG_2045” says nothing, so it is better that you describe such a picture. This costs nothing, and nothing is sent anywhere."
+msgstr ""
+
+#: includes/class-library.php:474
+msgid "Every picture you may change has a description"
+msgstr ""
+
+#: includes/class-library.php:474
+msgid "Every picture on your site has a description"
+msgstr ""
+
+#: includes/class-library.php:474
+msgid "There are no pictures on your site yet"
+msgstr ""
+
+#: includes/class-library.php:475
+msgid "There is nothing to do now. When you upload a new picture, open this page again."
+msgstr ""
+
+#: includes/class-library.php:486
+msgid "Pictures of other people"
+msgstr ""
+
+#: includes/class-library.php:495
+msgid "The plugin makes descriptions for new pictures by itself, from their names. You can switch this off in the settings."
+msgstr ""
+
+#: includes/class-library.php:495
+msgid "The plugin can also make descriptions for new pictures by itself, from their names. You switch this on in the settings."
+msgstr ""
+
+#: includes/class-library.php:496
+msgid "Open the settings of the plugin"
+msgstr ""
+
+#: includes/class-library.php:501
+msgid "What you get"
+msgstr ""
+
+#: includes/class-library.php:501
+msgid "New readers from Google."
+msgstr ""
+
+#: includes/class-library.php:501
+msgid "Google understands your pictures better and can show them in its search."
+msgstr ""
+
+#: includes/class-library.php:501
+msgid "Blind people can use your site too."
+msgstr ""
+
+#: includes/class-library.php:501
+msgid "Their program reads the description of a picture aloud."
+msgstr ""
+
+#: includes/class-library.php:504
+msgid "How it works"
+msgstr ""
+
+#: includes/class-library.php:505
+msgid "You write or dictate one short sentence about a picture, for example “Two gold rings on a wooden table”."
+msgstr ""
+
+#: includes/class-library.php:506
+msgid "The plugin makes a short description of a picture from its name, for example “Two gold rings on a wooden table”."
+msgstr ""
+
+#: includes/class-library.php:506
+msgid "You only check it."
+msgstr ""
+
+#: includes/class-library.php:506
+msgid "On the page itself the description is not seen."
+msgstr ""
+
+#: includes/class-library.php:506
+msgid "Descriptions a person wrote do not change."
+msgstr ""
+
+#. translators: %s: number of pictures
+#: includes/class-library.php:520
+#, php-format
+msgid "%s picture without a description was uploaded by another person, and you may not change it. An editor or an administrator of the site can describe it."
+msgid_plural "%s pictures without a description were uploaded by other people, and you may not change them. An editor or an administrator of the site can describe them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-library.php:537
+msgid "The plugin understood the name"
+msgstr ""
+
+#: includes/class-library.php:546
+msgid "Waiting for your words"
+msgstr ""
+
+#: includes/class-library.php:574
+msgid "Read the description. Does it fit the picture? Tick “It fits”: only the ticked descriptions are added."
+msgstr ""
+
+#: includes/class-library.php:574
+msgid "They are made only from the names, nobody has looked at the pictures."
+msgstr ""
+
+#: includes/class-library.php:587
+msgid "You can change your mind later: every description you add here stands on the tab “All descriptions”, and there you remove one or all of them."
+msgstr ""
+
+#: includes/class-library.php:613
+msgid "Look at the picture, write or dictate one short sentence and press “Save the description”."
+msgstr ""
+
+#. translators: %s: name of a picture on this site, for example «cikl-oblozhka-10.webp»
+#: includes/class-library.php:651
+#, php-format
+msgid "The name is written in other letters than your site, for example “%s”."
+msgstr ""
+
+#. translators: %s: name of a picture on this site, for example «red-ring-3.jpg»
+#: includes/class-library.php:653
+#, php-format
+msgid "Several pictures have the same name, only the number may differ, for example “%s”."
+msgstr ""
+
+#. translators: %s: name of a picture on this site, for example «IMG_2045.jpg»
+#: includes/class-library.php:655
+#, php-format
+msgid "The name does not say what is in the picture, for example “%s”."
+msgstr ""
+
+#. translators: 1: name of a picture on this site, 2: letters or signs, for example «ř ☕»
+#: includes/class-library.php:657
+#, php-format
+msgid "This site cannot keep these letters of the name “%1$s”: %2$s. Write the description without them."
+msgstr ""
+
+#: includes/class-library.php:659
+msgid "Why the plugin does not offer a description of its own:"
+msgstr ""
+
+#: includes/class-library.php:679
+msgid "Show the picture bigger"
+msgstr ""
+
+#: includes/class-library.php:688
+msgid "This is the title of an article. Does it fit the picture?"
+msgstr ""
+
+#: includes/class-library.php:689
+msgid "This description is made from the name of the picture. Does it fit?"
+msgstr ""
+
+#: includes/class-library.php:691
+msgid "It fits"
+msgstr ""
+
+#: includes/class-library.php:697
+msgid "Open the page of this picture"
+msgstr ""
+
+#: includes/class-library.php:702
+msgid "I will write it myself"
+msgstr ""
+
+#. translators: %s: title of an article
+#: includes/class-library.php:738
+#, php-format
+msgid "In the article: %s"
+msgstr ""
+
+#. translators: %s: title of a page
+#: includes/class-library.php:738
+#, php-format
+msgid "On the page: %s"
+msgstr ""
+
+#: includes/class-library.php:833
+msgid "Show more pictures"
+msgstr ""
+
+#. translators: %s: number of pictures
+#: includes/class-library.php:927
+#, php-format
+msgid "Done: %s picture now has a description."
+msgid_plural "Done: %s pictures now have descriptions."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-library.php:944
+msgid "You have not ticked any picture, so no description was added. Tick “It fits” beside a picture and press the button again."
+msgstr ""
+
+#: includes/class-library.php:946
+msgid "Your site could not save the changes. The descriptions of the pictures have not changed. Try again."
+msgstr ""
+
+#: includes/class-library.php:959
+msgid "Find a description"
+msgstr ""
+
+#: includes/class-library.php:961
+msgid "Which descriptions to show"
+msgstr ""
+
+#: includes/class-library.php:962
+msgid "Nothing is found here. Try only a part of the word, or press “All” above."
+msgstr ""
+
+#. translators: %s: number of descriptions
+#: includes/class-library.php:966
+#, php-format
+msgid "Tick %s description"
+msgid_plural "Tick all %s descriptions"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of descriptions
+#: includes/class-library.php:972
+#, php-format
+msgid "%s description ticked"
+msgid_plural "%s descriptions ticked"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-library.php:976
+msgid "A description you remove can be brought back at once."
+msgstr ""
+
+#: includes/class-library.php:978
+msgid "Tick the description “{w}”"
+msgstr ""
+
+#: includes/class-library.php:979
+msgid "Remove the description"
+msgstr ""
+
+#. translators: %s: number of descriptions
+#: includes/class-library.php:983
+#, php-format
+msgid "%s description by a person is not ticked."
+msgid_plural "%s descriptions by a person are not ticked."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-library.php:992
+msgid "There are no such descriptions now. Choose another list above, or first describe the pictures."
+msgstr ""
+
+#: includes/class-library.php:994
+msgid "The description is removed"
+msgstr ""
+
+#. translators: %s: number of descriptions
+#: includes/class-library.php:998
+#, php-format
+msgid "%s description is removed"
+msgid_plural "%s descriptions are removed"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of descriptions
+#: includes/class-library.php:1010
+#, php-format
+msgid "%s description is back"
+msgid_plural "%s descriptions are back"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-page.php:301
+msgid "Where your descriptions stand"
+msgstr ""
+
+#: includes/class-page.php:303
+msgid "A description also reaches the pictures that already stand in your articles, old articles too. You do not have to open them."
+msgstr ""
+
+#: includes/class-page.php:304
+msgid "The text of your articles does not change."
+msgstr ""
+
+#: includes/class-page.php:305
+msgid "If a person wrote a description of a picture in the article itself, that description stays there."
+msgstr ""
+
+#: includes/class-page.php:306
+msgid "If you switch off the plugin, the descriptions stay in “Media”, but the pictures in the articles written before are without them again."
+msgstr ""
+
+#: includes/class-page.php:315 includes/class-page.php:332
+msgid "Your site shows readers kept copies of its pages"
+msgstr ""
+
+#. translators: %s: name of a plugin, for example "LiteSpeed Cache"
+#: includes/class-page.php:317
+#, php-format
+msgid "The plugin %s keeps these copies. Until it makes them anew, Google and readers get the old pages, without the new descriptions."
+msgstr ""
+
+#: includes/class-page.php:317
+msgid "When you have finished with the descriptions, press the button."
+msgstr ""
+
+#: includes/class-page.php:317
+msgid "When you have finished with the descriptions, ask the person who runs the site to clear the cache."
+msgstr ""
+
+#: includes/class-page.php:322
+msgid "Asking for new pages…"
+msgstr ""
+
+#: includes/class-page.php:322
+msgid "Show the new descriptions on all pages"
+msgstr ""
+
+#. translators: %s: name of a plugin
+#: includes/class-page.php:325
+#, php-format
+msgid "Done: the plugin %s makes every page anew when somebody opens it, with the descriptions."
+msgstr ""
+
+#. translators: %s: name of a plugin
+#: includes/class-page.php:328
+#, php-format
+msgid "The plugin %s did not do it. Open its page and press the button that clears the cache there."
+msgstr ""
+
+#: includes/class-page.php:332
+msgid "We do not know which plugin or hosting keeps these copies, so we cannot make them anew ourselves. When you have finished with the descriptions, clear the cache in the place where it was switched on."
+msgstr ""
+
+#. translators: %s: letters or signs, for example «ř ☕»
+#: includes/class-words.php:217
+#, php-format
+msgid "This site cannot keep these letters: %s. Write the description without them. Your text is still in the field."
+msgstr ""
+
+#. translators: %s: name of a language in its own letters: «English»
+#: includes/speak/speak.php:224 includes/speak/speak.php:298
+#, php-format
+msgid "Now the plugin speaks: %s"
+msgstr ""
+
+#: includes/speak/speak.php:238
+msgid "The language has not changed: your site did not save the choice. Press once more."
+msgstr ""
+
+#: includes/speak/speak.php:247
+msgid "The language will change as soon as this work is finished."
+msgstr ""
+
+#: includes/speak/speak.php:248
+msgid "What you typed here is not saved yet and would be lost. Save it first, or press once more to change the language without it."
+msgstr ""
+
+#: includes/speak/speak.php:286
+msgid "Language of the plugin"
+msgstr ""
+
+#: includes/speak/speak.php:310
+msgid "In which language should the plugin talk to you?"
+msgstr ""
+
+#. translators: %s: name of the language of WordPress in its own letters
+#: includes/speak/speak.php:313
+#, php-format
+msgid "As in WordPress: %s"
+msgstr ""
+
+#: includes/speak/speak.php:319
+msgid "Show in this language"
+msgstr ""
+
+#. translators: 1: the chosen language, 2: the language the plugin speaks instead
+#: includes/speak/speak.php:322
+#, php-format
+msgid "You have chosen %1$s. This plugin does not speak it yet, so it speaks %2$s."
+msgstr ""
+
+#: includes/speak/speak.php:324
+msgid "Chosen once, it works in every Newsagent plugin that has this choice. It is only for you: WordPress and other people on the site keep their language."
+msgstr ""
+
+#: newsagent-alt-text.php:28
+msgid "Two copies of the plugin Alt Text are switched on, and only the first copy works. Switch off the second copy."
+msgstr ""
+
+#. Description of the plugin on the Plugins screen
+#: newsagent-alt-text.php
+msgid "Finds the pictures without a description, for Google and for blind people. Makes a description out of a clear name; the others you write or dictate on one page. Does not change descriptions a person wrote."
+msgstr ""
+
+#. Name of the plugin on the Plugins screen while it is switched off
+#: newsagent-alt-text.php
+msgid "Newsagent Alt Text"
+msgstr ""

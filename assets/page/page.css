@@ -1,0 +1,328 @@
+/* Page block 1.0.4: one look for every plugin (owner 27.12.2026). A colour, a corner or a size is changed HERE, in these lines, and nowhere else. */
+.nsat-page, .nsat-page-screen {
+	--nsat-page-ground: #dbe1ea; /* the page */
+	--nsat-page-card: #fff; /* a main card */
+	--nsat-page-inner: #f3f6fc; /* a card inside a card */
+	--nsat-page-edge: #d3dcee; /* the line round an inner card */
+	--nsat-page-blue: #3858e9;
+	--nsat-page-deep: #1d35b4; /* blue words */
+	--nsat-page-step: #37415a; /* the number of a step: not the blue of a button, a fresh reader pressed it (SA700) */
+	--nsat-page-light: #e9eefd; /* what is chosen or opened */
+	--nsat-page-ink: #1d2327;
+	--nsat-page-quiet: #4a5160;
+	--nsat-page-round: 18px; /* corners: main card, inner card, button */
+	--nsat-page-round-in: 16px;
+	--nsat-page-round-btn: 12px;
+	--nsat-page-text: 18px; /* text, small text, headings */
+	--nsat-page-small: 16px;
+	--nsat-page-h1: 28px;
+	--nsat-page-h2: 28px;
+	--nsat-page-h3: 24px;
+	--nsat-page-h4: 20px;
+	--nsat-page-air: 32px; /* air inside a card and between cards */
+	--nsat-page-gap: 24px;
+	--nsat-page-line: 42em; /* a line of text is not longer, however wide the card is */
+	--nsat-page-soft: 0 1px 2px rgba(23, 37, 84, .08), 0 10px 26px rgba(23, 37, 84, .1);
+	--nsat-page-top: 32px; /* the bar of WordPress */
+}
+@media (max-width: 782px) {
+	.nsat-page, .nsat-page-screen { --nsat-page-text: 17px; --nsat-page-h1: 22px; --nsat-page-h2: 24px; --nsat-page-h3: 21px; --nsat-page-h4: 19px; --nsat-page-air: 18px; --nsat-page-gap: 16px; --nsat-page-top: 46px; }
+}
+@media (max-width: 600px) { .nsat-page, .nsat-page-screen { --nsat-page-top: 0px; } }
+
+/* ---- the page: only the screens of this plugin (the mark on <body> is put by nsat_page_assets) ---- */
+body.nsat-page-screen { min-height: 100vh; background: var(--nsat-page-ground); }
+/* The narrow side is the one at the menu of WordPress, whatever language the plugin speaks: so left and right by <body>, never by the plugin. */
+.nsat-page { margin: 18px 24px 72px 4px; }
+body.rtl .nsat-page { margin-right: 4px; margin-left: 24px; }
+/* Everything of ours in it; a notice of WordPress or of another plugin inherits nothing. */
+.nsat-page > :not(.notice, .updated, .error, .update-nag) { --wp-admin-theme-color: var(--nsat-page-blue); --wp-admin-theme-color-darker-10: var(--nsat-page-deep); --wp-admin-theme-color-darker-20: var(--nsat-page-deep); color-scheme: only light; color: var(--nsat-page-ink); text-align: start; }
+.nsat-page > h1 { margin: 0; padding: 6px 0; color: var(--nsat-page-ink); font-size: var(--nsat-page-h1); font-weight: 600; line-height: 1.25; }
+.nsat-page > .page-title-action { top: 0; box-sizing: border-box; min-height: 44px; margin: 0 10px; margin-inline-end: 0; padding: 9px 18px; border: 2px solid var(--nsat-page-blue); border-radius: var(--nsat-page-round-btn); background: var(--nsat-page-card); color: var(--nsat-page-deep); font-size: 16px; font-weight: 600; line-height: 1.4; vertical-align: middle; }
+.nsat-page > .page-title-action:hover { border-color: var(--nsat-page-deep); background: var(--nsat-page-light); color: var(--nsat-page-deep); }
+
+/* Notices of WordPress and of others stand behind this line: only air is added, they keep their own look. */
+.nsat-page > .wp-header-end { margin-bottom: 12px; }
+
+/* ---- tabs: buttons; the chosen one blue ---- */
+.nsat-page > .nav-tab-wrapper { display: flex; flex-wrap: wrap; gap: 8px; clear: both; margin: 0 0 var(--nsat-page-gap) !important; padding: 14px 0 0 !important; border: 0 !important; }
+.nsat-page > .nav-tab-wrapper .nav-tab { float: none; box-sizing: border-box; display: inline-flex; align-items: center; min-height: 52px; margin: 0 !important; padding: 10px 20px; border: 2px solid transparent; border-radius: var(--nsat-page-round-btn); background: #f1f4f9; color: #37415a; font-size: 17px; font-weight: 600; line-height: 1.3; text-decoration: none; white-space: normal; }
+.nsat-page > .nav-tab-wrapper .nav-tab:hover { border-color: var(--nsat-page-blue); background: var(--nsat-page-card); color: var(--nsat-page-deep); }
+.nsat-page > .nav-tab-wrapper .nav-tab.nav-tab-active { border-color: var(--nsat-page-blue); background: var(--nsat-page-blue); color: #fff; }
+
+/* ---- cards ---- */
+.nsat-page__card { box-sizing: border-box; clear: both; max-width: none; min-width: 0; margin: 0 0 var(--nsat-page-gap); padding: var(--nsat-page-air); border: 0; border-radius: var(--nsat-page-round); background: var(--nsat-page-card); box-shadow: var(--nsat-page-soft); color: var(--nsat-page-ink); font-size: var(--nsat-page-text); line-height: 1.55; scroll-margin-top: calc(var(--nsat-page-top) + 14px); }
+.nsat-page__inner, .nsat-page__note { box-sizing: border-box; min-width: 0; margin: 0 0 16px; padding: 22px 26px; border: 1px solid var(--nsat-page-edge); border-radius: var(--nsat-page-round-in); background: var(--nsat-page-inner); }
+.nsat-page__inner.is-main { border: 2px solid var(--nsat-page-blue); background: var(--nsat-page-light); } /* the advised way */
+.nsat-page__note { border: 2px solid #eccf7c; background: #fffaea; } /* a remark to everything above it */
+.nsat-page__card > :last-child, .nsat-page__inner > :last-child, .nsat-page__note > :last-child, .nsat-page__in > :last-child, .nsat-page__copy > :last-child { margin-bottom: 0; }
+/* The same when all of it stands in a form (or a box) of the card, and for the heading a card begins with: the air of the card is enough. */
+:is(.nsat-page__card, .nsat-page__inner, .nsat-page__note, .nsat-page__in, .nsat-page__copy, .nsat-page__steps > li) > :is(form, fieldset, div):last-child > :last-child { margin-bottom: 0; }
+.nsat-page :is(.nsat-page__card, .nsat-page__inner, .nsat-page__note, .nsat-page__in, .nsat-page__copy, .nsat-page__steps > li, .nsat-page__list > li) > :is(h2, h3, h4):first-child, .nsat-page :is(.nsat-page__card, .nsat-page__inner, .nsat-page__note, .nsat-page__in, .nsat-page__steps > li) > :is(form, fieldset, div):first-child > :is(h2, h3, h4):first-child { margin-top: 0; }
+/* Words. :where() keeps these weak, so that any block standing in a card keeps its own look. */
+:is(.nsat-page__card, .nsat-page__open) :where(p, li, dd, dt, label, td, th, summary) { font-size: var(--nsat-page-text); line-height: 1.55; overflow-wrap: anywhere; }
+:is(.nsat-page__card, .nsat-page__open) :where(p) { max-width: var(--nsat-page-line); margin: 0 0 14px; }
+:is(.nsat-page__card, .nsat-page__open) :where(h2, h3, h4) { max-width: 34em; padding: 0; color: var(--nsat-page-ink); font-weight: 700; line-height: 1.28; text-wrap: balance; overflow-wrap: anywhere; }
+:is(.nsat-page__card, .nsat-page__open) :where(h2) { margin: 0 0 10px; font-size: var(--nsat-page-h2); }
+:is(.nsat-page__card, .nsat-page__open) :where(h3) { margin: 0 0 6px; font-size: var(--nsat-page-h3); }
+:is(.nsat-page__card, .nsat-page__open) :where(h4), .nsat-page__row :where(h3) { margin: 0 0 6px; font-size: var(--nsat-page-h4); }
+:is(.nsat-page__card, .nsat-page__open) :where(h2, h3, h4) > label { font-size: inherit; font-weight: inherit; line-height: inherit; }
+:is(.nsat-page__card, .nsat-page__open) :is(h2, h3, h4) + :is(div, ul, ol, table, details, form, fieldset) { margin-top: 14px; }
+:is(.nsat-page__card, .nsat-page__open) :where(ul.nsat-page__dots) { max-width: var(--nsat-page-line); margin: 0 0 14px; padding-inline-start: 24px; list-style: disc; }
+:is(.nsat-page__card, .nsat-page__open) :where(.nsat-page__dots li) { margin: 0 0 6px; }
+:is(.nsat-page__card, .nsat-page__open) .nsat-page__small { color: var(--nsat-page-quiet); font-size: var(--nsat-page-small); }
+.nsat-page__big { display: block; margin: 0 0 6px; color: var(--nsat-page-ink); font-size: clamp(38px, 5vw, 56px); font-weight: 700; line-height: 1.1; }
+/* Heading at the start of the line, a button («← Back») or a switch at its end. */
+.nsat-page__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px 20px; margin: 0 0 16px; }
+.nsat-page__head > :first-child { flex: 1 1 auto; min-width: 0; margin-bottom: 0; }
+.nsat-page__head > :last-child { flex: none; }
+.nsat-page__head > div > :last-child { margin-bottom: 0; }
+/* Two, three or four small cards side by side, one under another on a phone. */
+.nsat-page__row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 16px; margin: 0 0 16px; }
+.nsat-page__row > * { margin: 0; }
+.nsat-page__badge { display: table; margin: 0 0 10px; padding: 4px 14px; border-radius: 20px; background: #5b6272; color: #fff; font-size: 15px; font-weight: 600; line-height: 1.45; }
+.nsat-page__badge.is-good { background: #14713a; }
+
+/* ---- steps: a big number, a short name, one line, the button ---- */
+.nsat-page__steps { display: grid; gap: 14px; margin: 0 0 16px; padding: 0; list-style: none; counter-reset: nsat-step; }
+.nsat-page__steps > li { position: relative; box-sizing: border-box; min-width: 0; min-height: 88px; margin: 0; padding: 20px 26px; padding-inline-start: 92px; border: 1px solid var(--nsat-page-edge); border-radius: var(--nsat-page-round-in); background: var(--nsat-page-inner); counter-increment: nsat-step; }
+.nsat-page__steps > li::before { content: counter(nsat-step); position: absolute; inset-inline-start: 24px; top: 20px; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--nsat-page-step); color: #fff; font-size: 22px; font-weight: 700; line-height: 1; }
+.nsat-page__steps > li.is-done::before { content: "\2713"; background: #14713a; }
+.nsat-page__steps > li > :last-child { margin-bottom: 0; }
+
+/* ---- DOES: a filled button, the most important deed; an outlined one beside it ---- */
+.nsat-page__btns { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 16px 0; }
+:is(.nsat-page__card, .nsat-page__open) .button, .nsat-page .nsat-look .button { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; max-width: 100%; min-height: 52px; height: auto; margin: 0; padding: 10px 24px; border: 2px solid var(--nsat-page-blue); border-radius: var(--nsat-page-round-btn); background: var(--nsat-page-card); box-shadow: none; color: var(--nsat-page-deep); font-size: 17px; font-weight: 600; line-height: 1.35; text-align: center; text-decoration: none; text-shadow: none; white-space: normal; cursor: pointer; }
+:is(.nsat-page__card, .nsat-page__open) .button:hover, .nsat-page .nsat-look .button:hover { border-color: var(--nsat-page-deep); background: var(--nsat-page-light); color: var(--nsat-page-deep); }
+:is(.nsat-page__card, .nsat-page__open) .button.button-primary, .nsat-page .nsat-look .button.button-primary { background: var(--nsat-page-blue); color: #fff; }
+:is(.nsat-page__card, .nsat-page__open) .button.button-primary:hover, .nsat-page .nsat-look .button.button-primary:hover { border-color: var(--nsat-page-deep); background: var(--nsat-page-deep); color: #fff; }
+:is(.nsat-page__card, .nsat-page__open) .button.button-hero, .nsat-page .nsat-look .button.button-hero { min-height: 60px; padding: 14px 32px; font-size: 19px; line-height: 1.35; }
+:is(.nsat-page__card, .nsat-page__open) .button:disabled, :is(.nsat-page__card, .nsat-page__open) .button[aria-disabled="true"], .nsat-page .nsat-look .button:disabled { border-color: #b9c0cc !important; background: #eef0f4 !important; color: #5b6272 !important; cursor: default; }
+.nsat-page :is(a, button, input, select, textarea, summary):focus-visible { outline: 3px solid var(--nsat-page-ink); outline-offset: 2px; box-shadow: none; }
+
+/* ---- GOES: links, each on a line of its own ---- */
+.nsat-page__go { display: grid; gap: 6px; margin: 0 0 16px; padding: 0; list-style: none; }
+.nsat-page__go > li { margin: 0; }
+.nsat-page__go a { box-sizing: border-box; display: flex; align-items: center; min-height: 48px; padding: 9px 18px; border-radius: var(--nsat-page-round-btn); background: var(--nsat-page-light); color: var(--nsat-page-deep); font-size: 17px; font-weight: 600; line-height: 1.4; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.nsat-page__go a:hover { background: #d8e0fb; }
+
+/* ---- OPENS: the name stays, one frame round the bar and all it opened ---- */
+.nsat-page__open { box-sizing: border-box; margin: 0 0 16px; border: 2px solid var(--nsat-page-blue); border-radius: var(--nsat-page-round-in); background: var(--nsat-page-card); scroll-margin-top: calc(var(--nsat-page-top) + 14px); }
+.nsat-page__open > summary { box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; gap: 8px 18px; min-height: 60px; padding: 12px 22px; border-radius: 14px; background: var(--nsat-page-card); color: var(--nsat-page-deep); font-size: 19px; font-weight: 700; line-height: 1.35; list-style: none; cursor: pointer; }
+.nsat-page__open > summary::-webkit-details-marker { display: none; }
+.nsat-page__open > summary:hover { background: var(--nsat-page-light); }
+.nsat-page__open > summary > .nsat-page__shown, .nsat-page__open > summary > .nsat-page__shut { flex: none; font-size: 16px; white-space: nowrap; }
+.nsat-page__shown::after { content: "\25BC"; content: "\25BC" / ""; margin-inline-start: 6px; }
+.nsat-page__shut::after { content: "\25B2"; content: "\25B2" / ""; margin-inline-start: 6px; }
+.nsat-page__open:not([open]) > summary > .nsat-page__shut, .nsat-page__open[open] > summary > .nsat-page__shown { display: none; }
+.nsat-page__open[open] > summary { position: sticky; z-index: 6; top: var(--nsat-page-top); border-end-start-radius: 0; border-end-end-radius: 0; background: var(--nsat-page-light); }
+.nsat-page__in { padding: 20px 22px; }
+.nsat-page__end { box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; gap: 18px; width: 100%; min-height: 54px; margin: 0; padding: 10px 22px; border: 0; border-end-start-radius: 14px; border-end-end-radius: 14px; background: var(--nsat-page-light); color: var(--nsat-page-deep); font-family: inherit; font-size: 16px; font-weight: 700; line-height: 1.35; text-align: start; cursor: pointer; }
+.nsat-page__end[hidden] { display: none; }
+
+/* ---- a question: one at a time, a line of progress ---- */
+.nsat-page__count { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 6px 0 12px; }
+:is(.nsat-page__card, .nsat-page__open) .nsat-page__count { color: var(--nsat-page-quiet); font-size: var(--nsat-page-small); font-weight: 600; }
+.nsat-page__bars { display: flex; gap: 6px; }
+.nsat-page__bars i { width: 38px; height: 8px; border-radius: 4px; background: #c5cddb; }
+.nsat-page__bars i.is-on { background: var(--nsat-page-blue); }
+.nsat-page__found { box-sizing: border-box; padding: 14px 20px; border-inline-start: 6px solid #d9a514; border-start-end-radius: var(--nsat-page-round-btn); border-end-end-radius: var(--nsat-page-round-btn); background: #fff; }
+:is(.nsat-page__card, .nsat-page__open) p.nsat-page__found { max-width: none; }
+/* Text of ours to be copied. */
+.nsat-page__copy { box-sizing: border-box; margin: 0 0 16px; padding: 18px 22px; border: 2px solid var(--nsat-page-edge); border-radius: var(--nsat-page-round-in); background: #fff; }
+
+/* ---- one of two or three: cards to press. <label class="nsat-page__choice"><input type="radio"><span><b>Name</b> …</span></label> ---- */
+.nsat-page__choice { position: relative; display: block; min-width: 0; cursor: pointer; }
+.nsat-page__choice > span { box-sizing: border-box; display: block; height: 100%; padding: 20px 24px; padding-inline-start: 66px; border: 2px solid #aab3c5; border-radius: var(--nsat-page-round-in); background: #fff; }
+.nsat-page__choice > input { position: absolute; inset-inline-start: 24px; top: 21px; z-index: 1; }
+.nsat-page__choice b { display: block; margin: 0 0 4px; font-size: var(--nsat-page-h4); line-height: 1.4; }
+.nsat-page__choice small { display: block; margin: 4px 0 0; color: var(--nsat-page-quiet); font-size: var(--nsat-page-small); line-height: 1.5; }
+.nsat-page__choice:hover > span { border-color: var(--nsat-page-blue); }
+.nsat-page__choice > input:checked + span { border-color: var(--nsat-page-blue); background: var(--nsat-page-light); box-shadow: 0 0 0 1px var(--nsat-page-blue); }
+
+/* ---- ticks, round choices, the switch: drawn here, so that no dark theme fills an empty one ---- */
+:is(.nsat-page__card, .nsat-page__open) input[type="checkbox"], :is(.nsat-page__card, .nsat-page__open) input[type="radio"] { -webkit-appearance: none; appearance: none; flex: none; display: inline-block; box-sizing: border-box; width: 26px; min-width: 26px; height: 26px; margin: 0; padding: 0; border: 2px solid #5b6272; border-radius: 6px; background: #fff none center / 18px 18px no-repeat; box-shadow: none; vertical-align: middle; cursor: pointer; }
+:is(.nsat-page__card, .nsat-page__open) input[type="radio"] { border-radius: 50%; }
+:is(.nsat-page__card, .nsat-page__open) input[type="checkbox"]::before, :is(.nsat-page__card, .nsat-page__open) input[type="radio"]::before { content: none; }
+:is(.nsat-page__card, .nsat-page__open) input[type="checkbox"]:checked { border-color: var(--nsat-page-blue); background-color: var(--nsat-page-blue); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M3.5 9.5l3.6 3.6 7.4-8' fill='none' stroke='%23fff' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+:is(.nsat-page__card, .nsat-page__open) input[type="radio"]:checked { border: 8px solid var(--nsat-page-blue); }
+:is(.nsat-page__card, .nsat-page__open) .nsat-page__tick { display: flex; gap: 14px; align-items: center; max-width: var(--nsat-page-line); min-height: 48px; margin: 0 0 6px; cursor: pointer; }
+:is(.nsat-page__card, .nsat-page__open) input[type="checkbox"].nsat-page__switch { width: 68px; min-width: 68px; height: 38px; border: 2px solid #5b6272; border-radius: 19px; background: #5b6272 radial-gradient(circle closest-side, #fff 92%, transparent) left 2px center / 30px 30px no-repeat; }
+:is(.nsat-page__card, .nsat-page__open) input[type="checkbox"].nsat-page__switch:checked { border-color: #14713a; background-color: #14713a; background-image: radial-gradient(circle closest-side, #fff 92%, transparent); background-position: right 2px center; }
+[dir="rtl"] :is(.nsat-page__card, .nsat-page__open) input[type="checkbox"].nsat-page__switch { background-position: right 2px center; }
+[dir="rtl"] :is(.nsat-page__card, .nsat-page__open) input[type="checkbox"].nsat-page__switch:checked { background-position: left 2px center; }
+:is(.nsat-page__card, .nsat-page__open) input:disabled { opacity: .55; cursor: default; }
+
+/* ---- fields. Words are typed in the block `field`; these are for numbers, keys and choices from a list ---- */
+:is(.nsat-page__card, .nsat-page__open) select, :is(.nsat-page__card, .nsat-page__open) input:is([type="text"], [type="number"], [type="password"], [type="email"], [type="search"], [type="url"]):not([class*="field__"]) { box-sizing: border-box; max-width: 100%; min-height: 52px; margin: 0; padding: 8px 16px; border: 2px solid #7b8496; border-radius: var(--nsat-page-round-btn); background-color: #fff; box-shadow: none; color: var(--nsat-page-ink); font-size: var(--nsat-page-text); line-height: 1.4; }
+:is(.nsat-page__card, .nsat-page__open) select { padding-inline-end: 40px; }
+.nsat-page .nsat-field { max-width: none; }
+.nsat-page .nsat-field .nsat-field__text { padding-inline: 18px; border-color: #7b8496; border-radius: var(--nsat-page-round-in); font-size: var(--nsat-page-text); }
+.nsat-page .nsat-field.is-line .nsat-field__text { padding: 0 18px; padding-inline-end: 120px; }
+.nsat-page .nsat-field .nsat-field__text::placeholder { color: #5b6272; }
+.nsat-page .nsat-field .nsat-field__text:focus { border-color: var(--nsat-page-blue); box-shadow: 0 0 0 1px var(--nsat-page-blue); }
+.nsat-page .nsat-field .nsat-field__status { font-size: var(--nsat-page-small); }
+.nsat-page .nsat-field .nsat-field__save { min-height: 52px; padding: 10px 24px; border-color: var(--nsat-page-blue); border-radius: var(--nsat-page-round-btn); background: var(--nsat-page-blue); font-size: 17px; }
+.nsat-page .nsat-field .nsat-field__save.is-saved { border-color: #14713a; background: #e6f6ec; color: #0c5128; }
+.nsat-page .nsat-field .nsat-field__back { border-color: var(--nsat-page-blue); border-radius: var(--nsat-page-round-btn); color: var(--nsat-page-deep); font-size: 16px; }
+
+/* ---- a table and a list ---- */
+.nsat-page__table { box-sizing: border-box; width: 100%; margin: 0 0 16px; border: 1px solid var(--nsat-page-edge); border-spacing: 0; border-radius: var(--nsat-page-round-in); background: #fff; text-align: start; }
+.nsat-page__table th, .nsat-page__table td { padding: 14px 20px; border: 0; border-top: 1px solid var(--nsat-page-edge); text-align: start; vertical-align: middle; }
+.nsat-page__table thead th { border-top: 0; background: var(--nsat-page-inner); color: var(--nsat-page-quiet); font-size: var(--nsat-page-small); font-weight: 600; }
+.nsat-page__table thead th:first-child { border-start-start-radius: 15px; }
+.nsat-page__table thead th:last-child { border-start-end-radius: 15px; }
+.nsat-page__table .is-number { text-align: end; font-variant-numeric: tabular-nums; }
+.nsat-page__table a { color: var(--nsat-page-deep); font-weight: 600; text-underline-offset: 3px; }
+.nsat-page__list { display: grid; gap: 10px; margin: 0 0 16px; padding: 0; list-style: none; }
+.nsat-page__list > li { box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; min-width: 0; margin: 0; padding: 16px 22px; border: 1px solid var(--nsat-page-edge); border-radius: var(--nsat-page-round-in); background: var(--nsat-page-inner); }
+.nsat-page__list > li > :first-child { flex: 1 1 260px; min-width: 0; margin: 0; }
+.nsat-page__list > li > :first-child > :last-child { margin-bottom: 0; }
+@media (max-width: 600px) { /* a row of the table = a small card; the name of the column stands before the value */
+	.nsat-page__table, .nsat-page__table tbody, .nsat-page__table tr, .nsat-page__table th, .nsat-page__table td { display: block; }
+	.nsat-page__table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+	.nsat-page__table tr { padding: 10px 16px; border-top: 1px solid var(--nsat-page-edge); }
+	.nsat-page__table tbody tr:first-child { border-top: 0; }
+	.nsat-page__table tbody th, .nsat-page__table tbody td, .nsat-page__table .is-number { padding: 4px 0; border: 0; text-align: start; }
+	.nsat-page__table [data-name]::before { content: attr(data-name) ": "; color: var(--nsat-page-quiet); font-size: var(--nsat-page-small); font-weight: 400; }
+}
+
+/* ---- the answer after a press ---- */
+.nsat-page__say { box-sizing: border-box; position: relative; margin: 16px 0; padding: 16px 22px; padding-inline-start: 66px; border: 2px solid #8fcfa6; border-radius: var(--nsat-page-round-in); background: #eaf7ee; color: #0c4a25; }
+.nsat-page__say::before { content: "\2713"; content: "\2713" / ""; position: absolute; inset-inline-start: 20px; top: 14px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #14713a; color: #fff; font-size: 18px; font-weight: 700; line-height: 1; }
+.nsat-page__say.is-warn { border-color: #e5bf55; background: #fff8e2; color: #4d3600; }
+.nsat-page__say.is-warn::before { content: "!"; content: "!" / ""; background: #8a5a00; }
+.nsat-page__say.is-bad { border-color: #e8a5a5; background: #fdf0f0; color: #7a1414; }
+.nsat-page__say.is-bad::before { content: "\2715"; content: "\2715" / ""; background: #b32d2e; }
+.nsat-page__say > p:first-of-type { font-weight: 700; }
+.nsat-page__say > p { margin-bottom: 6px; }
+.nsat-page__say > :last-child { margin-bottom: 0; }
+.nsat-page__say .nsat-page__btns { margin-top: 12px; }
+
+/* ---- the other blocks at home here ---- */
+.nsat-page .nsat-cards { max-width: none; margin-bottom: 0; }
+.nsat-page .nsat-cards + * { margin-top: var(--nsat-page-gap); }
+.nsat-page > .nsat-cards { margin-bottom: var(--nsat-page-gap); padding: var(--nsat-page-air); border-radius: var(--nsat-page-round); background: var(--nsat-page-card); box-shadow: var(--nsat-page-soft); }
+.nsat-page .nsat-cards .nsat-cards__ask { color: var(--nsat-page-quiet); font-size: var(--nsat-page-text); }
+.nsat-page .nsat-cards a.nsat-card { border-radius: var(--nsat-page-round-in); }
+.nsat-page .nsat-cards .nsat-card__sign { border-radius: var(--nsat-page-round-btn); }
+.nsat-page .nsat-cards .nsat-card__name { font-size: var(--nsat-page-h4); }
+.nsat-page .nsat-cards .nsat-card__state { font-size: var(--nsat-page-small); }
+.nsat-page .nsat-up { border-radius: var(--nsat-page-round-in); }
+.nsat-page .nsat-motion { max-width: none; border-radius: var(--nsat-page-round-in); }
+.nsat-page .nsat-motion .nsat-motion__note { font-size: 15px; }
+.nsat-page .nsat-motion-small { font-size: var(--nsat-page-small); }
+.nsat-page .nsat-speak { position: relative; z-index: 1; }
+.nsat-page .nsat-speak__globe { border-color: transparent; border-radius: 26px; box-shadow: var(--nsat-page-soft); }
+.nsat-page .nsat-speak__sign svg { stroke: var(--nsat-page-blue); }
+.nsat-page .nsat-speak__names > * { font-size: 16px; color: var(--nsat-page-deep); }
+.nsat-page .nsat-speak__names > .nsat-speak__on { background: var(--nsat-page-blue); color: #fff; }
+.nsat-page .nsat-speak__told { border-radius: 0 var(--nsat-page-round-btn) var(--nsat-page-round-btn) 0; }
+.nsat-page .nsat-speak-set { max-width: none; }
+.nsat-page .nsat-speak-set .nsat-speak-set__note { font-size: var(--nsat-page-small); }
+.nsat-page .nsat-stay-up, .nsat-page .nsat-cards-back { min-height: 48px; border: 2px solid var(--nsat-page-blue); border-radius: var(--nsat-page-round-btn); background: var(--nsat-page-card); color: var(--nsat-page-deep); }
+.nsat-page > .nsat-stay-prep { border-radius: var(--nsat-page-round); }
+
+/* ---- a screen built with the block `look`: the same markup, the new clothes ---- */
+.nsat-page .nsat-look { max-width: none; padding: 0; border: 0; background: transparent; font-size: var(--nsat-page-text); }
+.nsat-page .nsat-look > section, .nsat-page .nsat-look > .nsat-sec, .nsat-page .nsat-look > form > section, .nsat-page .nsat-look > .is-first, .nsat-page .nsat-look > form:first-child > .is-first { margin: 0 0 var(--nsat-page-gap); padding: var(--nsat-page-air); border: 0; border-radius: var(--nsat-page-round); background: var(--nsat-page-card); box-shadow: var(--nsat-page-soft); scroll-margin-top: calc(var(--nsat-page-top) + 14px); }
+.nsat-page .nsat-look > section > :last-child, .nsat-page .nsat-look > .nsat-sec > :last-child, .nsat-page .nsat-look > form > section > :last-child, .nsat-page .nsat-look > section > :is(form, fieldset, div):last-child > :last-child, .nsat-page .nsat-look > form > section > :is(fieldset, div):last-child > :last-child { margin-bottom: 0; }
+.nsat-page .nsat-look > :is(section, .nsat-sec, form > section) > :is(h2, h3, h4):first-child { margin-top: 0; }
+.nsat-page :is(.nsat-look > section, .nsat-look > .nsat-sec, .nsat-look > form > section, .nsat-page__card, .nsat-page__inner, .nsat-page__note, .nsat-page__in) > :is(ul, ol):last-child > li:last-child { margin-bottom: 0; }
+/* Stronger than the words of `look`, weaker than the words of any block inside it. */
+html body :where(.nsat-page) .nsat-look p, html body :where(.nsat-page) .nsat-look li, html body :where(.nsat-page) .nsat-look dd, html body :where(.nsat-page) .nsat-look label { font-size: var(--nsat-page-text); line-height: 1.55; }
+html body :where(.nsat-page) .nsat-look p { max-width: var(--nsat-page-line); }
+html body :where(.nsat-page) .nsat-look h2 { font-size: var(--nsat-page-h2); font-weight: 700; }
+html body :where(.nsat-page) .nsat-look h3 { font-size: var(--nsat-page-h3); font-weight: 700; }
+.nsat-page .nsat-look .description, .nsat-page .nsat-look .nsat-quiet, .nsat-page .nsat-look small { color: var(--nsat-page-quiet); font-size: var(--nsat-page-small); }
+.nsat-page .nsat-look .nsat-go { gap: 6px; max-width: none; }
+.nsat-page .nsat-look .nsat-go a { min-height: 48px; padding: 9px 18px; border-radius: var(--nsat-page-round-btn); background: var(--nsat-page-light); color: var(--nsat-page-deep); font-size: 17px; }
+.nsat-page .nsat-look .nsat-open { max-width: none; border: 2px solid var(--nsat-page-blue); border-radius: var(--nsat-page-round-in); background: var(--nsat-page-card); }
+.nsat-page .nsat-look .nsat-open > summary { min-height: 60px; padding: 12px 22px; border: 0; border-radius: 14px; color: var(--nsat-page-deep); font-size: 19px; }
+.nsat-page .nsat-look .nsat-open[open] { padding: 0; }
+.nsat-page .nsat-look .nsat-open[open] > summary { margin: 0; border: 0; border-end-start-radius: 0; border-end-end-radius: 0; background: var(--nsat-page-light); }
+.nsat-page .nsat-look .nsat-open > :not(summary, .nsat-open-end) { margin-inline: 22px; }
+.nsat-page .nsat-look .nsat-open > summary + * { margin-top: 18px; }
+.nsat-page .nsat-look .nsat-open > :last-child:not(summary, .nsat-open-end) { margin-bottom: 18px; }
+.nsat-page .nsat-look .nsat-open-end { min-height: 54px; margin-top: 16px; padding: 10px 22px; border: 0; border-radius: 0 0 14px 14px; background: var(--nsat-page-light); color: var(--nsat-page-deep); }
+.nsat-page .nsat-look .nsat-open-more { box-sizing: border-box; width: calc(100% - 44px); min-height: 52px; border: 2px solid var(--nsat-page-blue); border-radius: var(--nsat-page-round-btn); color: var(--nsat-page-deep); }
+.nsat-page .nsat-look .nsat-good, .nsat-page .nsat-look .nsat-unsaved, .nsat-page .nsat-look .notice.inline { max-width: none; padding: 14px 20px; border: 2px solid #8fcfa6; border-radius: var(--nsat-page-round-in); background: #eaf7ee; box-shadow: none; }
+.nsat-page .nsat-look .nsat-unsaved, .nsat-page .nsat-look .notice.inline.notice-warning { border-color: #e5bf55; background: #fff8e2; }
+.nsat-page .nsat-look .notice.inline.notice-error { border-color: #e8a5a5; background: #fdf0f0; }
+.nsat-page .nsat-look .notice.inline.notice-error.nsat-asks { border-color: #e5bf55; background: #fff8e2; }
+.nsat-page .nsat-look .notice.inline.notice-info { border-color: var(--nsat-page-edge); background: var(--nsat-page-inner); }
+.nsat-page .nsat-look input[type="checkbox"] { border-radius: 6px; }
+.nsat-page .nsat-look .nsat-check { max-width: none; min-height: 48px; font-size: var(--nsat-page-text); }
+.nsat-page .nsat-look select, .nsat-page .nsat-look input:is([type="text"], [type="number"], [type="password"], [type="email"]):not([class*="field__"]) { min-height: 52px; padding: 8px 16px; padding-inline-end: 40px; border: 2px solid #7b8496; border-radius: var(--nsat-page-round-btn); font-size: var(--nsat-page-text); line-height: 1.4; }
+.nsat-page .nsat-look .nsat-choose__cards { max-width: none; }
+.nsat-page .nsat-look .nsat-choose label { border-radius: var(--nsat-page-round-btn); }
+.nsat-page .nsat-picks__bar { border: 1px solid var(--nsat-page-edge); border-radius: var(--nsat-page-round-in) var(--nsat-page-round-in) 0 0; background: var(--nsat-page-light); }
+.nsat-page .nsat-picks__rows { border: 1px solid var(--nsat-page-edge); border-top: 0; border-radius: 0 0 var(--nsat-page-round-in) var(--nsat-page-round-in); }
+.nsat-page .nsat-picks__row { border-color: var(--nsat-page-edge); }
+.nsat-page .nsat-picks__row:last-child { border-radius: 0 0 15px 15px; }
+.nsat-page .nsat-picks__pic { border-radius: var(--nsat-page-round-btn); }
+.nsat-page :is(.nsat-picks__go, .nsat-picks__back, .nsat-picks__one, .nsat-picks__change, .nsat-picks__more) { min-height: 48px; border-width: 2px; border-radius: var(--nsat-page-round-btn); }
+.nsat-page .nsat-picks__facts { font-size: var(--nsat-page-small); }
+.nsat-page .nsat-picks__facts dt { font-size: 15px; }
+.nsat-page .nsat-picks__note, .nsat-page .nsat-picks__notes:not(:empty) { border-radius: var(--nsat-page-round-btn); font-size: 15px; }
+
+.nsat-page .nsat-pages { max-width: none; }
+.nsat-page .nsat-pages :is(.nsat-pages__open, .nsat-pages__more) { min-height: 56px; padding: 10px 20px; border: 2px solid var(--nsat-page-blue); border-radius: var(--nsat-page-round-btn); background: var(--nsat-page-card); color: var(--nsat-page-deep); font-size: 17px; }
+.nsat-page .nsat-pages .nsat-pages__open[aria-expanded="true"] { border-end-start-radius: 0; border-end-end-radius: 0; background: var(--nsat-page-light); }
+.nsat-page .nsat-pages__box { padding: 18px 20px; border: 2px solid var(--nsat-page-blue); border-top: 0; border-end-start-radius: var(--nsat-page-round-in); border-end-end-radius: var(--nsat-page-round-in); }
+.nsat-page .nsat-pages :is(.nsat-pages__chosen, .nsat-pages__list) { border: 1px solid var(--nsat-page-edge); border-radius: var(--nsat-page-round-btn); }
+.nsat-page .nsat-pages .nsat-pages__all { border: 1px solid var(--nsat-page-edge); border-bottom: 0; border-radius: var(--nsat-page-round-btn) var(--nsat-page-round-btn) 0 0; background: var(--nsat-page-light); }
+.nsat-page .nsat-pages .nsat-pages__all + .nsat-pages__list { border-start-start-radius: 0; border-start-end-radius: 0; }
+.nsat-page .nsat-pages :is(p, .nsat-pages__chosen li, .nsat-pages__list label, .nsat-pages__look, .nsat-pages__offer ul) { font-size: var(--nsat-page-small); }
+.nsat-page .nsat-pages small { font-size: 15px; }
+.nsat-page .nsat-pages__offer { padding: 18px 20px; border-radius: var(--nsat-page-round-in); background: var(--nsat-page-inner); }
+.nsat-page .nsat-pages :is(.nsat-pages__offer button, .nsat-pages__kinds button) { min-height: 48px; border-width: 2px; border-radius: var(--nsat-page-round-btn); font-size: 16px; }
+.nsat-page .nsat-sum { max-width: none; }
+.nsat-page .nsat-sum .nsat-sum__row input[type="text"] { width: 140px; padding: 0 10px; border-radius: var(--nsat-page-round-btn); font-size: 22px; }
+.nsat-page .nsat-sum .nsat-sum__step { border-color: var(--nsat-page-blue); border-radius: var(--nsat-page-round-btn); color: var(--nsat-page-deep); }
+.nsat-page .nsat-sum .nsat-sum__ask { border-color: #e5bf55; border-radius: var(--nsat-page-round-in); background: #fff8e2; }
+.nsat-page :is(.nsat-look, .nsat-page__card) code { font-size: 15px; overflow-wrap: anywhere; }
+
+@media (max-width: 782px) {
+	.nsat-page { margin: 12px 10px 72px 0; }
+	body.rtl .nsat-page { margin-right: 0; margin-left: 10px; }
+	/* The name has a line of its own under the languages; the air round it is small, so that the blue button stays on the first screen. */
+	.nsat-page > .nsat-speak { margin-bottom: 4px; }
+	.nsat-page > h1, .nsat-page > h1.wp-heading-inline { margin-bottom: 0; padding: 0; }
+	.nsat-page > .page-title-action { margin: 6px 0 4px; }
+	.nsat-page > .wp-header-end { margin-bottom: 6px; }
+	.nsat-page > .nav-tab-wrapper { padding-top: 4px !important; }
+	.nsat-page > .nav-tab-wrapper .nav-tab { min-height: 48px; padding: 8px 15px; font-size: 16px; }
+	.nsat-page__inner, .nsat-page__note { padding: 18px 16px; }
+	.nsat-page__steps > li { padding: 16px; padding-inline-start: 66px; }
+	.nsat-page__steps > li::before { inset-inline-start: 14px; top: 14px; width: 38px; height: 38px; font-size: 19px; }
+	.nsat-page__open > summary, .nsat-page .nsat-look .nsat-open > summary { padding: 10px 16px; font-size: 18px; }
+	.nsat-page__in { padding: 14px; }
+	.nsat-page__end { padding-inline: 16px; }
+	.nsat-page .nsat-look .nsat-open > :not(summary, .nsat-open-end) { margin-inline: 14px; }
+	.nsat-page .nsat-look .nsat-open-more { width: calc(100% - 28px); }
+	.nsat-page__choice > span { padding: 16px; padding-inline-start: 56px; }
+	.nsat-page__choice > input { inset-inline-start: 16px; top: 17px; }
+	.nsat-page__say { padding: 14px 16px; padding-inline-start: 56px; }
+	.nsat-page__say::before { inset-inline-start: 14px; top: 13px; }
+}
+@media (max-width: 600px) { /* a thumb: buttons as wide as the card, one under another */
+	.nsat-page__btns { display: grid; }
+	.nsat-page__btns > .button { width: 100%; }
+	.nsat-page__steps .button, .nsat-page__inner > .button { width: 100%; }
+	.nsat-page__bars i { width: 26px; }
+	.nsat-page__bars.is-many i { width: auto; min-width: 6px; flex: 1 1 6px; }
+}
+@media (forced-colors: active) { /* Windows with high contrast throws the colours away: lines tell the parts apart */
+	.nsat-page__card, .nsat-page .nav-tab, .nsat-page__badge { border: 1px solid; }
+	.nsat-page .nav-tab-active, .nsat-page__choice > input:checked + span { border-width: 4px !important; }
+	:is(.nsat-page__card, .nsat-page__open) input[type="checkbox"], :is(.nsat-page__card, .nsat-page__open) input[type="radio"] { -webkit-appearance: auto; appearance: auto; }
+	.nsat-page__bars i { border: 1px solid; }
+	.nsat-page__bars i.is-on { background: Highlight; forced-color-adjust: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+	:is(.nsat-page__card, .nsat-page__open) input.nsat-page__switch { transition: background-position .15s, background-color .15s; }
+	.nsat-page__say { animation: nsat-page-say .25s ease-out; }
+}
+@keyframes nsat-page-say { from { opacity: .2; } }
+@media print { body.nsat-page-screen { background: #fff; } .nsat-page__card { box-shadow: none; border: 1px solid #8c8f94; } }

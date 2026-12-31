@@ -1,0 +1,977 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: newsagent-alt-text\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgid "Parts of this page"
+msgstr "أجزاء هذه الصفحة"
+
+msgid "Back"
+msgstr "رجوع"
+
+msgid "Go"
+msgstr "انتقال"
+
+msgid "Open"
+msgstr "فتح"
+
+msgid "Dictate"
+msgstr "إملاء"
+
+msgid "Stop dictating"
+msgstr "إيقاف الإملاء"
+
+msgid "Listening"
+msgstr "جارٍ الاستماع"
+
+msgid "Speak: the words appear in the field. Press again to stop."
+msgstr "تكلّم: تظهر الكلمات في الحقل. اضغط مرة أخرى للإيقاف."
+
+msgid "The browser turns the voice into text; Chrome, for example, sends the sound to Google. The plugin does not get the sound."
+msgstr "يحوّل المتصفح الصوت إلى نص؛ فمتصفح Chrome مثلًا يرسل الصوت إلى Google. لا تتلقى الإضافة الصوت."
+
+msgid "Clear the field"
+msgstr "مسح الحقل"
+
+msgid "The field is empty."
+msgstr "الحقل فارغ."
+
+msgid "Bring the text back"
+msgstr "استعادة النص"
+
+msgid "Bring back the first request"
+msgstr "استعادة الطلب الأصلي"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Saving…"
+msgstr "جارٍ الحفظ…"
+
+msgid "Saved"
+msgstr "تم الحفظ"
+
+msgid "Saved. What you wrote after that is not saved yet."
+msgstr "تم الحفظ. ما كتبته بعد ذلك لم يُحفظ بعد."
+
+msgid "Not saved. Your text is still here, try again."
+msgstr "لم يتم الحفظ. نصك ما زال هنا، حاول مرة أخرى."
+
+msgid "This text is not saved yet."
+msgstr "هذا النص لم يُحفظ بعد."
+
+msgid "The field is full. The words after this did not fit in."
+msgstr "الحقل ممتلئ. لم يتسع للكلمات التي قلتها بعد هذا."
+
+msgid "The browser does not let this page use the microphone. Allow it next to the address of the page and press again."
+msgstr "لا يسمح المتصفح لهذه الصفحة باستخدام الميكروفون. اسمح به بجانب عنوان الصفحة ثم اضغط مرة أخرى."
+
+msgid "The browser could not turn the voice into text."
+msgstr "تعذّر على المتصفح تحويل الصوت إلى نص."
+
+msgid "This browser cannot turn the voice into text."
+msgstr "هذا المتصفح لا يستطيع تحويل الصوت إلى نص."
+
+msgid "In Windows, click in the field, press Win + H and speak."
+msgstr "في Windows، انقر داخل الحقل، واضغط على Win + H وتكلّم."
+
+msgid "On a Mac, click in the field, open the Edit menu, choose Start Dictation and speak."
+msgstr "على Mac، انقر داخل الحقل، وافتح قائمة «تحرير»، واختر «بدء الإملاء» وتكلّم."
+
+msgid "You can dictate with the microphone on the keyboard of the phone."
+msgstr "يمكنك الإملاء باستخدام الميكروفون في لوحة مفاتيح الهاتف."
+
+msgid "Collapse"
+msgstr "طي"
+
+msgid "Show %1$s more (shown: %2$s of %3$s)"
+msgstr "عرض %1$s أخرى (المعروض: %2$s من %3$s)"
+
+msgid "Not saved yet: what was chosen before still works. Press “%s”."
+msgstr "لم يُحفظ بعد: ما زال الاختيار السابق هو المعمول به. اضغط على «%s»."
+
+msgid "While this page was open, another setting was changed in another tab or by another person. That change stays too."
+msgstr "بينما كانت هذه الصفحة مفتوحة، تغيّر إعداد آخر في علامة تبويب أخرى أو غيّره شخص آخر. ذلك التغيير باقٍ أيضًا."
+
+msgid "Not saved yet. While this page was open, the same setting was changed in another tab or by another person, and that newer choice works now."
+msgstr "لم يُحفظ بعد. بينما كانت هذه الصفحة مفتوحة، تغيّر الإعداد نفسه في علامة تبويب أخرى أو غيّره شخص آخر. الاختيار الأحدث هو الساري الآن."
+
+msgid "Your choice is still on this page. Do you want it to take the place of the newer one? Press “%s” again. To keep the newer one, reload the page."
+msgstr "اختيارك ما زال في هذه الصفحة. هل تريد أن يحل محل الاختيار الأحدث؟ اضغط على «%s» مرة أخرى. هل تريد إبقاء الأحدث؟ أعد تحميل الصفحة."
+
+msgid "Reload the page"
+msgstr "إعادة تحميل الصفحة"
+
+msgid "on your site"
+msgstr "على موقعك"
+
+msgid "Done"
+msgstr "تم"
+
+msgid "Stopped"
+msgstr "توقّف"
+
+msgid "There has been no answer for a while. You can wait longer or reload the page."
+msgstr "لم يصل أي رد منذ مدة. يمكنك الانتظار أكثر أو إعادة تحميل الصفحة."
+
+msgid "Question %1$s of %2$s"
+msgstr "السؤال %1$s من %2$s"
+
+msgid "Find in the list"
+msgstr "البحث في القائمة"
+
+msgid "Untick all"
+msgstr "إلغاء تحديد الكل"
+
+msgid "Somebody has changed or removed it meanwhile. Reload the page to see how it stands now."
+msgstr "غيّره أو أزاله شخص آخر في هذه الأثناء. أعد تحميل الصفحة لترى كيف صار الآن."
+
+msgid "Not touched"
+msgstr "لم نلمسها"
+
+msgid "Not touched, because somebody has changed them meanwhile: %s."
+msgstr "لم نلمسها، لأن شخصًا آخر غيّرها في هذه الأثناء: %s."
+
+msgid "Not brought back, because something else stands there already: %s."
+msgstr "لم تتم استعادتها، لأن شيئًا آخر موجود هناك بالفعل: %s."
+
+msgid "First tick the rows"
+msgstr "حدّد الأسطر أولًا"
+
+msgid "Removing…"
+msgstr "جارٍ الإزالة…"
+
+msgid "Bring back"
+msgstr "استعادة"
+
+msgid "Bringing back…"
+msgstr "جارٍ الاستعادة…"
+
+msgid "Nothing is found. Write only a part of the word, or try another word."
+msgstr "لم يُعثر على شيء. اكتب جزءًا من الكلمة فقط، أو جرّب كلمة أخرى."
+
+msgid "This list is empty."
+msgstr "هذه القائمة فارغة."
+
+msgid "Your site did not answer. Reload the page."
+msgstr "لم يردّ موقعك. أعد تحميل الصفحة."
+
+msgid "Removed: %s. Your site stopped answering: press again."
+msgstr "أُزيل: %s. توقف موقعك عن الرد: اضغط مرة أخرى."
+
+msgid "Removed: %s. Your site could not save the rest. Press the button again."
+msgstr "تمت الإزالة: %s. تعذّر على موقعك حفظ الباقي. اضغط على الزر مرة أخرى."
+
+msgid "Brought back: %s. Your site could not save the rest. Press the button again."
+msgstr "تمت الاستعادة: %s. تعذّر على موقعك حفظ الباقي. اضغط على الزر مرة أخرى."
+
+msgid "Your site could not save this. Press the button again."
+msgstr "لم يتمكن موقعك من حفظ هذا. اضغط على الزر مرة أخرى."
+
+msgid "Your site stopped answering. Press the button again."
+msgstr "توقف موقعك عن الاستجابة. اضغط على الزر مرة أخرى."
+
+msgid "This page has been open so long that your site does not accept its buttons any more. What is done stays done. Reload the page and press again."
+msgstr "ظلت هذه الصفحة مفتوحة مدة طويلة حتى لم يعد موقعك يقبل أزرارها. ما تم إنجازه يبقى منجزًا. أعد تحميل الصفحة واضغط مرة أخرى."
+
+msgid "You are signed out of your site, so it did not accept this press. What is done stays done. Sign in again and open this page anew."
+msgstr "تم تسجيل خروجك من موقعك، لذلك لم يقبل هذه الضغطة. ما تم إنجازه يبقى منجزًا. سجّل الدخول من جديد وافتح هذه الصفحة مرة أخرى."
+
+msgid "Your site stopped answering. Press “Bring back” again."
+msgstr "توقف موقعك عن الرد. اضغط على «استعادة» مرة أخرى."
+
+msgid "Removing: {d} of %s"
+msgstr "جارٍ الإزالة: {d} من %s"
+
+msgid "Bringing back: {d} of %s"
+msgstr "جارٍ الاستعادة: {d} من %s"
+
+msgid "Show %s more (shown: {s} of {t})"
+msgstr "عرض %s أخرى (المعروض: {s} من {t})"
+
+msgid "Preparing the list…"
+msgstr "جارٍ تجهيز القائمة…"
+
+msgid "One moment…"
+msgstr "لحظة من فضلك…"
+
+msgid "Opening the list…"
+msgstr "جارٍ فتح القائمة…"
+
+msgid "Your site did not answer. Check the internet and press again."
+msgstr "لم يردّ موقعك. تحقق من الإنترنت واضغط مرة أخرى."
+
+msgid "Your site did not answer, so we do not know whether this was saved. What you typed is still here. Reload the page and look."
+msgstr "لم يردّ موقعك، لذلك لا نعرف هل حُفظ هذا. ما كتبته ما زال هنا. أعد تحميل الصفحة وتأكد."
+
+msgid "Preparing the screen…"
+msgstr "جارٍ تجهيز الشاشة…"
+
+msgid "Up"
+msgstr "إلى الأعلى"
+
+msgid "Alt Text: picture descriptions"
+msgstr "Alt Text: أوصاف الصور"
+
+msgid "Write to the developer"
+msgstr "اكتب إلى المطوّر"
+
+msgid "(opens in a new tab)"
+msgstr "(يفتح في تبويب جديد)"
+
+msgid "The plugin Alt Text is ready."
+msgstr "إضافة Alt Text جاهزة."
+
+msgid "In the paid plugin, artificial intelligence looks at the picture itself and describes it."
+msgstr "في الإضافة المدفوعة، ينظر الذكاء الاصطناعي إلى الصورة نفسها ويصفها."
+
+msgid "See what the paid plugin can do"
+msgstr "اطّلع على ما تقدّمه الإضافة المدفوعة"
+
+msgid "Do not show this line again"
+msgstr "عدم إظهار هذا السطر مرة أخرى"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Alt Text: settings"
+msgstr "Alt Text: الإعدادات"
+
+msgid "You are not allowed to do this. Ask the person who runs the site."
+msgstr "غير مسموح لك بهذا. اطلب ذلك من الشخص الذي يدير الموقع."
+
+msgid "The plugin is working…"
+msgstr "الإضافة تعمل…"
+
+msgid "The language of the plugin"
+msgstr "لغة الإضافة"
+
+msgid "Save the settings"
+msgstr "حفظ الإعدادات"
+
+msgid "Descriptions made from the names of the pictures"
+msgstr "أوصاف مأخوذة من أسماء الصور"
+
+msgid "Google understands a picture by its description. The plugin makes such a description from the name of the picture, on your own site, and sends nothing anywhere for it."
+msgstr "يفهم Google الصورة من وصفها. تصنع الإضافة هذا الوصف من اسم الصورة، على موقعك نفسه، ولا ترسل شيئًا إلى أي مكان من أجل ذلك."
+
+msgid "Pictures without a description"
+msgstr "صور بلا وصف"
+
+msgid "New pictures"
+msgstr "الصور الجديدة"
+
+msgid "Make a description for new pictures by itself"
+msgstr "إنشاء وصف للصور الجديدة تلقائيًا"
+
+msgid "A description that a picture already has does not change."
+msgstr "الوصف الموجود في الصورة من قبل لا يتغير."
+
+msgid "Button on the page of a picture"
+msgstr "زر في صفحة الصورة"
+
+msgid "Show the button “Make a description from the picture name”"
+msgstr "عرض زر «إنشاء وصف من اسم الصورة»"
+
+msgid "The button is switched on now. It stands on the page where one picture is edited, under the field for the description. The small window of “Media” does not have this button."
+msgstr "الزر مفعّل الآن. يظهر في صفحة تعديل صورة واحدة، تحت حقل الوصف. النافذة الصغيرة في «وسائط» ليس فيها هذا الزر."
+
+msgid "The button is switched off now. The list of pictures without a description works without this button."
+msgstr "الزر معطّل الآن. قائمة الصور التي بلا وصف تعمل من دون هذا الزر."
+
+msgid "See this button on the page of your newest picture"
+msgstr "عرض هذا الزر في صفحة أحدث صورة لديك"
+
+msgid "If you delete the plugin"
+msgstr "إذا حذفت الإضافة"
+
+msgid "Also delete the settings of the plugin and its lists of the descriptions it made"
+msgstr "احذف أيضًا إعدادات الإضافة وقوائم الأوصاف التي صنعتها الإضافة"
+
+msgid "All descriptions of your pictures in “Media”"
+msgstr "كل أوصاف صورك في «وسائط»"
+
+msgid "The settings of the plugin"
+msgstr "إعدادات الإضافة"
+
+msgid "The lists of the descriptions the plugin made and you removed"
+msgstr "قوائم الأوصاف التي صنعتها الإضافة وأنت أزلتها"
+
+msgid "Descriptions of the pictures in the articles written before: they stay only in “Media”"
+msgstr "أوصاف الصور في المقالات المكتوبة من قبل: ستبقى في «وسائط» فقط"
+
+msgid "Install the plugin again, and everything is in its place. We advise you to leave it so."
+msgstr "ثبّت الإضافة مرة أخرى وسيعود كل شيء إلى مكانه. ننصحك بتركه هكذا."
+
+msgid "The lists of the descriptions the plugin made and you removed: you can no longer bring those back"
+msgstr "قوائم الأوصاف التي صنعتها الإضافة وأنت أزلتها: لن يمكنك استعادتها بعد الآن"
+
+msgid "Will stay"
+msgstr "سيبقى"
+
+msgid "Will go"
+msgstr "سيختفي"
+
+msgid "The settings are saved."
+msgstr "تم حفظ الإعدادات."
+
+msgid "Your site could not save the change. What was chosen before still works. Press “Save the settings” again."
+msgstr "تعذّر على موقعك حفظ التغيير. ما زال الاختيار السابق هو المعمول به. اضغط على «حفظ الإعدادات» مرة أخرى."
+
+msgid "This function is switched on now. You upload a picture, and the plugin makes a description from its name, if the name says what is in the picture. If you upload the picture into an article, it gets the description when you publish or update the article. A picture waits for you in the list of pictures without a description if its name is only the title of the article, has a number that may only count the pictures, or is in other letters than your site."
+msgstr "هذه الوظيفة مفعّلة الآن. أنت ترفع صورة، والإضافة تنشئ وصفًا من اسمها، إذا كان الاسم يدل على ما فيها. إذا رفعت الصورة داخل مقال، فستحصل على الوصف عندما تنشر المقال أو تحدّثه. تنتظرك الصورة في قائمة الصور التي بلا وصف إذا كان اسمها مجرد عنوان المقال، أو كان فيه رقم ربما يعدّ الصور فقط، أو كان بحروف غير حروف موقعك."
+
+msgid "This function is switched off now: the plugin does not make descriptions for new pictures."
+msgstr "هذه الوظيفة معطّلة الآن: لا تنشئ الإضافة أوصافًا للصور الجديدة."
+
+msgid "Make a description from the picture name"
+msgstr "إنشاء وصف من اسم الصورة"
+
+msgid "The plugin is making a description…"
+msgstr "الإضافة تنشئ وصفًا…"
+
+msgid "The plugin has made a description. Read it. If the description fits the picture, press “Update” on this page: without this the description is not saved."
+msgstr "أنشأت الإضافة وصفًا. اقرأه. إذا كان الوصف يناسب الصورة، فاضغط على «تحديث» في هذه الصفحة: من دون ذلك لن يُحفظ الوصف."
+
+msgid "This picture already has a description. The plugin does not change it."
+msgstr "لهذه الصورة وصف بالفعل. الإضافة لا تغيّره."
+
+msgid "While the plugin was making a description, you began to write your own. Your description stays."
+msgstr "بينما كانت الإضافة تنشئ وصفًا، بدأت أنت بكتابة وصفك. بقي وصفك كما هو."
+
+msgid "Your site did not answer, and the plugin could not make a description. Try again."
+msgstr "لم يردّ موقعك، ولم تستطع الإضافة إنشاء وصف. حاول مرة أخرى."
+
+msgid "This button is switched off in the settings of the plugin Alt Text."
+msgstr "هذا الزر معطّل في إعدادات إضافة Alt Text."
+
+msgid "There is no such picture on the site."
+msgstr "لا توجد صورة كهذه في الموقع."
+
+msgid "The name of the picture has letters this site cannot keep: %s. Write the description yourself, without these letters."
+msgstr "في اسم الصورة حروف لا يستطيع هذا الموقع حفظها: %s. اكتب الوصف بنفسك من دون هذه الحروف."
+
+msgid "The name of the picture is written in other letters than your site, so it tells your readers nothing. Write the description yourself: one short sentence about what is in the picture."
+msgstr "اسم الصورة مكتوب بحروف غير حروف موقعك، لذلك لا يقول لقرّائك شيئًا. اكتب الوصف بنفسك: جملة قصيرة واحدة عمّا في الصورة."
+
+msgid "Several pictures on your site have the same name, only the number may differ. It does not say what is in this very picture. Write the description yourself: one short sentence about what is in the picture."
+msgstr "في موقعك عدة صور بالاسم نفسه، وقد يختلف الرقم فقط. الاسم لا يدل على ما في هذه الصورة بالذات. اكتب الوصف بنفسك: جملة قصيرة واحدة عمّا في الصورة."
+
+msgid "The name of the picture does not say what is in it. Write the description yourself: one short sentence about what is in the picture."
+msgstr "اسم الصورة لا يدل على ما فيها. اكتب الوصف بنفسك: جملة قصيرة واحدة عمّا في الصورة."
+
+msgid "the AI"
+msgstr "الذكاء الاصطناعي"
+
+msgid "All"
+msgstr "الكل"
+
+msgid "Yours"
+msgstr "أوصافك"
+
+msgid "From names"
+msgstr "من الأسماء"
+
+msgid "By the AI"
+msgstr "من الذكاء الاصطناعي"
+
+msgid "Removed"
+msgstr "المُزالة"
+
+msgid "the plugin, from the name of the picture"
+msgstr "الإضافة، من اسم الصورة"
+
+msgid "you"
+msgstr "أنت"
+
+msgid "a person: %s"
+msgstr "شخص: %s"
+
+msgid "a person"
+msgstr "شخص"
+
+msgid "a person or another plugin"
+msgstr "شخص أو إضافة أخرى"
+
+msgid "All descriptions (%s)"
+msgstr "كل الأوصاف (%s)"
+
+msgid "What is in the picture?"
+msgstr "ماذا في الصورة؟"
+
+msgid "Save the description"
+msgstr "حفظ الوصف"
+
+msgid "Close without saving"
+msgstr "إغلاق من دون حفظ"
+
+msgid "The field is empty. Write what is in the picture."
+msgstr "الحقل فارغ. اكتب ما في الصورة."
+
+msgid "While you were writing, somebody else changed this description. You see the other text above the field, and your text is still in the field. If you press “Save the description”, your text replaces the other one."
+msgstr "بينما كنت تكتب، غيّر شخص آخر هذا الوصف. ترى النص الآخر فوق الحقل، ونصك ما زال في الحقل. إذا ضغطت على «حفظ الوصف»، فسيحلّ نصك محل النص الآخر."
+
+msgid "Your site could not save the description. Your text is still in the field: press “Save the description” again."
+msgstr "تعذّر على موقعك حفظ الوصف. نصك ما زال في الحقل: اضغط على «حفظ الوصف» مرة أخرى."
+
+msgid "All descriptions of your pictures:"
+msgstr "كل أوصاف صورك:"
+
+msgid "Here is every picture that has a description, whoever wrote it. Beside each one you see who. You can find a description, change it, remove it and bring it back."
+msgstr "هنا كل صورة لها وصف، أيًّا كان من كتبه. بجانب كل صورة ترى من كتبه. يمكنك البحث عن وصف وتغييره وإزالته واستعادته."
+
+msgid "The button that ticks all does not tick descriptions a person wrote. To remove such a description, tick it yourself or open “Yours”."
+msgstr "زر تحديد الكل لا يحدد الأوصاف التي كتبها شخص. لإزالة وصف كهذا حدده بنفسك أو افتح «أوصافك»."
+
+msgid "Change"
+msgstr "تغيير"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "Who wrote it"
+msgstr "من كتبه"
+
+msgid "Picture"
+msgstr "الصورة"
+
+msgid "Where it stands"
+msgstr "أين توجد"
+
+msgid "The picture “%s” has no description now."
+msgstr "صورة «%s» بلا وصف الآن."
+
+msgid "A person has written another description of this picture, so it stays: “%s”."
+msgstr "كتب شخص وصفًا آخر لهذه الصورة، لذلك يبقى: «%s»."
+
+msgid "The plugin does not have the old words of this picture any more. Write a new description."
+msgstr "لم تعد الإضافة تحتفظ بالكلمات القديمة لهذه الصورة. اكتب وصفًا جديدًا."
+
+msgid "For example: two gold rings on a wooden table"
+msgstr "مثلًا: خاتمان من الذهب على طاولة خشبية"
+
+msgid "Change the description"
+msgstr "تغيير الوصف"
+
+msgid "Put it back as it was"
+msgstr "إعادته كما كان"
+
+msgid "It is as it was: this picture has no description."
+msgstr "عاد كل شيء كما كان: هذه الصورة بلا وصف."
+
+msgid "Saved: this picture has a description now."
+msgstr "تم الحفظ: صار لهذه الصورة وصف الآن."
+
+msgid "Your site could not save the change. What is done stays done: press the button again, and the rest follows."
+msgstr "تعذّر على موقعك حفظ التغيير. ما تم إنجازه يبقى منجزًا: اضغط على الزر مرة أخرى وسيكتمل الباقي."
+
+msgid "Pictures ticked: %s"
+msgstr "الصور المحددة: %s"
+
+msgid "Untick all pictures"
+msgstr "إلغاء تحديد كل الصور"
+
+msgid "Add descriptions to the ticked pictures"
+msgstr "إضافة الأوصاف إلى الصور المحددة"
+
+msgid "Nothing is ticked yet: tick “It fits”."
+msgstr "لم تحدّد شيئًا بعد: حدّد «مناسب»."
+
+msgid "Adding: %1$s of %2$s"
+msgstr "جارٍ الإضافة: %1$s من %2$s"
+
+msgid "Removing: %1$s of %2$s"
+msgstr "جارٍ الإزالة: %1$s من %2$s"
+
+msgid "Bringing back: %1$s of %2$s"
+msgstr "جارٍ الاستعادة: %1$s من %2$s"
+
+msgid "Not touched, because somebody has described them meanwhile: %s."
+msgstr "لم نلمسها، لأن شخصًا وصفها في هذه الأثناء: %s."
+
+msgid "Not described, because they are no longer on the site or their name has changed: %s."
+msgstr "لم تُوصف، لأنها لم تعد في الموقع أو تغير اسمها: %s."
+
+msgid "While you were looking at this page, the number of pictures without a description changed. Nothing was added. Look at the new number and press the button again."
+msgstr "بينما كنت تنظر إلى هذه الصفحة، تغير عدد الصور التي بلا وصف. لم يُضَف شيء. انظر إلى العدد الجديد واضغط على الزر مرة أخرى."
+
+msgid "Descriptions removed: %s"
+msgstr "الأوصاف المُزالة: %s"
+
+msgid "Not removed, because a person has changed them: %s."
+msgstr "لم تتم إزالتها، لأن شخصًا غيّرها: %s."
+
+msgid "Descriptions brought back: %s"
+msgstr "الأوصاف المستعادة: %s"
+
+msgid "Do not close this page."
+msgstr "لا تغلق هذه الصفحة."
+
+msgid "Descriptions added: %s"
+msgstr "الأوصاف المضافة: %s"
+
+msgid "Your site could not do it: the description still stands on the picture. Press the button again."
+msgstr "لم يستطع موقعك تنفيذ ذلك: الوصف ما زال على الصورة. اضغط على الزر مرة أخرى."
+
+msgid "Show these descriptions"
+msgstr "عرض هذه الأوصاف"
+
+msgid "Every picture of this list has a description now."
+msgstr "كل صورة في هذه القائمة لها وصف الآن."
+
+msgid "Find a picture"
+msgstr "البحث عن صورة"
+
+msgid "For example: apples"
+msgstr "مثلًا: تفاح"
+
+msgid "Nothing is found. Try only a part of the word."
+msgstr "لم يُعثر على شيء. جرّب جزءًا من الكلمة فقط."
+
+msgid "While you were writing, the plugin added a description of its own. You see it above the field, and your text is still in the field. If you press “Save the description”, your text replaces it."
+msgstr "بينما كنت تكتب، أضافت الإضافة وصفًا من عندها. تراه فوق الحقل، ونصك ما زال في الحقل. إذا ضغطت على «حفظ الوصف»، فسيحلّ نصك محله."
+
+msgid "Your site could not save the descriptions. The descriptions already added stay. Press the button again: the plugin goes on with the rest."
+msgstr "تعذّر على موقعك حفظ الأوصاف. تبقى الأوصاف التي أُضيفت من قبل. اضغط على الزر مرة أخرى: ستتابع الإضافة ما تبقّى."
+
+msgid "Your site did not answer. The descriptions already added stay. Press the button again: the plugin goes on with the rest."
+msgstr "لم يردّ موقعك. تبقى الأوصاف التي أُضيفت من قبل. اضغط على الزر مرة أخرى: ستتابع الإضافة باقي الصور."
+
+msgid "Your site stopped answering. What is done stays done: press the button again, and the rest follows."
+msgstr "توقف موقعك عن الرد. ما تم إنجازه يبقى منجزًا: اضغط على الزر مرة أخرى وسيكتمل الباقي."
+
+msgid "Descriptions not added: %s"
+msgstr "الأوصاف التي لم تُضف: %s"
+
+msgid "Nothing is saved yet. The sign “<” stands right before a letter, and a browser takes that for code. Put a space after “<” and press “Save the description” again."
+msgstr "لم يُحفظ شيء بعد. العلامة «<» تقف مباشرة قبل حرف، والمتصفح يعدّ ذلك شيفرة برمجية. ضع مسافة بعد «<» واضغط على «حفظ الوصف» مرة أخرى."
+
+msgid "This will take about %s minute."
+msgid_plural "This will take about %s minutes."
+msgstr[0] "سيستغرق هذا أقل من دقيقة (%s)."
+msgstr[1] "سيستغرق هذا نحو دقيقة واحدة (%s)."
+msgstr[2] "سيستغرق هذا نحو دقيقتين (%s)."
+msgstr[3] "سيستغرق هذا نحو %s دقائق."
+msgstr[4] "سيستغرق هذا نحو %s دقيقة."
+msgstr[5] "سيستغرق هذا نحو %s دقيقة."
+
+msgid "About %s minute is left."
+msgid_plural "About %s minutes are left."
+msgstr[0] "بقي أقل من دقيقة (%s)."
+msgstr[1] "بقيت نحو دقيقة واحدة (%s)."
+msgstr[2] "بقيت نحو دقيقتين (%s)."
+msgstr[3] "بقيت نحو %s دقائق."
+msgstr[4] "بقيت نحو %s دقيقة."
+msgstr[5] "بقيت نحو %s دقيقة."
+
+msgid "Add a description to %s picture"
+msgid_plural "Add descriptions to %s pictures"
+msgstr[0] "إضافة وصف إلى الصور (%s)"
+msgstr[1] "إضافة وصف إلى صورة واحدة (%s)"
+msgstr[2] "إضافة وصفين إلى صورتين (%s)"
+msgstr[3] "إضافة أوصاف إلى %s صور"
+msgstr[4] "إضافة أوصاف إلى %s صورة"
+msgstr[5] "إضافة أوصاف إلى %s صورة"
+
+msgid "Tick %s picture"
+msgid_plural "Tick all %s pictures"
+msgstr[0] "تحديد كل الصور (%s)"
+msgstr[1] "تحديد صورة واحدة (%s)"
+msgstr[2] "تحديد الصورتين (%s)"
+msgstr[3] "تحديد كل الصور (%s)"
+msgstr[4] "تحديد كل الصور (%s)"
+msgstr[5] "تحديد كل الصور (%s)"
+
+msgid "picture: the plugin proposes a description made from its name"
+msgid_plural "pictures: the plugin proposes descriptions made from their names"
+msgstr[0] "صور: تقترح الإضافة أوصافًا من أسمائها"
+msgstr[1] "صورة: تقترح الإضافة وصفًا من اسمها"
+msgstr[2] "صورتان: تقترح الإضافة وصفين من اسميهما"
+msgstr[3] "صور: تقترح الإضافة أوصافًا من أسمائها"
+msgstr[4] "صورة: تقترح الإضافة أوصافًا من أسمائها"
+msgstr[5] "صورة: تقترح الإضافة أوصافًا من أسمائها"
+
+msgid "%s picture: check the description"
+msgid_plural "%s pictures: check the descriptions"
+msgstr[0] "%s صور: تحقق من الأوصاف"
+msgstr[1] "صورة واحدة (%s): تحقق من الوصف"
+msgstr[2] "صورتان (%s): تحقق من الوصفين"
+msgstr[3] "%s صور: تحقق من الأوصاف"
+msgstr[4] "%s صورة: تحقق من الأوصاف"
+msgstr[5] "%s صورة: تحقق من الأوصاف"
+
+msgid "No such pictures are left"
+msgstr "لم تبقَ صور من هذا النوع"
+
+msgid "%s picture: describe it yourself"
+msgid_plural "%s pictures: describe them yourself"
+msgstr[0] "%s صور: صِفها بنفسك"
+msgstr[1] "صورة واحدة (%s): صِفها بنفسك"
+msgstr[2] "صورتان (%s): صِفهما بنفسك"
+msgstr[3] "%s صور: صِفها بنفسك"
+msgstr[4] "%s صورة: صِفها بنفسك"
+msgstr[5] "%s صورة: صِفها بنفسك"
+
+msgid "%s description is ready"
+msgid_plural "%s descriptions are ready"
+msgstr[0] "%s أوصاف جاهزة"
+msgstr[1] "وصف واحد (%s) جاهز"
+msgstr[2] "وصفان (%s) جاهزان"
+msgstr[3] "%s أوصاف جاهزة"
+msgstr[4] "%s وصفًا جاهزًا"
+msgstr[5] "%s وصف جاهز"
+
+msgid "There is no description yet"
+msgstr "لا توجد أوصاف بعد"
+
+msgid "picture is waiting for your description"
+msgid_plural "pictures are waiting for your description"
+msgstr[0] "صور تنتظر وصفك"
+msgstr[1] "صورة تنتظر وصفك"
+msgstr[2] "صورتان تنتظران وصفك"
+msgstr[3] "صور تنتظر وصفك"
+msgstr[4] "صورة تنتظر وصفك"
+msgstr[5] "صورة تنتظر وصفك"
+
+msgid "Put it back as it was: remove %s description"
+msgid_plural "Put it back as it was: remove %s descriptions"
+msgstr[0] "إعادته كما كان: إزالة %s أوصاف"
+msgstr[1] "إعادته كما كان: إزالة وصف واحد (%s)"
+msgstr[2] "إعادته كما كان: إزالة وصفين (%s)"
+msgstr[3] "إعادته كما كان: إزالة %s أوصاف"
+msgstr[4] "إعادته كما كان: إزالة %s وصفًا"
+msgstr[5] "إعادته كما كان: إزالة %s وصف"
+
+msgid "Bring back %s description"
+msgid_plural "Bring back %s descriptions"
+msgstr[0] "استعادة الأوصاف (%s)"
+msgstr[1] "استعادة وصف واحد (%s)"
+msgstr[2] "استعادة وصفين (%s)"
+msgstr[3] "استعادة %s أوصاف"
+msgstr[4] "استعادة %s وصفًا"
+msgstr[5] "استعادة %s وصف"
+
+msgid "Remove the ticked %s description"
+msgid_plural "Remove the ticked %s descriptions"
+msgstr[0] "إزالة الأوصاف المحددة (%s)"
+msgstr[1] "إزالة الوصف المحدد (%s)"
+msgstr[2] "إزالة الوصفين المحددين (%s)"
+msgstr[3] "إزالة %s أوصاف محددة"
+msgstr[4] "إزالة %s وصفًا محددًا"
+msgstr[5] "إزالة %s وصف محدد"
+
+msgid "All descriptions"
+msgstr "كل الأوصاف"
+
+msgid "Let your pictures bring readers from Google"
+msgstr "اجعل صورك تجلب إليك قرّاء من Google"
+
+msgid "Describe the pictures yourself, without AI"
+msgstr "صِف الصور بنفسك، دون ذكاء اصطناعي"
+
+msgid "Descriptions from the names of the pictures, without AI"
+msgstr "أوصاف من أسماء الصور، دون ذكاء اصطناعي"
+
+msgid "The names of your pictures do not say what is in them, so the best description is yours. Write or dictate one short sentence about each picture. The plugin puts it into “Media” and into the articles where this picture stands. This costs nothing."
+msgstr "أسماء صورك لا تدل على ما فيها، لذلك أفضل وصف هو وصفك أنت. اكتب أو أملِ جملة قصيرة واحدة عن كل صورة. تضعها الإضافة في «وسائط» وفي المقالات التي توجد فيها هذه الصورة. هذا لا يكلّف شيئًا."
+
+msgid "The plugin does not look at the picture itself, but at its name. If a picture is called “Gold ring”, the plugin makes a description out of it. A name like “IMG_2045” says nothing, so it is better that you describe such a picture. This costs nothing, and nothing is sent anywhere."
+msgstr "لا تنظر الإضافة إلى الصورة نفسها، بل إلى اسمها. إذا كانت الصورة اسمها «خاتم ذهبي»، تصنع الإضافة منه وصفًا. أما اسم مثل «IMG_2045» فلا يقول شيئًا، لذلك من الأفضل أن تصف أنت مثل هذه الصورة. هذا لا يكلّف شيئًا، ولا يُرسَل شيء إلى أي مكان."
+
+msgid "Every picture you may change has a description"
+msgstr "كل صورة يمكنك تغييرها لها وصف"
+
+msgid "Every picture on your site has a description"
+msgstr "كل صورة في موقعك لها وصف"
+
+msgid "There are no pictures on your site yet"
+msgstr "لا توجد صور في موقعك بعد"
+
+msgid "There is nothing to do now. When you upload a new picture, open this page again."
+msgstr "لا يوجد ما تفعله الآن. عندما ترفع صورة جديدة، افتح هذه الصفحة مرة أخرى."
+
+msgid "Pictures of other people"
+msgstr "صور رفعها أشخاص آخرون"
+
+msgid "The plugin makes descriptions for new pictures by itself, from their names. You can switch this off in the settings."
+msgstr "تنشئ الإضافة أوصاف الصور الجديدة تلقائيًا من أسمائها. يمكنك إيقاف ذلك في الإعدادات."
+
+msgid "The plugin can also make descriptions for new pictures by itself, from their names. You switch this on in the settings."
+msgstr "يمكن للإضافة أيضًا إنشاء أوصاف للصور الجديدة تلقائيًا من أسمائها. تشغّل ذلك في الإعدادات."
+
+msgid "Open the settings of the plugin"
+msgstr "فتح إعدادات الإضافة"
+
+msgid "What you get"
+msgstr "ما الذي ستحصل عليه"
+
+msgid "New readers from Google."
+msgstr "قرّاء جدد من Google."
+
+msgid "Google understands your pictures better and can show them in its search."
+msgstr "يفهم Google صورك بشكل أفضل ويمكنه إظهارها في بحثه."
+
+msgid "Blind people can use your site too."
+msgstr "يستطيع المكفوفون أيضًا استخدام موقعك."
+
+msgid "Their program reads the description of a picture aloud."
+msgstr "برنامجهم يقرأ وصف الصورة بصوت عالٍ."
+
+msgid "How it works"
+msgstr "كيف تعمل"
+
+msgid "You write or dictate one short sentence about a picture, for example “Two gold rings on a wooden table”."
+msgstr "تكتب أو تُملي جملة قصيرة واحدة عن صورة، مثلًا «خاتمان من الذهب على طاولة خشبية»."
+
+msgid "The plugin makes a short description of a picture from its name, for example “Two gold rings on a wooden table”."
+msgstr "تصنع الإضافة وصفًا قصيرًا للصورة من اسمها، مثلًا «خاتمان من الذهب على طاولة خشبية»."
+
+msgid "You only check it."
+msgstr "أنت فقط تتحقق منه."
+
+msgid "On the page itself the description is not seen."
+msgstr "الوصف لا يظهر على الصفحة نفسها."
+
+msgid "Descriptions a person wrote do not change."
+msgstr "الأوصاف التي كتبها شخص لا تتغير."
+
+msgid "%s picture without a description was uploaded by another person, and you may not change it. An editor or an administrator of the site can describe it."
+msgid_plural "%s pictures without a description were uploaded by other people, and you may not change them. An editor or an administrator of the site can describe them."
+msgstr[0] "%s صور بلا وصف رفعها أشخاص آخرون، ولا يُسمح لك بتغييرها. يمكن لمحرر الموقع أو مديره أن يصفها."
+msgstr[1] "صورة واحدة (%s) بلا وصف رفعها شخص آخر، ولا يُسمح لك بتغييرها. يمكن لمحرر الموقع أو مديره أن يصفها."
+msgstr[2] "صورتان (%s) بلا وصف رفعهما أشخاص آخرون، ولا يُسمح لك بتغييرهما. يمكن لمحرر الموقع أو مديره أن يصفهما."
+msgstr[3] "%s صور بلا وصف رفعها أشخاص آخرون، ولا يُسمح لك بتغييرها. يمكن لمحرر الموقع أو مديره أن يصفها."
+msgstr[4] "%s صورة بلا وصف رفعها أشخاص آخرون، ولا يُسمح لك بتغييرها. يمكن لمحرر الموقع أو مديره أن يصفها."
+msgstr[5] "%s صورة بلا وصف رفعها أشخاص آخرون، ولا يُسمح لك بتغييرها. يمكن لمحرر الموقع أو مديره أن يصفها."
+
+msgid "The plugin understood the name"
+msgstr "فهمت الإضافة الاسم"
+
+msgid "Waiting for your words"
+msgstr "تنتظر كلماتك"
+
+msgid "Read the description. Does it fit the picture? Tick “It fits”: only the ticked descriptions are added."
+msgstr "اقرأ الوصف. هل يناسب الصورة؟ حدّد «مناسب»: لا تُضاف إلا الأوصاف المحددة."
+
+msgid "They are made only from the names, nobody has looked at the pictures."
+msgstr "صُنعت من الأسماء فقط، ولم ينظر أحد إلى الصور."
+
+msgid "You can change your mind later: every description you add here stands on the tab “All descriptions”, and there you remove one or all of them."
+msgstr "يمكنك تغيير رأيك لاحقًا: كل وصف تضيفه هنا يظهر في تبويب «كل الأوصاف»، وهناك تزيل وصفًا واحدًا أو كلها."
+
+msgid "Look at the picture, write or dictate one short sentence and press “Save the description”."
+msgstr "انظر إلى الصورة، واكتب أو أملِ جملة قصيرة واحدة، ثم اضغط على «حفظ الوصف»."
+
+msgid "The name is written in other letters than your site, for example “%s”."
+msgstr "الاسم مكتوب بحروف غير حروف موقعك، مثلًا «%s»."
+
+msgid "Several pictures have the same name, only the number may differ, for example “%s”."
+msgstr "عدة صور لها الاسم نفسه، وقد يختلف الرقم فقط، مثلًا «%s»."
+
+msgid "The name does not say what is in the picture, for example “%s”."
+msgstr "الاسم لا يدل على ما في الصورة، مثلًا «%s»."
+
+msgid "This site cannot keep these letters of the name “%1$s”: %2$s. Write the description without them."
+msgstr "لا يستطيع هذا الموقع حفظ هذه الحروف من الاسم «%1$s»: %2$s. اكتب الوصف من دونها."
+
+msgid "Why the plugin does not offer a description of its own:"
+msgstr "لماذا لا تقترح الإضافة وصفًا من عندها:"
+
+msgid "Show the picture bigger"
+msgstr "عرض الصورة بحجم أكبر"
+
+msgid "This is the title of an article. Does it fit the picture?"
+msgstr "هذا عنوان مقال. هل يناسب الصورة؟"
+
+msgid "This description is made from the name of the picture. Does it fit?"
+msgstr "هذا الوصف مأخوذ من اسم الصورة. هل يناسبها؟"
+
+msgid "It fits"
+msgstr "مناسب"
+
+msgid "Open the page of this picture"
+msgstr "فتح صفحة هذه الصورة"
+
+msgid "I will write it myself"
+msgstr "سأكتبه بنفسي"
+
+msgid "In the article: %s"
+msgstr "في المقال: %s"
+
+msgid "On the page: %s"
+msgstr "في الصفحة: %s"
+
+msgid "Show more pictures"
+msgstr "عرض المزيد من الصور"
+
+msgid "Done: %s picture now has a description."
+msgid_plural "Done: %s pictures now have descriptions."
+msgstr[0] "تم: عدد الصور التي صار لها وصف الآن: %s."
+msgstr[1] "تم: صار لصورة واحدة (%s) وصف الآن."
+msgstr[2] "تم: صار لصورتين (%s) وصف الآن."
+msgstr[3] "تم: صار لـ %s صور وصف الآن."
+msgstr[4] "تم: صار لـ %s صورة وصف الآن."
+msgstr[5] "تم: صار لـ %s صورة وصف الآن."
+
+msgid "You have not ticked any picture, so no description was added. Tick “It fits” beside a picture and press the button again."
+msgstr "لم تحدّد أي صورة، لذلك لم يُضَف أي وصف. حدّد «مناسب» بجانب صورة واضغط على الزر مرة أخرى."
+
+msgid "Your site could not save the changes. The descriptions of the pictures have not changed. Try again."
+msgstr "تعذّر على موقعك حفظ التغييرات. لم تتغير أوصاف الصور. حاول مرة أخرى."
+
+msgid "Find a description"
+msgstr "البحث عن وصف"
+
+msgid "Which descriptions to show"
+msgstr "أي الأوصاف تريد عرضها"
+
+msgid "Nothing is found here. Try only a part of the word, or press “All” above."
+msgstr "لم يُعثر على شيء هنا. جرّب جزءًا من الكلمة فقط، أو اضغط على «الكل» في الأعلى."
+
+msgid "Tick %s description"
+msgid_plural "Tick all %s descriptions"
+msgstr[0] "تحديد كل الأوصاف (%s)"
+msgstr[1] "تحديد وصف واحد (%s)"
+msgstr[2] "تحديد الوصفين (%s)"
+msgstr[3] "تحديد كل الأوصاف (%s)"
+msgstr[4] "تحديد كل الأوصاف (%s)"
+msgstr[5] "تحديد كل الأوصاف (%s)"
+
+msgid "%s description ticked"
+msgid_plural "%s descriptions ticked"
+msgstr[0] "الأوصاف المحددة: %s"
+msgstr[1] "تم تحديد وصف واحد (%s)"
+msgstr[2] "تم تحديد وصفين (%s)"
+msgstr[3] "تم تحديد %s أوصاف"
+msgstr[4] "تم تحديد %s وصفًا"
+msgstr[5] "تم تحديد %s وصف"
+
+msgid "A description you remove can be brought back at once."
+msgstr "الوصف الذي تزيله يمكن استعادته فورًا."
+
+msgid "Tick the description “{w}”"
+msgstr "تحديد الوصف «{w}»"
+
+msgid "Remove the description"
+msgstr "إزالة الوصف"
+
+msgid "%s description by a person is not ticked."
+msgid_plural "%s descriptions by a person are not ticked."
+msgstr[0] "أوصاف بشرية غير محددة: %s"
+msgstr[1] "وصف بشري واحد (%s) غير محدد"
+msgstr[2] "وصفان بشريان (%s) غير محددين"
+msgstr[3] "%s أوصاف بشرية غير محددة"
+msgstr[4] "%s وصفًا بشريًا غير محدد"
+msgstr[5] "%s وصف بشري غير محدد"
+
+msgid "There are no such descriptions now. Choose another list above, or first describe the pictures."
+msgstr "لا توجد أوصاف كهذه الآن. اختر قائمة أخرى في الأعلى، أو صِف الصور أولًا."
+
+msgid "The description is removed"
+msgstr "تمت إزالة الوصف"
+
+msgid "%s description is removed"
+msgid_plural "%s descriptions are removed"
+msgstr[0] "الأوصاف المُزالة: %s"
+msgstr[1] "تمت إزالة وصف واحد (%s)"
+msgstr[2] "تمت إزالة وصفين (%s)"
+msgstr[3] "تمت إزالة %s أوصاف"
+msgstr[4] "تمت إزالة %s وصفًا"
+msgstr[5] "تمت إزالة %s وصف"
+
+msgid "%s description is back"
+msgid_plural "%s descriptions are back"
+msgstr[0] "الأوصاف العائدة: %s"
+msgstr[1] "عاد وصف واحد (%s)"
+msgstr[2] "عاد وصفان (%s)"
+msgstr[3] "عادت %s أوصاف"
+msgstr[4] "عاد %s وصفًا"
+msgstr[5] "عاد %s وصف"
+
+msgid "Where your descriptions stand"
+msgstr "أين تظهر أوصافك"
+
+msgid "A description also reaches the pictures that already stand in your articles, old articles too. You do not have to open them."
+msgstr "يصل الوصف أيضًا إلى الصور الموجودة في مقالاتك من قبل، والمقالات القديمة كذلك. لا تحتاج إلى فتحها."
+
+msgid "The text of your articles does not change."
+msgstr "نص مقالاتك لا يتغير."
+
+msgid "If a person wrote a description of a picture in the article itself, that description stays there."
+msgstr "إذا كتب شخص وصفًا لصورة داخل المقال نفسه، فإن ذلك الوصف يبقى هناك."
+
+msgid "If you switch off the plugin, the descriptions stay in “Media”, but the pictures in the articles written before are without them again."
+msgstr "إذا عطّلت الإضافة، تبقى الأوصاف في «وسائط»، لكن صور المقالات المكتوبة من قبل تصبح بلا أوصاف من جديد."
+
+msgid "Your site shows readers kept copies of its pages"
+msgstr "يعرض موقعك للقرّاء نسخًا محفوظة من صفحاته"
+
+msgid "The plugin %s keeps these copies. Until it makes them anew, Google and readers get the old pages, without the new descriptions."
+msgstr "تحفظ إضافة %s هذه النسخ. وإلى أن تصنعها من جديد، يحصل Google والقرّاء على الصفحات القديمة، من دون الأوصاف الجديدة."
+
+msgid "When you have finished with the descriptions, press the button."
+msgstr "عندما تنتهي من الأوصاف، اضغط على الزر."
+
+msgid "When you have finished with the descriptions, ask the person who runs the site to clear the cache."
+msgstr "عندما تنتهي من الأوصاف، اطلب من الشخص الذي يدير الموقع مسح ذاكرة التخزين المؤقت."
+
+msgid "Asking for new pages…"
+msgstr "جارٍ طلب صفحات جديدة…"
+
+msgid "Show the new descriptions on all pages"
+msgstr "إظهار الأوصاف الجديدة في كل الصفحات"
+
+msgid "Done: the plugin %s makes every page anew when somebody opens it, with the descriptions."
+msgstr "تم: ستصنع إضافة %s كل صفحة من جديد عندما يفتحها شخص، مع الأوصاف."
+
+msgid "The plugin %s did not do it. Open its page and press the button that clears the cache there."
+msgstr "لم تنفّذ إضافة %s ذلك. افتح صفحتها واضغط هناك على الزر الذي يمسح ذاكرة التخزين المؤقت."
+
+msgid "We do not know which plugin or hosting keeps these copies, so we cannot make them anew ourselves. When you have finished with the descriptions, clear the cache in the place where it was switched on."
+msgstr "لا نعرف أي إضافة أو استضافة تحفظ هذه النسخ، لذلك لا نستطيع تجديدها بأنفسنا. عندما تنتهي من الأوصاف، امسح ذاكرة التخزين المؤقت من المكان الذي فُعّلت فيه."
+
+msgid "This site cannot keep these letters: %s. Write the description without them. Your text is still in the field."
+msgstr "لا يستطيع هذا الموقع حفظ هذه الحروف: %s. اكتب الوصف من دونها. ما كتبته ما زال في الحقل."
+
+msgid "Now the plugin speaks: %s"
+msgstr "لغة الإضافة الآن: %s"
+
+msgid "The language has not changed: your site did not save the choice. Press once more."
+msgstr "لم تتغير اللغة: لم يحفظ موقعك الاختيار. اضغط مرة أخرى."
+
+msgid "The language will change as soon as this work is finished."
+msgstr "ستتغير اللغة فور انتهاء هذا العمل."
+
+msgid "What you typed here is not saved yet and would be lost. Save it first, or press once more to change the language without it."
+msgstr "ما كتبته هنا لم يُحفظ بعد وسيضيع. احفظه أولاً، أو اضغط مرة أخرى لتغيير اللغة من دونه."
+
+msgid "Language of the plugin"
+msgstr "لغة الإضافة"
+
+msgid "In which language should the plugin talk to you?"
+msgstr "بأي لغة تريد أن تخاطبك الإضافة؟"
+
+msgid "As in WordPress: %s"
+msgstr "كما في WordPress: %s"
+
+msgid "Show in this language"
+msgstr "اعرض بهذه اللغة"
+
+msgid "You have chosen %1$s. This plugin does not speak it yet, so it speaks %2$s."
+msgstr "لقد اخترت %1$s. هذه الإضافة لا تتحدثها بعد، لذلك تتحدث %2$s."
+
+msgid "Chosen once, it works in every Newsagent plugin that has this choice. It is only for you: WordPress and other people on the site keep their language."
+msgstr "يكفي أن تختار مرة واحدة: ستعمل هذه اللغة في كل إضافة من Newsagent فيها هذا الخيار. الاختيار لك وحدك: يحتفظ WordPress والآخرون في الموقع بلغتهم."
+
+msgid "Two copies of the plugin Alt Text are switched on, and only the first copy works. Switch off the second copy."
+msgstr "توجد نسختان مفعّلتان من إضافة Alt Text، ولا تعمل إلا النسخة الأولى. عطّل النسخة الثانية."
+
+msgid "Finds the pictures without a description, for Google and for blind people. Makes a description out of a clear name; the others you write or dictate on one page. Does not change descriptions a person wrote."
+msgstr "تجد الصور التي بلا وصف، من أجل Google والمكفوفين. تصنع وصفًا من الاسم الواضح، وبقية الأوصاف تكتبها أو تُمليها أنت في صفحة واحدة. ولا تغيّر الأوصاف التي كتبها شخص."
+
+msgid "Newsagent Alt Text"
+msgstr "Newsagent Alt Text"

@@ -1,0 +1,882 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: newsagent-alt-text\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Parts of this page"
+msgstr "Bagian halaman ini"
+
+msgid "Back"
+msgstr "Kembali"
+
+msgid "Go"
+msgstr "Ke sana"
+
+msgid "Open"
+msgstr "Buka"
+
+msgid "Dictate"
+msgstr "Dikte"
+
+msgid "Stop dictating"
+msgstr "Hentikan dikte"
+
+msgid "Listening"
+msgstr "Mendengarkan"
+
+msgid "Speak: the words appear in the field. Press again to stop."
+msgstr "Bicaralah: kata-kata akan muncul di kolom. Tekan lagi untuk berhenti."
+
+msgid "The browser turns the voice into text; Chrome, for example, sends the sound to Google. The plugin does not get the sound."
+msgstr "Browser mengubah suara menjadi teks; Chrome, misalnya, mengirim suara itu ke Google. Plugin tidak menerima suara itu."
+
+msgid "Clear the field"
+msgstr "Kosongkan kolom"
+
+msgid "The field is empty."
+msgstr "Kolom ini kosong."
+
+msgid "Bring the text back"
+msgstr "Kembalikan teks"
+
+msgid "Bring back the first request"
+msgstr "Kembalikan permintaan awal"
+
+msgid "Save"
+msgstr "Simpan"
+
+msgid "Saving…"
+msgstr "Menyimpan…"
+
+msgid "Saved"
+msgstr "Tersimpan"
+
+msgid "Saved. What you wrote after that is not saved yet."
+msgstr "Tersimpan. Yang Anda tulis setelah itu belum tersimpan."
+
+msgid "Not saved. Your text is still here, try again."
+msgstr "Tidak tersimpan. Teks Anda masih ada di sini, coba lagi."
+
+msgid "This text is not saved yet."
+msgstr "Teks ini belum tersimpan."
+
+msgid "The field is full. The words after this did not fit in."
+msgstr "Kolom sudah penuh. Kata-kata sesudahnya tidak muat."
+
+msgid "The browser does not let this page use the microphone. Allow it next to the address of the page and press again."
+msgstr "Browser tidak mengizinkan halaman ini menggunakan mikrofon. Izinkan di samping alamat halaman, lalu tekan lagi."
+
+msgid "The browser could not turn the voice into text."
+msgstr "Browser tidak dapat mengubah suara menjadi teks."
+
+msgid "This browser cannot turn the voice into text."
+msgstr "Browser ini tidak bisa mengubah suara menjadi teks."
+
+msgid "In Windows, click in the field, press Win + H and speak."
+msgstr "Di Windows, klik di dalam kolom, tekan Win + H, lalu bicaralah."
+
+msgid "On a Mac, click in the field, open the Edit menu, choose Start Dictation and speak."
+msgstr "Di Mac, klik di dalam kolom, buka menu Edit, pilih Mulai Dikte, lalu bicaralah."
+
+msgid "You can dictate with the microphone on the keyboard of the phone."
+msgstr "Anda bisa mendikte dengan mikrofon pada papan ketik ponsel."
+
+msgid "Collapse"
+msgstr "Ciutkan"
+
+msgid "Show %1$s more (shown: %2$s of %3$s)"
+msgstr "Tampilkan %1$s lagi (ditampilkan: %2$s dari %3$s)"
+
+msgid "Not saved yet: what was chosen before still works. Press “%s”."
+msgstr "Belum disimpan: pilihan sebelumnya masih berlaku. Tekan “%s”."
+
+msgid "While this page was open, another setting was changed in another tab or by another person. That change stays too."
+msgstr "Selama halaman ini terbuka, pengaturan lain diubah di tab lain atau oleh orang lain. Perubahan itu juga tetap berlaku."
+
+msgid "Not saved yet. While this page was open, the same setting was changed in another tab or by another person, and that newer choice works now."
+msgstr "Belum disimpan. Selama halaman ini terbuka, pengaturan yang sama diubah di tab lain atau oleh orang lain. Sekarang pilihan yang lebih baru itulah yang berlaku."
+
+msgid "Your choice is still on this page. Do you want it to take the place of the newer one? Press “%s” again. To keep the newer one, reload the page."
+msgstr "Pilihan Anda masih ada di halaman ini. Ingin pilihan ini menggantikan yang lebih baru? Tekan “%s” sekali lagi. Ingin mempertahankan yang lebih baru? Muat ulang halaman."
+
+msgid "Reload the page"
+msgstr "Muat ulang halaman"
+
+msgid "on your site"
+msgstr "di situs Anda"
+
+msgid "Done"
+msgstr "Selesai"
+
+msgid "Stopped"
+msgstr "Berhenti"
+
+msgid "There has been no answer for a while. You can wait longer or reload the page."
+msgstr "Sudah cukup lama tidak ada jawaban. Anda bisa menunggu lebih lama atau memuat ulang halaman."
+
+msgid "Question %1$s of %2$s"
+msgstr "Pertanyaan %1$s dari %2$s"
+
+msgid "Find in the list"
+msgstr "Cari di daftar"
+
+msgid "Untick all"
+msgstr "Hapus semua centang"
+
+msgid "Somebody has changed or removed it meanwhile. Reload the page to see how it stands now."
+msgstr "Sementara itu ada yang sudah mengubah atau menghapusnya. Muat ulang halaman untuk melihat keadaannya sekarang."
+
+msgid "Not touched"
+msgstr "Tidak diubah"
+
+msgid "Not touched, because somebody has changed them meanwhile: %s."
+msgstr "Tidak diubah, karena sementara itu ada yang sudah mengubahnya: %s."
+
+msgid "Not brought back, because something else stands there already: %s."
+msgstr "Tidak dikembalikan, karena di sana sudah ada yang lain: %s."
+
+msgid "First tick the rows"
+msgstr "Centang barisnya dulu"
+
+msgid "Removing…"
+msgstr "Menghapus…"
+
+msgid "Bring back"
+msgstr "Kembalikan"
+
+msgid "Bringing back…"
+msgstr "Mengembalikan…"
+
+msgid "Nothing is found. Write only a part of the word, or try another word."
+msgstr "Tidak ada yang ditemukan. Tulis sebagian kata saja, atau coba kata lain."
+
+msgid "This list is empty."
+msgstr "Daftar ini kosong."
+
+msgid "Your site did not answer. Reload the page."
+msgstr "Situs Anda tidak menjawab. Muat ulang halaman."
+
+msgid "Removed: %s. Your site stopped answering: press again."
+msgstr "Dihapus: %s. Situs Anda berhenti menjawab: tekan lagi."
+
+msgid "Removed: %s. Your site could not save the rest. Press the button again."
+msgstr "Dihapus: %s. Situs Anda tidak dapat menyimpan sisanya. Tekan tombol itu lagi."
+
+msgid "Brought back: %s. Your site could not save the rest. Press the button again."
+msgstr "Dikembalikan: %s. Situs Anda tidak dapat menyimpan sisanya. Tekan tombol itu lagi."
+
+msgid "Your site could not save this. Press the button again."
+msgstr "Situs Anda tidak dapat menyimpan ini. Tekan tombol itu sekali lagi."
+
+msgid "Your site stopped answering. Press the button again."
+msgstr "Situs Anda berhenti merespons. Tekan tombol itu sekali lagi."
+
+msgid "This page has been open so long that your site does not accept its buttons any more. What is done stays done. Reload the page and press again."
+msgstr "Halaman ini sudah terbuka begitu lama sehingga situs Anda tidak lagi menerima tombol-tombolnya. Yang sudah selesai tetap selesai. Muat ulang halaman lalu tekan lagi."
+
+msgid "You are signed out of your site, so it did not accept this press. What is done stays done. Sign in again and open this page anew."
+msgstr "Anda sudah keluar dari situs Anda, jadi situs tidak menerima tekanan tombol ini. Yang sudah selesai tetap selesai. Masuk lagi dan buka halaman ini dari awal."
+
+msgid "Your site stopped answering. Press “Bring back” again."
+msgstr "Situs Anda berhenti menjawab. Tekan “Kembalikan” lagi."
+
+msgid "Removing: {d} of %s"
+msgstr "Menghapus: {d} dari %s"
+
+msgid "Bringing back: {d} of %s"
+msgstr "Mengembalikan: {d} dari %s"
+
+msgid "Show %s more (shown: {s} of {t})"
+msgstr "Tampilkan %s lagi (ditampilkan: {s} dari {t})"
+
+msgid "Preparing the list…"
+msgstr "Menyiapkan daftar…"
+
+msgid "One moment…"
+msgstr "Tunggu sebentar…"
+
+msgid "Opening the list…"
+msgstr "Membuka daftar…"
+
+msgid "Your site did not answer. Check the internet and press again."
+msgstr "Situs Anda tidak menjawab. Periksa internet, lalu tekan lagi."
+
+msgid "Your site did not answer, so we do not know whether this was saved. What you typed is still here. Reload the page and look."
+msgstr "Situs Anda tidak menjawab, jadi kami tidak tahu apakah ini sudah tersimpan. Yang Anda ketik masih ada di sini. Muat ulang halaman, lalu periksa."
+
+msgid "Preparing the screen…"
+msgstr "Menyiapkan layar…"
+
+msgid "Up"
+msgstr "Ke atas"
+
+msgid "Alt Text: picture descriptions"
+msgstr "Alt Text: deskripsi gambar"
+
+msgid "Write to the developer"
+msgstr "Tulis kepada pengembang"
+
+msgid "(opens in a new tab)"
+msgstr "(terbuka di tab baru)"
+
+msgid "The plugin Alt Text is ready."
+msgstr "Plugin Alt Text sudah siap."
+
+msgid "In the paid plugin, artificial intelligence looks at the picture itself and describes it."
+msgstr "Di plugin berbayar, kecerdasan buatan melihat gambarnya sendiri lalu mendeskripsikannya."
+
+msgid "See what the paid plugin can do"
+msgstr "Lihat apa yang bisa dilakukan plugin berbayar"
+
+msgid "Do not show this line again"
+msgstr "Jangan tampilkan baris ini lagi"
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "Alt Text: settings"
+msgstr "Alt Text: pengaturan"
+
+msgid "You are not allowed to do this. Ask the person who runs the site."
+msgstr "Anda tidak diizinkan melakukan ini. Minta bantuan orang yang mengelola situs ini."
+
+msgid "The plugin is working…"
+msgstr "Plugin sedang bekerja…"
+
+msgid "The language of the plugin"
+msgstr "Bahasa plugin"
+
+msgid "Save the settings"
+msgstr "Simpan pengaturan"
+
+msgid "Descriptions made from the names of the pictures"
+msgstr "Deskripsi dari nama gambar"
+
+msgid "Google understands a picture by its description. The plugin makes such a description from the name of the picture, on your own site, and sends nothing anywhere for it."
+msgstr "Google memahami gambar lewat deskripsinya. Plugin membuat deskripsi seperti itu dari nama gambar, langsung di situs Anda, dan untuk itu tidak mengirim apa pun ke mana pun."
+
+msgid "Pictures without a description"
+msgstr "Gambar tanpa deskripsi"
+
+msgid "New pictures"
+msgstr "Gambar baru"
+
+msgid "Make a description for new pictures by itself"
+msgstr "Buat deskripsi otomatis untuk gambar baru"
+
+msgid "A description that a picture already has does not change."
+msgstr "Deskripsi yang sudah dimiliki gambar tidak berubah."
+
+msgid "Button on the page of a picture"
+msgstr "Tombol di halaman gambar"
+
+msgid "Show the button “Make a description from the picture name”"
+msgstr "Tampilkan tombol “Buat deskripsi dari nama gambar”"
+
+msgid "The button is switched on now. It stands on the page where one picture is edited, under the field for the description. The small window of “Media” does not have this button."
+msgstr "Tombol ini sekarang aktif. Tombol ada di halaman tempat satu gambar disunting, di bawah kolom deskripsi. Jendela kecil “Media” tidak memiliki tombol ini."
+
+msgid "The button is switched off now. The list of pictures without a description works without this button."
+msgstr "Tombol ini sekarang mati. Daftar gambar tanpa deskripsi tetap berfungsi tanpa tombol ini."
+
+msgid "See this button on the page of your newest picture"
+msgstr "Lihat tombol ini di halaman gambar terbaru Anda"
+
+msgid "If you delete the plugin"
+msgstr "Kalau Anda menghapus plugin ini"
+
+msgid "Also delete the settings of the plugin and its lists of the descriptions it made"
+msgstr "Hapus juga pengaturan plugin dan daftar deskripsi yang dibuatnya"
+
+msgid "All descriptions of your pictures in “Media”"
+msgstr "Semua deskripsi gambar Anda di “Media”"
+
+msgid "The settings of the plugin"
+msgstr "Pengaturan plugin"
+
+msgid "The lists of the descriptions the plugin made and you removed"
+msgstr "Daftar deskripsi yang dibuat plugin dan Anda hapus"
+
+msgid "Descriptions of the pictures in the articles written before: they stay only in “Media”"
+msgstr "Deskripsi gambar di artikel yang ditulis sebelumnya: hanya akan tersisa di “Media”"
+
+msgid "Install the plugin again, and everything is in its place. We advise you to leave it so."
+msgstr "Pasang plugin lagi, dan semuanya kembali di tempatnya. Kami sarankan biarkan saja begitu."
+
+msgid "The lists of the descriptions the plugin made and you removed: you can no longer bring those back"
+msgstr "Daftar deskripsi yang dibuat plugin dan Anda hapus: deskripsi itu tidak bisa lagi dikembalikan"
+
+msgid "Will stay"
+msgstr "Tetap ada"
+
+msgid "Will go"
+msgstr "Akan hilang"
+
+msgid "The settings are saved."
+msgstr "Pengaturan telah disimpan."
+
+msgid "Your site could not save the change. What was chosen before still works. Press “Save the settings” again."
+msgstr "Situs Anda tidak dapat menyimpan perubahan. Pilihan sebelumnya masih berlaku. Tekan “Simpan pengaturan” lagi."
+
+msgid "This function is switched on now. You upload a picture, and the plugin makes a description from its name, if the name says what is in the picture. If you upload the picture into an article, it gets the description when you publish or update the article. A picture waits for you in the list of pictures without a description if its name is only the title of the article, has a number that may only count the pictures, or is in other letters than your site."
+msgstr "Fungsi ini sekarang aktif. Anda mengunggah gambar, lalu plugin membuat deskripsi dari namanya, jika nama itu menjelaskan isi gambar. Jika Anda mengunggah gambar ke dalam artikel, gambar itu mendapat deskripsi saat Anda menerbitkan atau memperbarui artikel tersebut. Gambar menunggu Anda di daftar gambar tanpa deskripsi jika namanya hanya judul artikel, mengandung angka yang mungkin hanya menghitung gambar, atau ditulis dengan huruf yang berbeda dari huruf situs Anda."
+
+msgid "This function is switched off now: the plugin does not make descriptions for new pictures."
+msgstr "Fungsi ini sekarang mati: plugin tidak membuat deskripsi untuk gambar baru."
+
+msgid "Make a description from the picture name"
+msgstr "Buat deskripsi dari nama gambar"
+
+msgid "The plugin is making a description…"
+msgstr "Plugin sedang membuat deskripsi…"
+
+msgid "The plugin has made a description. Read it. If the description fits the picture, press “Update” on this page: without this the description is not saved."
+msgstr "Plugin sudah membuat deskripsi. Bacalah. Jika deskripsinya cocok dengan gambar, tekan “Perbarui” di halaman ini: tanpa itu, deskripsi tidak tersimpan."
+
+msgid "This picture already has a description. The plugin does not change it."
+msgstr "Gambar ini sudah punya deskripsi. Plugin tidak mengubahnya."
+
+msgid "While the plugin was making a description, you began to write your own. Your description stays."
+msgstr "Saat plugin sedang membuat deskripsi, Anda mulai menulis deskripsi sendiri. Deskripsi Anda tetap ada."
+
+msgid "Your site did not answer, and the plugin could not make a description. Try again."
+msgstr "Situs Anda tidak menjawab, dan plugin tidak dapat membuat deskripsi. Coba lagi."
+
+msgid "This button is switched off in the settings of the plugin Alt Text."
+msgstr "Tombol ini dimatikan di pengaturan plugin Alt Text."
+
+msgid "There is no such picture on the site."
+msgstr "Tidak ada gambar seperti itu di situs."
+
+msgid "The name of the picture has letters this site cannot keep: %s. Write the description yourself, without these letters."
+msgstr "Nama gambar berisi huruf atau tanda yang tidak bisa disimpan situs ini: %s. Tulis deskripsinya sendiri, tanpa huruf atau tanda itu."
+
+msgid "The name of the picture is written in other letters than your site, so it tells your readers nothing. Write the description yourself: one short sentence about what is in the picture."
+msgstr "Nama gambar ini ditulis dengan huruf yang berbeda dari huruf situs Anda, jadi tidak memberi tahu pembaca apa pun. Tulis sendiri deskripsinya: satu kalimat pendek tentang apa yang ada di gambar."
+
+msgid "Several pictures on your site have the same name, only the number may differ. It does not say what is in this very picture. Write the description yourself: one short sentence about what is in the picture."
+msgstr "Beberapa gambar di situs Anda punya nama yang sama, mungkin hanya angkanya yang berbeda. Nama itu tidak menjelaskan isi gambar yang ini. Tulis sendiri deskripsinya: satu kalimat pendek tentang apa yang ada di gambar."
+
+msgid "The name of the picture does not say what is in it. Write the description yourself: one short sentence about what is in the picture."
+msgstr "Nama gambar ini tidak menjelaskan isinya. Tulis sendiri deskripsinya: satu kalimat pendek tentang apa yang ada di gambar."
+
+msgid "the AI"
+msgstr "AI"
+
+msgid "All"
+msgstr "Semua"
+
+msgid "Yours"
+msgstr "Milik Anda"
+
+msgid "From names"
+msgstr "Dari nama"
+
+msgid "By the AI"
+msgstr "Oleh AI"
+
+msgid "Removed"
+msgstr "Dihapus"
+
+msgid "the plugin, from the name of the picture"
+msgstr "plugin, dari nama gambar"
+
+msgid "you"
+msgstr "Anda"
+
+msgid "a person: %s"
+msgstr "orang: %s"
+
+msgid "a person"
+msgstr "seseorang"
+
+msgid "a person or another plugin"
+msgstr "seseorang atau plugin lain"
+
+msgid "All descriptions (%s)"
+msgstr "Semua deskripsi (%s)"
+
+msgid "What is in the picture?"
+msgstr "Apa isi gambar ini?"
+
+msgid "Save the description"
+msgstr "Simpan deskripsi"
+
+msgid "Close without saving"
+msgstr "Tutup tanpa menyimpan"
+
+msgid "The field is empty. Write what is in the picture."
+msgstr "Kolom ini kosong. Tulis apa yang ada di gambar."
+
+msgid "While you were writing, somebody else changed this description. You see the other text above the field, and your text is still in the field. If you press “Save the description”, your text replaces the other one."
+msgstr "Saat Anda menulis, orang lain mengubah deskripsi ini. Anda bisa melihat teks yang lain itu di atas kolom, dan teks Anda masih ada di dalam kolom. Jika Anda menekan “Simpan deskripsi”, teks Anda akan menggantikan teks yang lain itu."
+
+msgid "Your site could not save the description. Your text is still in the field: press “Save the description” again."
+msgstr "Situs Anda tidak dapat menyimpan deskripsi. Teks Anda masih ada di dalam kolom: tekan “Simpan deskripsi” lagi."
+
+msgid "All descriptions of your pictures:"
+msgstr "Semua deskripsi gambar Anda:"
+
+msgid "Here is every picture that has a description, whoever wrote it. Beside each one you see who. You can find a description, change it, remove it and bring it back."
+msgstr "Di sini ada setiap gambar yang punya deskripsi, siapa pun penulisnya. Di samping tiap gambar terlihat siapa penulisnya. Anda bisa mencari deskripsi, mengubahnya, menghapusnya, dan mengembalikannya."
+
+msgid "The button that ticks all does not tick descriptions a person wrote. To remove such a description, tick it yourself or open “Yours”."
+msgstr "Tombol yang mencentang semua tidak mencentang deskripsi yang ditulis oleh orang. Untuk menghapus deskripsi seperti itu, centang sendiri atau buka “Milik Anda”."
+
+msgid "Change"
+msgstr "Ubah"
+
+msgid "Description"
+msgstr "Deskripsi"
+
+msgid "Who wrote it"
+msgstr "Siapa penulisnya"
+
+msgid "Picture"
+msgstr "Gambar"
+
+msgid "Where it stands"
+msgstr "Di mana gambarnya"
+
+msgid "The picture “%s” has no description now."
+msgstr "Gambar “%s” sekarang tidak punya deskripsi."
+
+msgid "A person has written another description of this picture, so it stays: “%s”."
+msgstr "Seseorang sudah menulis deskripsi lain untuk gambar ini, jadi deskripsi itu tetap ada: “%s”."
+
+msgid "The plugin does not have the old words of this picture any more. Write a new description."
+msgstr "Plugin sudah tidak menyimpan deskripsi lama gambar ini. Tulis deskripsi baru."
+
+msgid "For example: two gold rings on a wooden table"
+msgstr "Misalnya: dua cincin emas di atas meja kayu"
+
+msgid "Change the description"
+msgstr "Ubah deskripsi"
+
+msgid "Put it back as it was"
+msgstr "Kembalikan seperti semula"
+
+msgid "It is as it was: this picture has no description."
+msgstr "Sudah kembali seperti semula: gambar ini tidak punya deskripsi."
+
+msgid "Saved: this picture has a description now."
+msgstr "Tersimpan: gambar ini sekarang punya deskripsi."
+
+msgid "Your site could not save the change. What is done stays done: press the button again, and the rest follows."
+msgstr "Situs Anda tidak dapat menyimpan perubahan. Yang sudah selesai tetap selesai: tekan tombol itu lagi, dan sisanya akan menyusul."
+
+msgid "Pictures ticked: %s"
+msgstr "Gambar dicentang: %s"
+
+msgid "Untick all pictures"
+msgstr "Hapus centang semua gambar"
+
+msgid "Add descriptions to the ticked pictures"
+msgstr "Tambahkan deskripsi ke gambar yang dicentang"
+
+msgid "Nothing is ticked yet: tick “It fits”."
+msgstr "Belum ada yang dicentang: centang “Cocok”."
+
+msgid "Adding: %1$s of %2$s"
+msgstr "Menambahkan: %1$s dari %2$s"
+
+msgid "Removing: %1$s of %2$s"
+msgstr "Menghapus: %1$s dari %2$s"
+
+msgid "Bringing back: %1$s of %2$s"
+msgstr "Mengembalikan: %1$s dari %2$s"
+
+msgid "Not touched, because somebody has described them meanwhile: %s."
+msgstr "Tidak diubah, karena sementara itu sudah diberi deskripsi oleh orang: %s."
+
+msgid "Not described, because they are no longer on the site or their name has changed: %s."
+msgstr "Tidak diberi deskripsi, karena gambarnya sudah tidak ada di situs atau namanya sudah berubah: %s."
+
+msgid "While you were looking at this page, the number of pictures without a description changed. Nothing was added. Look at the new number and press the button again."
+msgstr "Saat Anda melihat halaman ini, jumlah gambar tanpa deskripsi berubah. Tidak ada yang ditambahkan. Lihat angka yang baru, lalu tekan tombol itu lagi."
+
+msgid "Descriptions removed: %s"
+msgstr "Deskripsi dihapus: %s"
+
+msgid "Not removed, because a person has changed them: %s."
+msgstr "Tidak dihapus, karena sudah diubah orang: %s."
+
+msgid "Descriptions brought back: %s"
+msgstr "Deskripsi dikembalikan: %s"
+
+msgid "Do not close this page."
+msgstr "Jangan tutup halaman ini."
+
+msgid "Descriptions added: %s"
+msgstr "Deskripsi ditambahkan: %s"
+
+msgid "Your site could not do it: the description still stands on the picture. Press the button again."
+msgstr "Situs Anda tidak dapat melakukannya: deskripsi itu masih ada pada gambar. Tekan tombol itu lagi."
+
+msgid "Show these descriptions"
+msgstr "Tampilkan deskripsi ini"
+
+msgid "Every picture of this list has a description now."
+msgstr "Setiap gambar di daftar ini sekarang punya deskripsi."
+
+msgid "Find a picture"
+msgstr "Cari gambar"
+
+msgid "For example: apples"
+msgstr "Misalnya: apel"
+
+msgid "Nothing is found. Try only a part of the word."
+msgstr "Tidak ada yang ditemukan. Coba tulis sebagian kata saja."
+
+msgid "While you were writing, the plugin added a description of its own. You see it above the field, and your text is still in the field. If you press “Save the description”, your text replaces it."
+msgstr "Saat Anda menulis, plugin menambahkan deskripsinya sendiri. Anda bisa melihatnya di atas kolom, dan teks Anda masih ada di dalam kolom. Jika Anda menekan “Simpan deskripsi”, teks Anda akan menggantikannya."
+
+msgid "Your site could not save the descriptions. The descriptions already added stay. Press the button again: the plugin goes on with the rest."
+msgstr "Situs Anda tidak dapat menyimpan deskripsi. Deskripsi yang sudah ditambahkan tetap ada. Tekan tombol itu lagi: plugin akan melanjutkan sisanya."
+
+msgid "Your site did not answer. The descriptions already added stay. Press the button again: the plugin goes on with the rest."
+msgstr "Situs Anda tidak menjawab. Deskripsi yang sudah ditambahkan tetap ada. Tekan tombol itu lagi: plugin akan melanjutkan sisanya."
+
+msgid "Your site stopped answering. What is done stays done: press the button again, and the rest follows."
+msgstr "Situs Anda berhenti menjawab. Yang sudah selesai tetap selesai: tekan tombol itu lagi, dan sisanya akan menyusul."
+
+msgid "Descriptions not added: %s"
+msgstr "Deskripsi yang tidak ditambahkan: %s"
+
+msgid "Nothing is saved yet. The sign “<” stands right before a letter, and a browser takes that for code. Put a space after “<” and press “Save the description” again."
+msgstr "Belum ada yang disimpan. Tanda “<” berada tepat di depan huruf, dan browser menganggapnya sebagai kode. Beri spasi setelah “<” lalu tekan “Simpan deskripsi” lagi."
+
+msgid "This will take about %s minute."
+msgid_plural "This will take about %s minutes."
+msgstr[0] "Ini akan memakan waktu sekitar %s menit."
+
+msgid "About %s minute is left."
+msgid_plural "About %s minutes are left."
+msgstr[0] "Tersisa sekitar %s menit."
+
+msgid "Add a description to %s picture"
+msgid_plural "Add descriptions to %s pictures"
+msgstr[0] "Tambahkan deskripsi ke %s gambar"
+
+msgid "Tick %s picture"
+msgid_plural "Tick all %s pictures"
+msgstr[0] "Centang semua gambar (%s)"
+
+msgid "picture: the plugin proposes a description made from its name"
+msgid_plural "pictures: the plugin proposes descriptions made from their names"
+msgstr[0] "gambar: plugin mengusulkan deskripsi yang dibuat dari namanya"
+
+msgid "%s picture: check the description"
+msgid_plural "%s pictures: check the descriptions"
+msgstr[0] "%s gambar: periksa deskripsinya"
+
+msgid "No such pictures are left"
+msgstr "Tidak ada lagi gambar seperti itu"
+
+msgid "%s picture: describe it yourself"
+msgid_plural "%s pictures: describe them yourself"
+msgstr[0] "%s gambar: tulis sendiri deskripsinya"
+
+msgid "%s description is ready"
+msgid_plural "%s descriptions are ready"
+msgstr[0] "%s deskripsi sudah siap"
+
+msgid "There is no description yet"
+msgstr "Belum ada deskripsi"
+
+msgid "picture is waiting for your description"
+msgid_plural "pictures are waiting for your description"
+msgstr[0] "gambar menunggu deskripsi dari Anda"
+
+msgid "Put it back as it was: remove %s description"
+msgid_plural "Put it back as it was: remove %s descriptions"
+msgstr[0] "Kembalikan seperti semula: hapus %s deskripsi"
+
+msgid "Bring back %s description"
+msgid_plural "Bring back %s descriptions"
+msgstr[0] "Kembalikan %s deskripsi"
+
+msgid "Remove the ticked %s description"
+msgid_plural "Remove the ticked %s descriptions"
+msgstr[0] "Hapus %s deskripsi yang dicentang"
+
+msgid "All descriptions"
+msgstr "Semua deskripsi"
+
+msgid "Let your pictures bring readers from Google"
+msgstr "Biarkan gambar Anda mendatangkan pembaca dari Google"
+
+msgid "Describe the pictures yourself, without AI"
+msgstr "Tulis sendiri deskripsi gambar, tanpa AI"
+
+msgid "Descriptions from the names of the pictures, without AI"
+msgstr "Deskripsi dari nama gambar, tanpa AI"
+
+msgid "The names of your pictures do not say what is in them, so the best description is yours. Write or dictate one short sentence about each picture. The plugin puts it into “Media” and into the articles where this picture stands. This costs nothing."
+msgstr "Nama gambar Anda tidak menjelaskan isinya, jadi deskripsi terbaik adalah dari Anda. Tulis atau diktekan satu kalimat pendek tentang setiap gambar. Plugin akan memasukkannya ke “Media” dan ke artikel tempat gambar ini berada. Ini gratis."
+
+msgid "The plugin does not look at the picture itself, but at its name. If a picture is called “Gold ring”, the plugin makes a description out of it. A name like “IMG_2045” says nothing, so it is better that you describe such a picture. This costs nothing, and nothing is sent anywhere."
+msgstr "Plugin tidak melihat gambarnya, tetapi namanya. Jika gambar bernama “Cincin emas”, plugin membuat deskripsi dari nama itu. Nama seperti “IMG_2045” tidak menjelaskan apa pun, jadi gambar seperti itu lebih baik Anda deskripsikan sendiri. Ini gratis, dan tidak ada yang dikirim ke mana pun."
+
+msgid "Every picture you may change has a description"
+msgstr "Setiap gambar yang boleh Anda ubah sudah punya deskripsi"
+
+msgid "Every picture on your site has a description"
+msgstr "Setiap gambar di situs Anda sudah punya deskripsi"
+
+msgid "There are no pictures on your site yet"
+msgstr "Belum ada gambar di situs Anda"
+
+msgid "There is nothing to do now. When you upload a new picture, open this page again."
+msgstr "Sekarang tidak ada yang perlu dilakukan. Saat Anda mengunggah gambar baru, buka halaman ini lagi."
+
+msgid "Pictures of other people"
+msgstr "Gambar milik orang lain"
+
+msgid "The plugin makes descriptions for new pictures by itself, from their names. You can switch this off in the settings."
+msgstr "Plugin membuat deskripsi untuk gambar baru secara otomatis, dari namanya. Anda bisa mematikannya di pengaturan."
+
+msgid "The plugin can also make descriptions for new pictures by itself, from their names. You switch this on in the settings."
+msgstr "Plugin juga bisa membuat deskripsi untuk gambar baru secara otomatis, dari namanya. Anda bisa mengaktifkannya di pengaturan."
+
+msgid "Open the settings of the plugin"
+msgstr "Buka pengaturan plugin"
+
+msgid "What you get"
+msgstr "Yang Anda dapatkan"
+
+msgid "New readers from Google."
+msgstr "Pembaca baru dari Google."
+
+msgid "Google understands your pictures better and can show them in its search."
+msgstr "Google lebih memahami gambar Anda dan dapat menampilkannya di hasil pencarian."
+
+msgid "Blind people can use your site too."
+msgstr "Tunanetra juga bisa menggunakan situs Anda."
+
+msgid "Their program reads the description of a picture aloud."
+msgstr "Program mereka membacakan deskripsi gambar dengan suara."
+
+msgid "How it works"
+msgstr "Cara kerjanya"
+
+msgid "You write or dictate one short sentence about a picture, for example “Two gold rings on a wooden table”."
+msgstr "Anda menulis atau mendiktekan satu kalimat pendek tentang gambar, misalnya “Dua cincin emas di atas meja kayu”."
+
+msgid "The plugin makes a short description of a picture from its name, for example “Two gold rings on a wooden table”."
+msgstr "Plugin membuat deskripsi pendek untuk gambar dari namanya, misalnya “Dua cincin emas di atas meja kayu”."
+
+msgid "You only check it."
+msgstr "Anda tinggal memeriksanya."
+
+msgid "On the page itself the description is not seen."
+msgstr "Di halaman itu sendiri deskripsinya tidak terlihat."
+
+msgid "Descriptions a person wrote do not change."
+msgstr "Deskripsi yang ditulis orang tidak berubah."
+
+msgid "%s picture without a description was uploaded by another person, and you may not change it. An editor or an administrator of the site can describe it."
+msgid_plural "%s pictures without a description were uploaded by other people, and you may not change them. An editor or an administrator of the site can describe them."
+msgstr[0] "%s gambar tanpa deskripsi diunggah oleh orang lain, dan Anda tidak boleh mengubahnya. Editor atau administrator situs bisa memberinya deskripsi."
+
+msgid "The plugin understood the name"
+msgstr "Plugin memahami namanya"
+
+msgid "Waiting for your words"
+msgstr "Menunggu kata-kata Anda"
+
+msgid "Read the description. Does it fit the picture? Tick “It fits”: only the ticked descriptions are added."
+msgstr "Bacalah deskripsinya. Apakah cocok dengan gambar? Centang “Cocok”: hanya deskripsi yang dicentang yang ditambahkan."
+
+msgid "They are made only from the names, nobody has looked at the pictures."
+msgstr "Deskripsi ini dibuat hanya dari nama, belum ada yang melihat gambarnya."
+
+msgid "You can change your mind later: every description you add here stands on the tab “All descriptions”, and there you remove one or all of them."
+msgstr "Anda bisa berubah pikiran nanti: setiap deskripsi yang Anda tambahkan di sini ada di tab “Semua deskripsi”, dan di sana Anda bisa menghapus satu atau semuanya."
+
+msgid "Look at the picture, write or dictate one short sentence and press “Save the description”."
+msgstr "Lihat gambarnya, tulis atau diktekan satu kalimat pendek, lalu tekan “Simpan deskripsi”."
+
+msgid "The name is written in other letters than your site, for example “%s”."
+msgstr "Namanya ditulis dengan huruf yang berbeda dari huruf situs Anda, misalnya “%s”."
+
+msgid "Several pictures have the same name, only the number may differ, for example “%s”."
+msgstr "Beberapa gambar punya nama yang sama, mungkin hanya angkanya yang berbeda, misalnya “%s”."
+
+msgid "The name does not say what is in the picture, for example “%s”."
+msgstr "Namanya tidak menjelaskan isi gambar, misalnya “%s”."
+
+msgid "This site cannot keep these letters of the name “%1$s”: %2$s. Write the description without them."
+msgstr "Situs ini tidak bisa menyimpan huruf atau tanda ini dari nama “%1$s”: %2$s. Tulis deskripsi tanpa huruf atau tanda itu."
+
+msgid "Why the plugin does not offer a description of its own:"
+msgstr "Mengapa plugin tidak menawarkan deskripsinya sendiri:"
+
+msgid "Show the picture bigger"
+msgstr "Tampilkan gambar lebih besar"
+
+msgid "This is the title of an article. Does it fit the picture?"
+msgstr "Ini judul sebuah artikel. Apakah cocok dengan gambar?"
+
+msgid "This description is made from the name of the picture. Does it fit?"
+msgstr "Deskripsi ini dibuat dari nama gambar. Apakah cocok?"
+
+msgid "It fits"
+msgstr "Cocok"
+
+msgid "Open the page of this picture"
+msgstr "Buka halaman gambar ini"
+
+msgid "I will write it myself"
+msgstr "Saya tulis sendiri"
+
+msgid "In the article: %s"
+msgstr "Di artikel: %s"
+
+msgid "On the page: %s"
+msgstr "Di halaman: %s"
+
+msgid "Show more pictures"
+msgstr "Tampilkan gambar lainnya"
+
+msgid "Done: %s picture now has a description."
+msgid_plural "Done: %s pictures now have descriptions."
+msgstr[0] "Selesai: %s gambar sekarang punya deskripsi."
+
+msgid "You have not ticked any picture, so no description was added. Tick “It fits” beside a picture and press the button again."
+msgstr "Anda belum mencentang gambar apa pun, jadi tidak ada deskripsi yang ditambahkan. Centang “Cocok” di samping gambar, lalu tekan tombol itu lagi."
+
+msgid "Your site could not save the changes. The descriptions of the pictures have not changed. Try again."
+msgstr "Situs Anda tidak dapat menyimpan perubahan. Deskripsi gambar tidak berubah. Coba lagi."
+
+msgid "Find a description"
+msgstr "Cari deskripsi"
+
+msgid "Which descriptions to show"
+msgstr "Deskripsi mana yang ditampilkan"
+
+msgid "Nothing is found here. Try only a part of the word, or press “All” above."
+msgstr "Tidak ada yang ditemukan di sini. Coba tulis sebagian kata saja, atau tekan “Semua” di atas."
+
+msgid "Tick %s description"
+msgid_plural "Tick all %s descriptions"
+msgstr[0] "Centang semua deskripsi (%s)"
+
+msgid "%s description ticked"
+msgid_plural "%s descriptions ticked"
+msgstr[0] "%s deskripsi dicentang"
+
+msgid "A description you remove can be brought back at once."
+msgstr "Deskripsi yang Anda hapus bisa langsung dikembalikan."
+
+msgid "Tick the description “{w}”"
+msgstr "Centang deskripsi “{w}”"
+
+msgid "Remove the description"
+msgstr "Hapus deskripsi"
+
+msgid "%s description by a person is not ticked."
+msgid_plural "%s descriptions by a person are not ticked."
+msgstr[0] "%s deskripsi buatan orang tak dicentang"
+
+msgid "There are no such descriptions now. Choose another list above, or first describe the pictures."
+msgstr "Sekarang tidak ada deskripsi seperti itu. Pilih daftar lain di atas, atau deskripsikan dulu gambarnya."
+
+msgid "The description is removed"
+msgstr "Deskripsi sudah dihapus"
+
+msgid "%s description is removed"
+msgid_plural "%s descriptions are removed"
+msgstr[0] "%s deskripsi sudah dihapus"
+
+msgid "%s description is back"
+msgid_plural "%s descriptions are back"
+msgstr[0] "%s deskripsi sudah kembali"
+
+msgid "Where your descriptions stand"
+msgstr "Di mana deskripsi Anda dipakai"
+
+msgid "A description also reaches the pictures that already stand in your articles, old articles too. You do not have to open them."
+msgstr "Deskripsi juga sampai ke gambar yang sudah ada di artikel Anda, termasuk artikel lama. Anda tidak perlu membukanya."
+
+msgid "The text of your articles does not change."
+msgstr "Teks artikel Anda tidak berubah."
+
+msgid "If a person wrote a description of a picture in the article itself, that description stays there."
+msgstr "Jika seseorang menulis deskripsi gambar di artikel itu sendiri, deskripsi itu tetap ada di sana."
+
+msgid "If you switch off the plugin, the descriptions stay in “Media”, but the pictures in the articles written before are without them again."
+msgstr "Jika Anda menonaktifkan plugin, deskripsi tetap ada di “Media”, tetapi gambar di artikel yang ditulis sebelumnya kembali tanpa deskripsi."
+
+msgid "Your site shows readers kept copies of its pages"
+msgstr "Situs Anda menampilkan salinan halaman yang tersimpan kepada pembaca"
+
+msgid "The plugin %s keeps these copies. Until it makes them anew, Google and readers get the old pages, without the new descriptions."
+msgstr "Plugin %s menyimpan salinan ini. Sampai salinan itu dibuat ulang, Google dan pembaca mendapat halaman lama, tanpa deskripsi baru."
+
+msgid "When you have finished with the descriptions, press the button."
+msgstr "Setelah selesai mengurus deskripsi, tekan tombol itu."
+
+msgid "When you have finished with the descriptions, ask the person who runs the site to clear the cache."
+msgstr "Setelah selesai mengurus deskripsi, minta orang yang mengelola situs ini untuk membersihkan cache."
+
+msgid "Asking for new pages…"
+msgstr "Meminta halaman baru…"
+
+msgid "Show the new descriptions on all pages"
+msgstr "Tampilkan deskripsi baru di semua halaman"
+
+msgid "Done: the plugin %s makes every page anew when somebody opens it, with the descriptions."
+msgstr "Selesai: plugin %s akan membuat ulang setiap halaman saat ada yang membukanya, lengkap dengan deskripsinya."
+
+msgid "The plugin %s did not do it. Open its page and press the button that clears the cache there."
+msgstr "Plugin %s tidak melakukannya. Buka halamannya dan tekan tombol pembersih cache di sana."
+
+msgid "We do not know which plugin or hosting keeps these copies, so we cannot make them anew ourselves. When you have finished with the descriptions, clear the cache in the place where it was switched on."
+msgstr "Kami tidak tahu plugin atau hosting mana yang menyimpan salinan ini, jadi kami tidak bisa membuatnya ulang sendiri. Setelah selesai mengurus deskripsi, bersihkan cache di tempat cache itu diaktifkan."
+
+msgid "This site cannot keep these letters: %s. Write the description without them. Your text is still in the field."
+msgstr "Situs ini tidak bisa menyimpan huruf atau tanda ini: %s. Tulis deskripsi tanpa huruf atau tanda itu. Teks Anda masih ada di kolom."
+
+msgid "Now the plugin speaks: %s"
+msgstr "Bahasa plugin sekarang: %s"
+
+msgid "The language has not changed: your site did not save the choice. Press once more."
+msgstr "Bahasa tidak berubah: situs Anda tidak menyimpan pilihan itu. Tekan sekali lagi."
+
+msgid "The language will change as soon as this work is finished."
+msgstr "Bahasa akan berganti begitu pekerjaan ini selesai."
+
+msgid "What you typed here is not saved yet and would be lost. Save it first, or press once more to change the language without it."
+msgstr "Yang Anda ketik di sini belum disimpan dan akan hilang. Simpan dulu, atau tekan sekali lagi untuk mengganti bahasa tanpanya."
+
+msgid "Language of the plugin"
+msgstr "Bahasa plugin"
+
+msgid "In which language should the plugin talk to you?"
+msgstr "Dalam bahasa apa plugin harus berbicara dengan Anda?"
+
+msgid "As in WordPress: %s"
+msgstr "Seperti di WordPress: %s"
+
+msgid "Show in this language"
+msgstr "Tampilkan dalam bahasa ini"
+
+msgid "You have chosen %1$s. This plugin does not speak it yet, so it speaks %2$s."
+msgstr "Anda memilih %1$s. Plugin ini belum menguasainya, jadi memakai %2$s."
+
+msgid "Chosen once, it works in every Newsagent plugin that has this choice. It is only for you: WordPress and other people on the site keep their language."
+msgstr "Cukup pilih sekali: bahasa ini berlaku di setiap plugin Newsagent yang memiliki pilihan ini. Ini hanya untuk Anda: WordPress dan orang lain di situs tetap memakai bahasanya."
+
+msgid "Two copies of the plugin Alt Text are switched on, and only the first copy works. Switch off the second copy."
+msgstr "Dua salinan plugin Alt Text aktif, dan hanya salinan pertama yang berfungsi. Nonaktifkan salinan kedua."
+
+msgid "Finds the pictures without a description, for Google and for blind people. Makes a description out of a clear name; the others you write or dictate on one page. Does not change descriptions a person wrote."
+msgstr "Mencari gambar tanpa deskripsi, demi Google dan tunanetra. Membuat deskripsi dari nama yang jelas; yang lain Anda tulis atau diktekan di satu halaman. Tidak mengubah deskripsi yang ditulis orang."
+
+msgid "Newsagent Alt Text"
+msgstr "Newsagent Alt Text"

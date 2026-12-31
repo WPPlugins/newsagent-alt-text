@@ -1,0 +1,901 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: newsagent-alt-text\n"
+"Language: pt_PT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Parts of this page"
+msgstr "Partes desta página"
+
+msgid "Back"
+msgstr "Voltar"
+
+msgid "Go"
+msgstr "Ir"
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Dictate"
+msgstr "Ditar"
+
+msgid "Stop dictating"
+msgstr "Parar de ditar"
+
+msgid "Listening"
+msgstr "A ouvir"
+
+msgid "Speak: the words appear in the field. Press again to stop."
+msgstr "Fale: as palavras aparecem no campo. Clique novamente para parar."
+
+msgid "The browser turns the voice into text; Chrome, for example, sends the sound to Google. The plugin does not get the sound."
+msgstr "O navegador transforma a voz em texto; o Chrome, por exemplo, envia o som para a Google. O plugin não recebe o som."
+
+msgid "Clear the field"
+msgstr "Limpar o campo"
+
+msgid "The field is empty."
+msgstr "O campo está vazio."
+
+msgid "Bring the text back"
+msgstr "Recuperar o texto"
+
+msgid "Bring back the first request"
+msgstr "Repor o pedido inicial"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Saving…"
+msgstr "A guardar…"
+
+msgid "Saved"
+msgstr "Guardado"
+
+msgid "Saved. What you wrote after that is not saved yet."
+msgstr "Guardado. O que escreveu depois disso ainda não foi guardado."
+
+msgid "Not saved. Your text is still here, try again."
+msgstr "Não foi guardado. O seu texto continua aqui, tente novamente."
+
+msgid "This text is not saved yet."
+msgstr "Este texto ainda não foi guardado."
+
+msgid "The field is full. The words after this did not fit in."
+msgstr "O campo está cheio. As palavras seguintes já não couberam."
+
+msgid "The browser does not let this page use the microphone. Allow it next to the address of the page and press again."
+msgstr "O navegador não deixa esta página usar o microfone. Autorize o microfone junto ao endereço da página e clique novamente."
+
+msgid "The browser could not turn the voice into text."
+msgstr "O navegador não conseguiu transformar a voz em texto."
+
+msgid "This browser cannot turn the voice into text."
+msgstr "Este navegador não consegue transformar a voz em texto."
+
+msgid "In Windows, click in the field, press Win + H and speak."
+msgstr "No Windows, clique no campo, pressione Win + H e fale."
+
+msgid "On a Mac, click in the field, open the Edit menu, choose Start Dictation and speak."
+msgstr "Num Mac, clique no campo, abra o menu Edição, escolha Iniciar ditado e fale."
+
+msgid "You can dictate with the microphone on the keyboard of the phone."
+msgstr "Pode ditar com o microfone do teclado do telefone."
+
+msgid "Collapse"
+msgstr "Recolher"
+
+msgid "Show %1$s more (shown: %2$s of %3$s)"
+msgstr "Mostrar mais %1$s (mostrados: %2$s de %3$s)"
+
+msgid "Not saved yet: what was chosen before still works. Press “%s”."
+msgstr "Ainda não foi guardado: continua a valer a escolha anterior. Clique em «%s»."
+
+msgid "While this page was open, another setting was changed in another tab or by another person. That change stays too."
+msgstr "Enquanto esta página estava aberta, outra definição foi alterada noutro separador ou por outra pessoa. Essa alteração também se mantém."
+
+msgid "Not saved yet. While this page was open, the same setting was changed in another tab or by another person, and that newer choice works now."
+msgstr "Ainda não foi guardado. Enquanto esta página estava aberta, a mesma definição foi alterada noutro separador ou por outra pessoa. Agora vale essa escolha mais recente."
+
+msgid "Your choice is still on this page. Do you want it to take the place of the newer one? Press “%s” again. To keep the newer one, reload the page."
+msgstr "A sua escolha continua nesta página. Quer que ela substitua a mais recente? Carregue outra vez em «%s». Quer manter a mais recente? Recarregue a página."
+
+msgid "Reload the page"
+msgstr "Recarregar a página"
+
+msgid "on your site"
+msgstr "no seu site"
+
+msgid "Done"
+msgstr "Concluído"
+
+msgid "Stopped"
+msgstr "Parado"
+
+msgid "There has been no answer for a while. You can wait longer or reload the page."
+msgstr "Há já algum tempo que não há resposta. Pode esperar mais ou recarregar a página."
+
+msgid "Question %1$s of %2$s"
+msgstr "Pergunta %1$s de %2$s"
+
+msgid "Find in the list"
+msgstr "Procurar na lista"
+
+msgid "Untick all"
+msgstr "Desmarcar tudo"
+
+msgid "Somebody has changed or removed it meanwhile. Reload the page to see how it stands now."
+msgstr "Entretanto, alguém alterou ou removeu isto. Recarregue a página para ver como está agora."
+
+msgid "Not touched"
+msgstr "Sem alterações"
+
+msgid "Not touched, because somebody has changed them meanwhile: %s."
+msgstr "Não foram alteradas, porque entretanto alguém as modificou: %s."
+
+msgid "Not brought back, because something else stands there already: %s."
+msgstr "Não foram recuperadas, porque já lá está outra coisa: %s."
+
+msgid "First tick the rows"
+msgstr "Marque primeiro as linhas"
+
+msgid "Removing…"
+msgstr "A remover…"
+
+msgid "Bring back"
+msgstr "Recuperar"
+
+msgid "Bringing back…"
+msgstr "A recuperar…"
+
+msgid "Nothing is found. Write only a part of the word, or try another word."
+msgstr "Nada foi encontrado. Escreva apenas uma parte da palavra ou experimente outra."
+
+msgid "This list is empty."
+msgstr "Esta lista está vazia."
+
+msgid "Your site did not answer. Reload the page."
+msgstr "O seu site não respondeu. Recarregue a página."
+
+msgid "Removed: %s. Your site stopped answering: press again."
+msgstr "Removidas: %s. O seu site deixou de responder: clique novamente."
+
+msgid "Removed: %s. Your site could not save the rest. Press the button again."
+msgstr "Removidas: %s. O seu site não conseguiu guardar o resto. Clique no botão novamente."
+
+msgid "Brought back: %s. Your site could not save the rest. Press the button again."
+msgstr "Recuperadas: %s. O seu site não conseguiu guardar o resto. Clique no botão novamente."
+
+msgid "Your site could not save this. Press the button again."
+msgstr "O seu site não conseguiu guardar isto. Clique no botão novamente."
+
+msgid "Your site stopped answering. Press the button again."
+msgstr "O seu site deixou de responder. Clique no botão novamente."
+
+msgid "This page has been open so long that your site does not accept its buttons any more. What is done stays done. Reload the page and press again."
+msgstr "Esta página está aberta há tanto tempo que o seu site já não aceita os botões dela. O que já está feito fica feito. Recarregue a página e clique novamente."
+
+msgid "You are signed out of your site, so it did not accept this press. What is done stays done. Sign in again and open this page anew."
+msgstr "A sua sessão no site terminou, por isso o site não aceitou este clique. O que já está feito fica feito. Inicie sessão novamente e volte a abrir esta página."
+
+msgid "Your site stopped answering. Press “Bring back” again."
+msgstr "O seu site deixou de responder. Clique em «Recuperar» novamente."
+
+msgid "Removing: {d} of %s"
+msgstr "A remover: {d} de %s"
+
+msgid "Bringing back: {d} of %s"
+msgstr "A recuperar: {d} de %s"
+
+msgid "Show %s more (shown: {s} of {t})"
+msgstr "Mostrar mais %s (mostrados: {s} de {t})"
+
+msgid "Preparing the list…"
+msgstr "A preparar a lista…"
+
+msgid "One moment…"
+msgstr "Um momento…"
+
+msgid "Opening the list…"
+msgstr "A abrir a lista…"
+
+msgid "Your site did not answer. Check the internet and press again."
+msgstr "O seu site não respondeu. Verifique a Internet e clique novamente."
+
+msgid "Your site did not answer, so we do not know whether this was saved. What you typed is still here. Reload the page and look."
+msgstr "O seu site não respondeu, por isso não sabemos se isto foi guardado. O que escreveu continua aqui. Recarregue a página e veja."
+
+msgid "Preparing the screen…"
+msgstr "A preparar o ecrã…"
+
+msgid "Up"
+msgstr "Para cima"
+
+msgid "Alt Text: picture descriptions"
+msgstr "Alt Text: descrições de imagens"
+
+msgid "Write to the developer"
+msgstr "Escrever ao programador"
+
+msgid "(opens in a new tab)"
+msgstr "(abre num novo separador)"
+
+msgid "The plugin Alt Text is ready."
+msgstr "O plugin Alt Text está pronto."
+
+msgid "In the paid plugin, artificial intelligence looks at the picture itself and describes it."
+msgstr "No plugin pago, a inteligência artificial olha para a própria imagem e descreve-a."
+
+msgid "See what the paid plugin can do"
+msgstr "Ver o que o plugin pago consegue fazer"
+
+msgid "Do not show this line again"
+msgstr "Não mostrar mais esta linha"
+
+msgid "Settings"
+msgstr "Definições"
+
+msgid "Alt Text: settings"
+msgstr "Alt Text: definições"
+
+msgid "You are not allowed to do this. Ask the person who runs the site."
+msgstr "Não tem autorização para fazer isto. Peça à pessoa que gere o site."
+
+msgid "The plugin is working…"
+msgstr "O plugin está a trabalhar…"
+
+msgid "The language of the plugin"
+msgstr "Idioma do plugin"
+
+msgid "Save the settings"
+msgstr "Guardar as definições"
+
+msgid "Descriptions made from the names of the pictures"
+msgstr "Descrições criadas a partir dos nomes das imagens"
+
+msgid "Google understands a picture by its description. The plugin makes such a description from the name of the picture, on your own site, and sends nothing anywhere for it."
+msgstr "O Google compreende uma imagem através da sua descrição. O plugin cria essa descrição a partir do nome da imagem, no seu próprio site, e não envia nada para lado nenhum para isso."
+
+msgid "Pictures without a description"
+msgstr "Imagens sem descrição"
+
+msgid "New pictures"
+msgstr "Imagens novas"
+
+msgid "Make a description for new pictures by itself"
+msgstr "O plugin cria sozinho a descrição das imagens novas"
+
+msgid "A description that a picture already has does not change."
+msgstr "A descrição que uma imagem já tem não muda."
+
+msgid "Button on the page of a picture"
+msgstr "Botão na página de uma imagem"
+
+msgid "Show the button “Make a description from the picture name”"
+msgstr "Mostrar o botão «Criar uma descrição a partir do nome da imagem»"
+
+msgid "The button is switched on now. It stands on the page where one picture is edited, under the field for the description. The small window of “Media” does not have this button."
+msgstr "O botão está agora ativado. Fica na página onde se edita uma imagem, por baixo do campo da descrição. A janela pequena de «Multimédia» não tem este botão."
+
+msgid "The button is switched off now. The list of pictures without a description works without this button."
+msgstr "O botão está agora desativado. A lista de imagens sem descrição funciona sem este botão."
+
+msgid "See this button on the page of your newest picture"
+msgstr "Ver este botão na página da sua imagem mais recente"
+
+msgid "If you delete the plugin"
+msgstr "Se apagar o plugin"
+
+msgid "Also delete the settings of the plugin and its lists of the descriptions it made"
+msgstr "Apagar também as definições do plugin e as listas das descrições que ele criou"
+
+msgid "All descriptions of your pictures in “Media”"
+msgstr "Todas as descrições das suas imagens em «Multimédia»"
+
+msgid "The settings of the plugin"
+msgstr "As definições do plugin"
+
+msgid "The lists of the descriptions the plugin made and you removed"
+msgstr "As listas das descrições que o plugin criou e que você removeu"
+
+msgid "Descriptions of the pictures in the articles written before: they stay only in “Media”"
+msgstr "As descrições das imagens nos artigos escritos antes: ficam apenas em «Multimédia»"
+
+msgid "Install the plugin again, and everything is in its place. We advise you to leave it so."
+msgstr "Instale o plugin novamente e tudo estará no seu lugar. Aconselhamos a deixar assim."
+
+msgid "The lists of the descriptions the plugin made and you removed: you can no longer bring those back"
+msgstr "As listas das descrições que o plugin criou e que você removeu: já não as poderá recuperar"
+
+msgid "Will stay"
+msgstr "Vai ficar"
+
+msgid "Will go"
+msgstr "Vai desaparecer"
+
+msgid "The settings are saved."
+msgstr "As definições foram guardadas."
+
+msgid "Your site could not save the change. What was chosen before still works. Press “Save the settings” again."
+msgstr "O seu site não conseguiu guardar a alteração. Continua a valer a escolha anterior. Clique em «Guardar as definições» novamente."
+
+msgid "This function is switched on now. You upload a picture, and the plugin makes a description from its name, if the name says what is in the picture. If you upload the picture into an article, it gets the description when you publish or update the article. A picture waits for you in the list of pictures without a description if its name is only the title of the article, has a number that may only count the pictures, or is in other letters than your site."
+msgstr "Esta função está agora ativada. Quando carrega uma imagem, o plugin cria uma descrição a partir do nome, se o nome disser o que está na imagem. Se carregar a imagem num artigo, ela recebe a descrição quando publicar ou atualizar o artigo. Uma imagem fica à sua espera na lista de imagens sem descrição se o nome for apenas o título do artigo, tiver um número que talvez só conte as imagens, ou estiver escrito com letras diferentes das do seu site."
+
+msgid "This function is switched off now: the plugin does not make descriptions for new pictures."
+msgstr "Esta função está agora desativada: o plugin não cria descrições para as imagens novas."
+
+msgid "Make a description from the picture name"
+msgstr "Criar uma descrição a partir do nome da imagem"
+
+msgid "The plugin is making a description…"
+msgstr "O plugin está a criar uma descrição…"
+
+msgid "The plugin has made a description. Read it. If the description fits the picture, press “Update” on this page: without this the description is not saved."
+msgstr "O plugin criou uma descrição. Leia-a. Se a descrição corresponder à imagem, clique em «Atualizar» nesta página: sem isso, a descrição não é guardada."
+
+msgid "This picture already has a description. The plugin does not change it."
+msgstr "Esta imagem já tem uma descrição. O plugin não a altera."
+
+msgid "While the plugin was making a description, you began to write your own. Your description stays."
+msgstr "Enquanto o plugin criava uma descrição, começou a escrever a sua. A sua descrição mantém-se."
+
+msgid "Your site did not answer, and the plugin could not make a description. Try again."
+msgstr "O seu site não respondeu e o plugin não conseguiu criar uma descrição. Tente novamente."
+
+msgid "This button is switched off in the settings of the plugin Alt Text."
+msgstr "Este botão está desativado nas definições do plugin Alt Text."
+
+msgid "There is no such picture on the site."
+msgstr "Essa imagem não existe no site."
+
+msgid "The name of the picture has letters this site cannot keep: %s. Write the description yourself, without these letters."
+msgstr "O nome da imagem tem caracteres que este site não consegue guardar: %s. Escreva a descrição pessoalmente, sem esses caracteres."
+
+msgid "The name of the picture is written in other letters than your site, so it tells your readers nothing. Write the description yourself: one short sentence about what is in the picture."
+msgstr "O nome da imagem está escrito com letras diferentes das do seu site, por isso não diz nada aos seus leitores. Escreva a descrição pessoalmente: uma frase curta sobre o que está na imagem."
+
+msgid "Several pictures on your site have the same name, only the number may differ. It does not say what is in this very picture. Write the description yourself: one short sentence about what is in the picture."
+msgstr "Há várias imagens no seu site com o mesmo nome, podendo só o número ser diferente. O nome não diz o que está nesta imagem em concreto. Escreva a descrição pessoalmente: uma frase curta sobre o que está na imagem."
+
+msgid "The name of the picture does not say what is in it. Write the description yourself: one short sentence about what is in the picture."
+msgstr "O nome da imagem não diz o que está nela. Escreva a descrição pessoalmente: uma frase curta sobre o que está na imagem."
+
+msgid "the AI"
+msgstr "a IA"
+
+msgid "All"
+msgstr "Todas"
+
+msgid "Yours"
+msgstr "Suas"
+
+msgid "From names"
+msgstr "Dos nomes"
+
+msgid "By the AI"
+msgstr "Pela IA"
+
+msgid "Removed"
+msgstr "Removidas"
+
+msgid "the plugin, from the name of the picture"
+msgstr "o plugin, a partir do nome da imagem"
+
+msgid "you"
+msgstr "você"
+
+msgid "a person: %s"
+msgstr "uma pessoa: %s"
+
+msgid "a person"
+msgstr "uma pessoa"
+
+msgid "a person or another plugin"
+msgstr "uma pessoa ou outro plugin"
+
+msgid "All descriptions (%s)"
+msgstr "Todas as descrições (%s)"
+
+msgid "What is in the picture?"
+msgstr "O que está na imagem?"
+
+msgid "Save the description"
+msgstr "Guardar a descrição"
+
+msgid "Close without saving"
+msgstr "Fechar sem guardar"
+
+msgid "The field is empty. Write what is in the picture."
+msgstr "O campo está vazio. Escreva o que está na imagem."
+
+msgid "While you were writing, somebody else changed this description. You see the other text above the field, and your text is still in the field. If you press “Save the description”, your text replaces the other one."
+msgstr "Enquanto escrevia, outra pessoa alterou esta descrição. O outro texto aparece por cima do campo e o seu texto continua no campo. Se clicar em «Guardar a descrição», o seu texto substitui o outro."
+
+msgid "Your site could not save the description. Your text is still in the field: press “Save the description” again."
+msgstr "O seu site não conseguiu guardar a descrição. O seu texto continua no campo: clique em «Guardar a descrição» novamente."
+
+msgid "All descriptions of your pictures:"
+msgstr "Todas as descrições das suas imagens:"
+
+msgid "Here is every picture that has a description, whoever wrote it. Beside each one you see who. You can find a description, change it, remove it and bring it back."
+msgstr "Aqui estão todas as imagens que têm descrição, seja quem for que a tenha escrito. Ao lado de cada uma vê quem foi. Pode procurar uma descrição, alterá-la, removê-la e recuperá-la."
+
+msgid "The button that ticks all does not tick descriptions a person wrote. To remove such a description, tick it yourself or open “Yours”."
+msgstr "O botão que marca todas não marca as descrições escritas por uma pessoa. Para remover uma dessas, marque-a à mão ou abra «Suas»."
+
+msgid "Change"
+msgstr "Alterar"
+
+msgid "Description"
+msgstr "Descrição"
+
+msgid "Who wrote it"
+msgstr "Quem a escreveu"
+
+msgid "Picture"
+msgstr "Imagem"
+
+msgid "Where it stands"
+msgstr "Onde está"
+
+msgid "The picture “%s” has no description now."
+msgstr "A imagem «%s» está agora sem descrição."
+
+msgid "A person has written another description of this picture, so it stays: “%s”."
+msgstr "Uma pessoa escreveu outra descrição para esta imagem, por isso ela fica: «%s»."
+
+msgid "The plugin does not have the old words of this picture any more. Write a new description."
+msgstr "O plugin já não tem o texto antigo desta imagem. Escreva uma descrição nova."
+
+msgid "For example: two gold rings on a wooden table"
+msgstr "Por exemplo: duas alianças de ouro numa mesa de madeira"
+
+msgid "Change the description"
+msgstr "Alterar a descrição"
+
+msgid "Put it back as it was"
+msgstr "Repor como estava"
+
+msgid "It is as it was: this picture has no description."
+msgstr "Está como antes: esta imagem não tem descrição."
+
+msgid "Saved: this picture has a description now."
+msgstr "Guardado: esta imagem já tem uma descrição."
+
+msgid "Your site could not save the change. What is done stays done: press the button again, and the rest follows."
+msgstr "O seu site não conseguiu guardar a alteração. O que já está feito fica feito: clique no botão novamente e o resto segue."
+
+msgid "Pictures ticked: %s"
+msgstr "Imagens marcadas: %s"
+
+msgid "Untick all pictures"
+msgstr "Desmarcar todas as imagens"
+
+msgid "Add descriptions to the ticked pictures"
+msgstr "Adicionar descrições às imagens marcadas"
+
+msgid "Nothing is ticked yet: tick “It fits”."
+msgstr "Ainda não marcou nada: marque «Corresponde»."
+
+msgid "Adding: %1$s of %2$s"
+msgstr "A adicionar: %1$s de %2$s"
+
+msgid "Removing: %1$s of %2$s"
+msgstr "A remover: %1$s de %2$s"
+
+msgid "Bringing back: %1$s of %2$s"
+msgstr "A recuperar: %1$s de %2$s"
+
+msgid "Not touched, because somebody has described them meanwhile: %s."
+msgstr "Não foram alteradas, porque entretanto uma pessoa as descreveu: %s."
+
+msgid "Not described, because they are no longer on the site or their name has changed: %s."
+msgstr "Não foram descritas, porque já não estão no site ou o nome mudou: %s."
+
+msgid "While you were looking at this page, the number of pictures without a description changed. Nothing was added. Look at the new number and press the button again."
+msgstr "Enquanto via esta página, o número de imagens sem descrição mudou. Nada foi adicionado. Veja o novo número e clique no botão novamente."
+
+msgid "Descriptions removed: %s"
+msgstr "Descrições removidas: %s"
+
+msgid "Not removed, because a person has changed them: %s."
+msgstr "Não foram removidas, porque uma pessoa as alterou: %s."
+
+msgid "Descriptions brought back: %s"
+msgstr "Descrições recuperadas: %s"
+
+msgid "Do not close this page."
+msgstr "Não feche esta página."
+
+msgid "Descriptions added: %s"
+msgstr "Descrições adicionadas: %s"
+
+msgid "Your site could not do it: the description still stands on the picture. Press the button again."
+msgstr "O seu site não conseguiu fazer isto: a descrição continua na imagem. Clique no botão novamente."
+
+msgid "Show these descriptions"
+msgstr "Mostrar estas descrições"
+
+msgid "Every picture of this list has a description now."
+msgstr "Todas as imagens desta lista já têm descrição."
+
+msgid "Find a picture"
+msgstr "Procurar uma imagem"
+
+msgid "For example: apples"
+msgstr "Por exemplo: maçãs"
+
+msgid "Nothing is found. Try only a part of the word."
+msgstr "Nada foi encontrado. Experimente só uma parte da palavra."
+
+msgid "While you were writing, the plugin added a description of its own. You see it above the field, and your text is still in the field. If you press “Save the description”, your text replaces it."
+msgstr "Enquanto escrevia, o plugin adicionou uma descrição própria. Ela aparece por cima do campo e o seu texto continua no campo. Se clicar em «Guardar a descrição», o seu texto substitui-a."
+
+msgid "Your site could not save the descriptions. The descriptions already added stay. Press the button again: the plugin goes on with the rest."
+msgstr "O seu site não conseguiu guardar as descrições. As descrições já adicionadas ficam. Clique no botão novamente: o plugin continua com o resto."
+
+msgid "Your site did not answer. The descriptions already added stay. Press the button again: the plugin goes on with the rest."
+msgstr "O seu site não respondeu. As descrições já adicionadas ficam. Clique no botão novamente: o plugin continua com o resto."
+
+msgid "Your site stopped answering. What is done stays done: press the button again, and the rest follows."
+msgstr "O seu site deixou de responder. O que já está feito fica feito: clique no botão novamente e o resto segue."
+
+msgid "Descriptions not added: %s"
+msgstr "Descrições não adicionadas: %s"
+
+msgid "Nothing is saved yet. The sign “<” stands right before a letter, and a browser takes that for code. Put a space after “<” and press “Save the description” again."
+msgstr "Ainda não foi guardado nada. O sinal «<» está mesmo antes de uma letra, e o navegador toma isso por código. Ponha um espaço depois de «<» e clique em «Guardar a descrição» novamente."
+
+msgid "This will take about %s minute."
+msgid_plural "This will take about %s minutes."
+msgstr[0] "Isto vai demorar cerca de %s minuto."
+msgstr[1] "Isto vai demorar cerca de %s minutos."
+
+msgid "About %s minute is left."
+msgid_plural "About %s minutes are left."
+msgstr[0] "Falta cerca de %s minuto."
+msgstr[1] "Faltam cerca de %s minutos."
+
+msgid "Add a description to %s picture"
+msgid_plural "Add descriptions to %s pictures"
+msgstr[0] "Adicionar uma descrição a %s imagem"
+msgstr[1] "Adicionar descrições a %s imagens"
+
+msgid "Tick %s picture"
+msgid_plural "Tick all %s pictures"
+msgstr[0] "Marcar %s imagem"
+msgstr[1] "Marcar todas as %s imagens"
+
+msgid "picture: the plugin proposes a description made from its name"
+msgid_plural "pictures: the plugin proposes descriptions made from their names"
+msgstr[0] "imagem: o plugin propõe uma descrição criada a partir do nome"
+msgstr[1] "imagens: o plugin propõe descrições criadas a partir dos nomes"
+
+msgid "%s picture: check the description"
+msgid_plural "%s pictures: check the descriptions"
+msgstr[0] "%s imagem: verifique a descrição"
+msgstr[1] "%s imagens: verifique as descrições"
+
+msgid "No such pictures are left"
+msgstr "Já não há imagens destas"
+
+msgid "%s picture: describe it yourself"
+msgid_plural "%s pictures: describe them yourself"
+msgstr[0] "%s imagem: descreva-a pessoalmente"
+msgstr[1] "%s imagens: descreva-as pessoalmente"
+
+msgid "%s description is ready"
+msgid_plural "%s descriptions are ready"
+msgstr[0] "%s descrição está pronta"
+msgstr[1] "%s descrições estão prontas"
+
+msgid "There is no description yet"
+msgstr "Ainda não há descrições"
+
+msgid "picture is waiting for your description"
+msgid_plural "pictures are waiting for your description"
+msgstr[0] "imagem está à espera da sua descrição"
+msgstr[1] "imagens estão à espera da sua descrição"
+
+msgid "Put it back as it was: remove %s description"
+msgid_plural "Put it back as it was: remove %s descriptions"
+msgstr[0] "Repor como estava: remover %s descrição"
+msgstr[1] "Repor como estava: remover %s descrições"
+
+msgid "Bring back %s description"
+msgid_plural "Bring back %s descriptions"
+msgstr[0] "Recuperar %s descrição"
+msgstr[1] "Recuperar %s descrições"
+
+msgid "Remove the ticked %s description"
+msgid_plural "Remove the ticked %s descriptions"
+msgstr[0] "Remover %s descrição marcada"
+msgstr[1] "Remover %s descrições marcadas"
+
+msgid "All descriptions"
+msgstr "Todas as descrições"
+
+msgid "Let your pictures bring readers from Google"
+msgstr "Faça com que as suas imagens tragam leitores do Google"
+
+msgid "Describe the pictures yourself, without AI"
+msgstr "Descreva as imagens pessoalmente, sem IA"
+
+msgid "Descriptions from the names of the pictures, without AI"
+msgstr "Descrições a partir dos nomes das imagens, sem IA"
+
+msgid "The names of your pictures do not say what is in them, so the best description is yours. Write or dictate one short sentence about each picture. The plugin puts it into “Media” and into the articles where this picture stands. This costs nothing."
+msgstr "Os nomes das suas imagens não dizem o que está nelas, por isso a melhor descrição é a sua. Escreva ou dite uma frase curta sobre cada imagem. O plugin coloca-a em «Multimédia» e nos artigos onde essa imagem está. Isto não custa nada."
+
+msgid "The plugin does not look at the picture itself, but at its name. If a picture is called “Gold ring”, the plugin makes a description out of it. A name like “IMG_2045” says nothing, so it is better that you describe such a picture. This costs nothing, and nothing is sent anywhere."
+msgstr "O plugin não olha para a imagem em si, mas para o nome dela. Se uma imagem se chamar «Anel de ouro», o plugin cria uma descrição a partir disso. Um nome como «IMG_2045» não diz nada, por isso é melhor ser você a descrever essa imagem. Isto não custa nada e nada é enviado para lado nenhum."
+
+msgid "Every picture you may change has a description"
+msgstr "Todas as imagens que pode alterar têm descrição"
+
+msgid "Every picture on your site has a description"
+msgstr "Todas as imagens do seu site têm descrição"
+
+msgid "There are no pictures on your site yet"
+msgstr "Ainda não há imagens no seu site"
+
+msgid "There is nothing to do now. When you upload a new picture, open this page again."
+msgstr "Agora não há nada a fazer. Quando carregar uma imagem nova, abra esta página outra vez."
+
+msgid "Pictures of other people"
+msgstr "Imagens de outras pessoas"
+
+msgid "The plugin makes descriptions for new pictures by itself, from their names. You can switch this off in the settings."
+msgstr "O plugin cria sozinho as descrições das imagens novas, a partir dos nomes delas. Pode desativar isto nas definições."
+
+msgid "The plugin can also make descriptions for new pictures by itself, from their names. You switch this on in the settings."
+msgstr "O plugin também pode criar sozinho as descrições das imagens novas, a partir dos nomes delas. Isto ativa-se nas definições."
+
+msgid "Open the settings of the plugin"
+msgstr "Abrir as definições do plugin"
+
+msgid "What you get"
+msgstr "O que vai obter"
+
+msgid "New readers from Google."
+msgstr "Novos leitores vindos do Google."
+
+msgid "Google understands your pictures better and can show them in its search."
+msgstr "O Google compreende melhor as suas imagens e pode mostrá-las na pesquisa."
+
+msgid "Blind people can use your site too."
+msgstr "As pessoas cegas também podem usar o seu site."
+
+msgid "Their program reads the description of a picture aloud."
+msgstr "O programa que usam lê em voz alta a descrição de uma imagem."
+
+msgid "How it works"
+msgstr "Como funciona"
+
+msgid "You write or dictate one short sentence about a picture, for example “Two gold rings on a wooden table”."
+msgstr "Escreve ou dita uma frase curta sobre uma imagem, por exemplo «Duas alianças de ouro numa mesa de madeira»."
+
+msgid "The plugin makes a short description of a picture from its name, for example “Two gold rings on a wooden table”."
+msgstr "O plugin cria uma descrição curta de uma imagem a partir do nome, por exemplo «Duas alianças de ouro numa mesa de madeira»."
+
+msgid "You only check it."
+msgstr "Só precisa de a verificar."
+
+msgid "On the page itself the description is not seen."
+msgstr "Na própria página, a descrição não se vê."
+
+msgid "Descriptions a person wrote do not change."
+msgstr "As descrições escritas por uma pessoa não mudam."
+
+msgid "%s picture without a description was uploaded by another person, and you may not change it. An editor or an administrator of the site can describe it."
+msgid_plural "%s pictures without a description were uploaded by other people, and you may not change them. An editor or an administrator of the site can describe them."
+msgstr[0] "%s imagem sem descrição foi carregada por outra pessoa e não a pode alterar. Um editor ou administrador do site pode descrevê-la."
+msgstr[1] "%s imagens sem descrição foram carregadas por outras pessoas e não as pode alterar. Um editor ou administrador do site pode descrevê-las."
+
+msgid "The plugin understood the name"
+msgstr "O plugin compreendeu o nome"
+
+msgid "Waiting for your words"
+msgstr "À espera das suas palavras"
+
+msgid "Read the description. Does it fit the picture? Tick “It fits”: only the ticked descriptions are added."
+msgstr "Leia a descrição. Corresponde à imagem? Marque «Corresponde»: só as descrições marcadas são adicionadas."
+
+msgid "They are made only from the names, nobody has looked at the pictures."
+msgstr "Foram criadas apenas a partir dos nomes, ninguém olhou para as imagens."
+
+msgid "You can change your mind later: every description you add here stands on the tab “All descriptions”, and there you remove one or all of them."
+msgstr "Pode mudar de ideias mais tarde: cada descrição que adicionar aqui fica no separador «Todas as descrições», e lá pode remover uma ou todas."
+
+msgid "Look at the picture, write or dictate one short sentence and press “Save the description”."
+msgstr "Olhe para a imagem, escreva ou dite uma frase curta e clique em «Guardar a descrição»."
+
+msgid "The name is written in other letters than your site, for example “%s”."
+msgstr "O nome está escrito com letras diferentes das do seu site, por exemplo «%s»."
+
+msgid "Several pictures have the same name, only the number may differ, for example “%s”."
+msgstr "Várias imagens têm o mesmo nome, podendo só o número ser diferente, por exemplo «%s»."
+
+msgid "The name does not say what is in the picture, for example “%s”."
+msgstr "O nome não diz o que está na imagem, por exemplo «%s»."
+
+msgid "This site cannot keep these letters of the name “%1$s”: %2$s. Write the description without them."
+msgstr "Este site não consegue guardar estes caracteres do nome «%1$s»: %2$s. Escreva a descrição sem eles."
+
+msgid "Why the plugin does not offer a description of its own:"
+msgstr "Porque é que o plugin não propõe nenhuma descrição para estas imagens:"
+
+msgid "Show the picture bigger"
+msgstr "Mostrar a imagem maior"
+
+msgid "This is the title of an article. Does it fit the picture?"
+msgstr "Este é o título de um artigo. Corresponde à imagem?"
+
+msgid "This description is made from the name of the picture. Does it fit?"
+msgstr "Esta descrição foi criada a partir do nome da imagem. Corresponde?"
+
+msgid "It fits"
+msgstr "Corresponde"
+
+msgid "Open the page of this picture"
+msgstr "Abrir a página desta imagem"
+
+msgid "I will write it myself"
+msgstr "Vou ser eu a escrever"
+
+msgid "In the article: %s"
+msgstr "No artigo: %s"
+
+msgid "On the page: %s"
+msgstr "Na página: %s"
+
+msgid "Show more pictures"
+msgstr "Mostrar mais imagens"
+
+msgid "Done: %s picture now has a description."
+msgid_plural "Done: %s pictures now have descriptions."
+msgstr[0] "Pronto: %s imagem já tem uma descrição."
+msgstr[1] "Pronto: %s imagens já têm descrições."
+
+msgid "You have not ticked any picture, so no description was added. Tick “It fits” beside a picture and press the button again."
+msgstr "Não marcou nenhuma imagem, por isso nenhuma descrição foi adicionada. Marque «Corresponde» junto a uma imagem e clique no botão novamente."
+
+msgid "Your site could not save the changes. The descriptions of the pictures have not changed. Try again."
+msgstr "O seu site não conseguiu guardar as alterações. As descrições das imagens não mudaram. Tente novamente."
+
+msgid "Find a description"
+msgstr "Procurar uma descrição"
+
+msgid "Which descriptions to show"
+msgstr "Que descrições mostrar"
+
+msgid "Nothing is found here. Try only a part of the word, or press “All” above."
+msgstr "Nada foi encontrado aqui. Experimente só uma parte da palavra ou clique em «Todas» em cima."
+
+msgid "Tick %s description"
+msgid_plural "Tick all %s descriptions"
+msgstr[0] "Marcar %s descrição"
+msgstr[1] "Marcar todas as %s descrições"
+
+msgid "%s description ticked"
+msgid_plural "%s descriptions ticked"
+msgstr[0] "%s descrição marcada"
+msgstr[1] "%s descrições marcadas"
+
+msgid "A description you remove can be brought back at once."
+msgstr "Uma descrição removida pode ser recuperada logo a seguir."
+
+msgid "Tick the description “{w}”"
+msgstr "Marcar a descrição «{w}»"
+
+msgid "Remove the description"
+msgstr "Remover a descrição"
+
+msgid "%s description by a person is not ticked."
+msgid_plural "%s descriptions by a person are not ticked."
+msgstr[0] "%s descrição humana não marcada"
+msgstr[1] "%s descrições humanas não marcadas"
+
+msgid "There are no such descriptions now. Choose another list above, or first describe the pictures."
+msgstr "Agora não há descrições destas. Escolha outra lista acima ou descreva primeiro as imagens."
+
+msgid "The description is removed"
+msgstr "A descrição foi removida"
+
+msgid "%s description is removed"
+msgid_plural "%s descriptions are removed"
+msgstr[0] "%s descrição foi removida"
+msgstr[1] "%s descrições foram removidas"
+
+msgid "%s description is back"
+msgid_plural "%s descriptions are back"
+msgstr[0] "%s descrição está de volta"
+msgstr[1] "%s descrições estão de volta"
+
+msgid "Where your descriptions stand"
+msgstr "Onde estão as suas descrições"
+
+msgid "A description also reaches the pictures that already stand in your articles, old articles too. You do not have to open them."
+msgstr "A descrição também chega às imagens que já estão nos seus artigos, incluindo os antigos. Não precisa de os abrir."
+
+msgid "The text of your articles does not change."
+msgstr "O texto dos seus artigos não muda."
+
+msgid "If a person wrote a description of a picture in the article itself, that description stays there."
+msgstr "Se uma pessoa escreveu a descrição de uma imagem no próprio artigo, essa descrição fica lá."
+
+msgid "If you switch off the plugin, the descriptions stay in “Media”, but the pictures in the articles written before are without them again."
+msgstr "Se desativar o plugin, as descrições ficam em «Multimédia», mas as imagens nos artigos escritos antes voltam a ficar sem elas."
+
+msgid "Your site shows readers kept copies of its pages"
+msgstr "O seu site mostra aos leitores cópias guardadas das páginas"
+
+msgid "The plugin %s keeps these copies. Until it makes them anew, Google and readers get the old pages, without the new descriptions."
+msgstr "Estas cópias são guardadas pelo plugin %s. Enquanto ele não as criar de novo, o Google e os leitores recebem as páginas antigas, sem as novas descrições."
+
+msgid "When you have finished with the descriptions, press the button."
+msgstr "Quando terminar as descrições, clique no botão."
+
+msgid "When you have finished with the descriptions, ask the person who runs the site to clear the cache."
+msgstr "Quando terminar as descrições, peça à pessoa que gere o site para limpar a cache."
+
+msgid "Asking for new pages…"
+msgstr "A pedir páginas novas…"
+
+msgid "Show the new descriptions on all pages"
+msgstr "Mostrar as novas descrições em todas as páginas"
+
+msgid "Done: the plugin %s makes every page anew when somebody opens it, with the descriptions."
+msgstr "Pronto: o plugin %s cria cada página de novo quando alguém a abrir, já com as descrições."
+
+msgid "The plugin %s did not do it. Open its page and press the button that clears the cache there."
+msgstr "O plugin %s não fez isso. Abra a página dele e clique no botão que limpa a cache."
+
+msgid "We do not know which plugin or hosting keeps these copies, so we cannot make them anew ourselves. When you have finished with the descriptions, clear the cache in the place where it was switched on."
+msgstr "Não sabemos que plugin ou alojamento guarda estas cópias, por isso não as podemos criar de novo. Quando terminar as descrições, limpe a cache no sítio onde foi ativada."
+
+msgid "This site cannot keep these letters: %s. Write the description without them. Your text is still in the field."
+msgstr "Este site não consegue guardar estes caracteres: %s. Escreva a descrição sem eles. O seu texto continua no campo."
+
+msgid "Now the plugin speaks: %s"
+msgstr "Agora o idioma do plugin é: %s"
+
+msgid "The language has not changed: your site did not save the choice. Press once more."
+msgstr "O idioma não mudou: o seu site não guardou a escolha. Prima outra vez."
+
+msgid "The language will change as soon as this work is finished."
+msgstr "O idioma mudará assim que este trabalho terminar."
+
+msgid "What you typed here is not saved yet and would be lost. Save it first, or press once more to change the language without it."
+msgstr "O que escreveu aqui ainda não está guardado e perder-se-ia. Guarde primeiro ou prima outra vez para mudar o idioma sem isso."
+
+msgid "Language of the plugin"
+msgstr "Idioma do plugin"
+
+msgid "In which language should the plugin talk to you?"
+msgstr "Em que idioma o plugin deve falar consigo?"
+
+msgid "As in WordPress: %s"
+msgstr "Como no WordPress: %s"
+
+msgid "Show in this language"
+msgstr "Mostrar neste idioma"
+
+msgid "You have chosen %1$s. This plugin does not speak it yet, so it speaks %2$s."
+msgstr "Escolheu %1$s. Este plugin ainda não o fala, por isso fala %2$s."
+
+msgid "Chosen once, it works in every Newsagent plugin that has this choice. It is only for you: WordPress and other people on the site keep their language."
+msgstr "Basta escolher uma vez: este idioma estará em cada plugin Newsagent que tenha esta opção. É só para si: o WordPress e as outras pessoas do site mantêm o seu idioma."
+
+msgid "Two copies of the plugin Alt Text are switched on, and only the first copy works. Switch off the second copy."
+msgstr "Estão ativadas duas cópias do plugin Alt Text e só a primeira funciona. Desative a segunda cópia."
+
+msgid "Finds the pictures without a description, for Google and for blind people. Makes a description out of a clear name; the others you write or dictate on one page. Does not change descriptions a person wrote."
+msgstr "Encontra as imagens sem descrição, para o Google e para as pessoas cegas. Cria uma descrição a partir de um nome claro; as outras escreve ou dita numa só página. Não altera as descrições escritas por uma pessoa."
+
+msgid "Newsagent Alt Text"
+msgstr "Newsagent Alt Text"

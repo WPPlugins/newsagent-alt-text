@@ -1,0 +1,882 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: newsagent-alt-text\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Parts of this page"
+msgstr "本页的各部分"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Go"
+msgstr "前往"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Dictate"
+msgstr "语音输入"
+
+msgid "Stop dictating"
+msgstr "停止语音输入"
+
+msgid "Listening"
+msgstr "正在聆听"
+
+msgid "Speak: the words appear in the field. Press again to stop."
+msgstr "请说话：您说的话会出现在输入框中。再按一次即可停止。"
+
+msgid "The browser turns the voice into text; Chrome, for example, sends the sound to Google. The plugin does not get the sound."
+msgstr "浏览器负责把语音转换成文字；例如，Chrome 会把声音发送给 Google。插件不会收到声音。"
+
+msgid "Clear the field"
+msgstr "清空输入框"
+
+msgid "The field is empty."
+msgstr "输入框是空的。"
+
+msgid "Bring the text back"
+msgstr "恢复文字"
+
+msgid "Bring back the first request"
+msgstr "恢复最初的请求"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Saving…"
+msgstr "正在保存…"
+
+msgid "Saved"
+msgstr "已保存"
+
+msgid "Saved. What you wrote after that is not saved yet."
+msgstr "已保存。您在此之后写的内容还没有保存。"
+
+msgid "Not saved. Your text is still here, try again."
+msgstr "未保存。您的文字还在这里，请再试一次。"
+
+msgid "This text is not saved yet."
+msgstr "这段文字还没有保存。"
+
+msgid "The field is full. The words after this did not fit in."
+msgstr "输入框已满。后面的话没能放进去。"
+
+msgid "The browser does not let this page use the microphone. Allow it next to the address of the page and press again."
+msgstr "浏览器不允许本页面使用麦克风。请在页面地址旁边允许使用麦克风，然后再按一次。"
+
+msgid "The browser could not turn the voice into text."
+msgstr "浏览器未能把语音转换成文字。"
+
+msgid "This browser cannot turn the voice into text."
+msgstr "此浏览器无法把语音转换成文字。"
+
+msgid "In Windows, click in the field, press Win + H and speak."
+msgstr "在 Windows 中，点击输入框，按 Win + H，然后说话。"
+
+msgid "On a Mac, click in the field, open the Edit menu, choose Start Dictation and speak."
+msgstr "在 Mac 上，点击输入框，打开“编辑”菜单，选择“开始听写”，然后说话。"
+
+msgid "You can dictate with the microphone on the keyboard of the phone."
+msgstr "您可以用手机键盘上的麦克风进行语音输入。"
+
+msgid "Collapse"
+msgstr "收起"
+
+msgid "Show %1$s more (shown: %2$s of %3$s)"
+msgstr "再显示 %1$s 条（已显示 %2$s / %3$s）"
+
+msgid "Not saved yet: what was chosen before still works. Press “%s”."
+msgstr "尚未保存：目前仍按之前的选择运行。请按“%s”。"
+
+msgid "While this page was open, another setting was changed in another tab or by another person. That change stays too."
+msgstr "在此页面打开期间，另一项设置在其他标签页中或被其他人更改了。那项更改也已保留。"
+
+msgid "Not saved yet. While this page was open, the same setting was changed in another tab or by another person, and that newer choice works now."
+msgstr "尚未保存。在此页面打开期间，同一项设置在其他标签页中或被其他人更改了。目前生效的是那个较新的选择。"
+
+msgid "Your choice is still on this page. Do you want it to take the place of the newer one? Press “%s” again. To keep the newer one, reload the page."
+msgstr "您的选择仍在此页面上。要用它取代较新的选择吗？请再次点击“%s”。要保留较新的选择，请重新加载页面。"
+
+msgid "Reload the page"
+msgstr "重新加载页面"
+
+msgid "on your site"
+msgstr "在您的网站上"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Stopped"
+msgstr "已停止"
+
+msgid "There has been no answer for a while. You can wait longer or reload the page."
+msgstr "已经有一段时间没有收到回应了。您可以再等一会儿，或者重新加载页面。"
+
+msgid "Question %1$s of %2$s"
+msgstr "第 %1$s 个问题，共 %2$s 个"
+
+msgid "Find in the list"
+msgstr "在列表中查找"
+
+msgid "Untick all"
+msgstr "全部取消勾选"
+
+msgid "Somebody has changed or removed it meanwhile. Reload the page to see how it stands now."
+msgstr "在此期间有人修改或移除了它。请重新加载页面，查看现在的状态。"
+
+msgid "Not touched"
+msgstr "未改动"
+
+msgid "Not touched, because somebody has changed them meanwhile: %s."
+msgstr "未改动，因为在此期间有人修改了它们：%s。"
+
+msgid "Not brought back, because something else stands there already: %s."
+msgstr "未恢复，因为那里已经有别的内容：%s。"
+
+msgid "First tick the rows"
+msgstr "请先勾选行"
+
+msgid "Removing…"
+msgstr "正在移除…"
+
+msgid "Bring back"
+msgstr "恢复"
+
+msgid "Bringing back…"
+msgstr "正在恢复…"
+
+msgid "Nothing is found. Write only a part of the word, or try another word."
+msgstr "没有找到。请只输入词的一部分，或换一个词试试。"
+
+msgid "This list is empty."
+msgstr "此列表为空。"
+
+msgid "Your site did not answer. Reload the page."
+msgstr "您的网站没有回应。请重新加载页面。"
+
+msgid "Removed: %s. Your site stopped answering: press again."
+msgstr "已移除：%s。您的网站停止回应了：请再按一次。"
+
+msgid "Removed: %s. Your site could not save the rest. Press the button again."
+msgstr "已移除：%s。您的网站未能保存其余部分。请再按一次按钮。"
+
+msgid "Brought back: %s. Your site could not save the rest. Press the button again."
+msgstr "已恢复：%s。您的网站未能保存其余部分。请再按一次按钮。"
+
+msgid "Your site could not save this. Press the button again."
+msgstr "您的网站未能保存这项更改。请再按一次按钮。"
+
+msgid "Your site stopped answering. Press the button again."
+msgstr "您的网站停止响应。请再按一次按钮。"
+
+msgid "This page has been open so long that your site does not accept its buttons any more. What is done stays done. Reload the page and press again."
+msgstr "这个页面打开得太久了，您的网站已经不再接受页面上的按钮操作。已完成的部分保持不变。请重新加载页面，然后再按一次。"
+
+msgid "You are signed out of your site, so it did not accept this press. What is done stays done. Sign in again and open this page anew."
+msgstr "您已退出自己的网站，所以网站没有接受这次按键操作。已完成的部分保持不变。请重新登录，并重新打开这个页面。"
+
+msgid "Your site stopped answering. Press “Bring back” again."
+msgstr "您的网站停止回应了。请再按一次“恢复”。"
+
+msgid "Removing: {d} of %s"
+msgstr "正在移除：{d} / %s"
+
+msgid "Bringing back: {d} of %s"
+msgstr "正在恢复：{d} / %s"
+
+msgid "Show %s more (shown: {s} of {t})"
+msgstr "再显示 %s 条（已显示 {s} / {t}）"
+
+msgid "Preparing the list…"
+msgstr "正在准备列表…"
+
+msgid "One moment…"
+msgstr "请稍候…"
+
+msgid "Opening the list…"
+msgstr "正在打开列表…"
+
+msgid "Your site did not answer. Check the internet and press again."
+msgstr "您的网站没有回应。请检查网络，然后再按一次。"
+
+msgid "Your site did not answer, so we do not know whether this was saved. What you typed is still here. Reload the page and look."
+msgstr "您的网站没有回应，因此无法确定内容是否已保存。您输入的内容还在这里。请重新加载页面查看。"
+
+msgid "Preparing the screen…"
+msgstr "正在准备界面…"
+
+msgid "Up"
+msgstr "回到顶部"
+
+msgid "Alt Text: picture descriptions"
+msgstr "Alt Text：图片描述"
+
+msgid "Write to the developer"
+msgstr "联系开发者"
+
+msgid "(opens in a new tab)"
+msgstr "（在新标签页中打开）"
+
+msgid "The plugin Alt Text is ready."
+msgstr "Alt Text 插件已准备就绪。"
+
+msgid "In the paid plugin, artificial intelligence looks at the picture itself and describes it."
+msgstr "在付费插件中，人工智能会直接查看图片本身并进行描述。"
+
+msgid "See what the paid plugin can do"
+msgstr "看看付费插件能做什么"
+
+msgid "Do not show this line again"
+msgstr "不再显示这一行"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Alt Text: settings"
+msgstr "Alt Text：设置"
+
+msgid "You are not allowed to do this. Ask the person who runs the site."
+msgstr "您没有权限这样做。请找管理网站的人帮忙。"
+
+msgid "The plugin is working…"
+msgstr "插件正在处理…"
+
+msgid "The language of the plugin"
+msgstr "插件语言"
+
+msgid "Save the settings"
+msgstr "保存设置"
+
+msgid "Descriptions made from the names of the pictures"
+msgstr "根据图片名称生成的描述"
+
+msgid "Google understands a picture by its description. The plugin makes such a description from the name of the picture, on your own site, and sends nothing anywhere for it."
+msgstr "Google 通过图片的描述来理解图片。插件直接在您自己的网站上根据图片名称生成这样的描述，不会为此向任何地方发送任何内容。"
+
+msgid "Pictures without a description"
+msgstr "没有描述的图片"
+
+msgid "New pictures"
+msgstr "新图片"
+
+msgid "Make a description for new pictures by itself"
+msgstr "让插件自动为新图片生成描述"
+
+msgid "A description that a picture already has does not change."
+msgstr "图片已有的描述不会改变。"
+
+msgid "Button on the page of a picture"
+msgstr "图片页面上的按钮"
+
+msgid "Show the button “Make a description from the picture name”"
+msgstr "显示“根据图片名称生成描述”按钮"
+
+msgid "The button is switched on now. It stands on the page where one picture is edited, under the field for the description. The small window of “Media” does not have this button."
+msgstr "按钮现在已开启。它位于编辑单张图片的页面上，在描述字段下方。“媒体”的小窗口里没有这个按钮。"
+
+msgid "The button is switched off now. The list of pictures without a description works without this button."
+msgstr "按钮现在已关闭。没有这个按钮，没有描述的图片列表也照样能用。"
+
+msgid "See this button on the page of your newest picture"
+msgstr "到您最新图片的页面查看此按钮"
+
+msgid "If you delete the plugin"
+msgstr "如果您删除这个插件"
+
+msgid "Also delete the settings of the plugin and its lists of the descriptions it made"
+msgstr "同时删除插件的设置，以及它生成的描述列表"
+
+msgid "All descriptions of your pictures in “Media”"
+msgstr "“媒体”中您所有图片的描述"
+
+msgid "The settings of the plugin"
+msgstr "插件的设置"
+
+msgid "The lists of the descriptions the plugin made and you removed"
+msgstr "由插件生成、又被您移除的描述列表"
+
+msgid "Descriptions of the pictures in the articles written before: they stay only in “Media”"
+msgstr "以前写好的文章中的图片描述：这些描述只保留在“媒体”中"
+
+msgid "Install the plugin again, and everything is in its place. We advise you to leave it so."
+msgstr "重新安装插件后，一切都会回到原处。我们建议您就这样保留。"
+
+msgid "The lists of the descriptions the plugin made and you removed: you can no longer bring those back"
+msgstr "由插件生成、又被您移除的描述列表：这些移除的描述将无法再恢复"
+
+msgid "Will stay"
+msgstr "将保留"
+
+msgid "Will go"
+msgstr "将删除"
+
+msgid "The settings are saved."
+msgstr "设置已保存。"
+
+msgid "Your site could not save the change. What was chosen before still works. Press “Save the settings” again."
+msgstr "您的网站未能保存此更改。目前仍按之前的选择运行。请再按一次“保存设置”。"
+
+msgid "This function is switched on now. You upload a picture, and the plugin makes a description from its name, if the name says what is in the picture. If you upload the picture into an article, it gets the description when you publish or update the article. A picture waits for you in the list of pictures without a description if its name is only the title of the article, has a number that may only count the pictures, or is in other letters than your site."
+msgstr "此功能现在已开启。您上传图片后，如果图片名称说明了图片里有什么，插件就会根据名称生成描述。如果您把图片上传到文章中，它会在您发布或更新文章时获得描述。如果图片名称只是文章的标题、带有可能只是给图片编号的数字，或使用的文字与您网站不同，图片会在没有描述的图片列表中等您处理。"
+
+msgid "This function is switched off now: the plugin does not make descriptions for new pictures."
+msgstr "此功能现在已关闭：插件不会为新图片生成描述。"
+
+msgid "Make a description from the picture name"
+msgstr "根据图片名称生成描述"
+
+msgid "The plugin is making a description…"
+msgstr "插件正在生成描述…"
+
+msgid "The plugin has made a description. Read it. If the description fits the picture, press “Update” on this page: without this the description is not saved."
+msgstr "插件已生成描述。请读一读。如果描述与图片相符，请在本页面按“更新”：否则描述不会保存。"
+
+msgid "This picture already has a description. The plugin does not change it."
+msgstr "这张图片已经有描述。插件不会改动它。"
+
+msgid "While the plugin was making a description, you began to write your own. Your description stays."
+msgstr "插件生成描述期间，您开始自己写描述了。您写的描述保持不变。"
+
+msgid "Your site did not answer, and the plugin could not make a description. Try again."
+msgstr "您的网站没有回应，插件未能生成描述。请再试一次。"
+
+msgid "This button is switched off in the settings of the plugin Alt Text."
+msgstr "此按钮已在 Alt Text 插件的设置中关闭。"
+
+msgid "There is no such picture on the site."
+msgstr "网站上没有这张图片。"
+
+msgid "The name of the picture has letters this site cannot keep: %s. Write the description yourself, without these letters."
+msgstr "图片名称中含有本网站无法保存的字符：%s。请自己写描述，不要使用这些字符。"
+
+msgid "The name of the picture is written in other letters than your site, so it tells your readers nothing. Write the description yourself: one short sentence about what is in the picture."
+msgstr "图片名称使用的文字与您网站不同，读者从中看不出任何信息。请自己写描述：用一句简短的话说明图片里有什么。"
+
+msgid "Several pictures on your site have the same name, only the number may differ. It does not say what is in this very picture. Write the description yourself: one short sentence about what is in the picture."
+msgstr "您网站上有几张图片名称相同，可能只有编号不同。名称没有说明这一张图片里到底有什么。请自己写描述：用一句简短的话说明图片里有什么。"
+
+msgid "The name of the picture does not say what is in it. Write the description yourself: one short sentence about what is in the picture."
+msgstr "图片名称没有说明图片里有什么。请自己写描述：用一句简短的话说明图片里有什么。"
+
+msgid "the AI"
+msgstr "人工智能"
+
+msgid "All"
+msgstr "全部"
+
+msgid "Yours"
+msgstr "您的"
+
+msgid "From names"
+msgstr "来自名称"
+
+msgid "By the AI"
+msgstr "AI 写的"
+
+msgid "Removed"
+msgstr "已移除"
+
+msgid "the plugin, from the name of the picture"
+msgstr "插件（根据图片名称）"
+
+msgid "you"
+msgstr "您"
+
+msgid "a person: %s"
+msgstr "用户：%s"
+
+msgid "a person"
+msgstr "某人"
+
+msgid "a person or another plugin"
+msgstr "某人或其他插件"
+
+msgid "All descriptions (%s)"
+msgstr "所有描述（%s）"
+
+msgid "What is in the picture?"
+msgstr "图片里是什么？"
+
+msgid "Save the description"
+msgstr "保存描述"
+
+msgid "Close without saving"
+msgstr "不保存，直接关闭"
+
+msgid "The field is empty. Write what is in the picture."
+msgstr "输入框是空的。请写下图片里有什么。"
+
+msgid "While you were writing, somebody else changed this description. You see the other text above the field, and your text is still in the field. If you press “Save the description”, your text replaces the other one."
+msgstr "您写的时候，另有他人修改了这条描述。那段文字显示在输入框上方，您的文字仍在输入框中。如果您按“保存描述”，您的文字将替换那段文字。"
+
+msgid "Your site could not save the description. Your text is still in the field: press “Save the description” again."
+msgstr "您的网站未能保存描述。您的文字仍在输入框中：请再按一次“保存描述”。"
+
+msgid "All descriptions of your pictures:"
+msgstr "您所有图片的描述："
+
+msgid "Here is every picture that has a description, whoever wrote it. Beside each one you see who. You can find a description, change it, remove it and bring it back."
+msgstr "这里是所有带描述的图片，不论是谁写的。每张图片旁边都能看到是谁写的。您可以查找、修改、移除和恢复描述。"
+
+msgid "The button that ticks all does not tick descriptions a person wrote. To remove such a description, tick it yourself or open “Yours”."
+msgstr "“全部勾选”的按钮不会勾选由人写的描述。要移除这类描述，请自己勾选，或打开“您的”。"
+
+msgid "Change"
+msgstr "修改"
+
+msgid "Description"
+msgstr "描述"
+
+msgid "Who wrote it"
+msgstr "作者"
+
+msgid "Picture"
+msgstr "图片"
+
+msgid "Where it stands"
+msgstr "所在位置"
+
+msgid "The picture “%s” has no description now."
+msgstr "图片“%s”现在没有描述了。"
+
+msgid "A person has written another description of this picture, so it stays: “%s”."
+msgstr "有人为这张图片写了另一条描述，因此予以保留：“%s”。"
+
+msgid "The plugin does not have the old words of this picture any more. Write a new description."
+msgstr "插件已经没有这张图片原来的描述了。请写一条新的描述。"
+
+msgid "For example: two gold rings on a wooden table"
+msgstr "例如：木桌上的两枚金戒指"
+
+msgid "Change the description"
+msgstr "修改描述"
+
+msgid "Put it back as it was"
+msgstr "恢复原样"
+
+msgid "It is as it was: this picture has no description."
+msgstr "已恢复原样：这张图片没有描述。"
+
+msgid "Saved: this picture has a description now."
+msgstr "已保存：这张图片现在有描述了。"
+
+msgid "Your site could not save the change. What is done stays done: press the button again, and the rest follows."
+msgstr "您的网站未能保存这项更改。已完成的部分保持不变：请再按一次按钮，剩下的会接着完成。"
+
+msgid "Pictures ticked: %s"
+msgstr "已勾选图片：%s"
+
+msgid "Untick all pictures"
+msgstr "取消勾选所有图片"
+
+msgid "Add descriptions to the ticked pictures"
+msgstr "为勾选的图片添加描述"
+
+msgid "Nothing is ticked yet: tick “It fits”."
+msgstr "还没有勾选任何内容：请勾选“相符”。"
+
+msgid "Adding: %1$s of %2$s"
+msgstr "正在添加：%1$s / %2$s"
+
+msgid "Removing: %1$s of %2$s"
+msgstr "正在移除：%1$s / %2$s"
+
+msgid "Bringing back: %1$s of %2$s"
+msgstr "正在恢复：%1$s / %2$s"
+
+msgid "Not touched, because somebody has described them meanwhile: %s."
+msgstr "未改动，因为在此期间有人为它们写了描述：%s。"
+
+msgid "Not described, because they are no longer on the site or their name has changed: %s."
+msgstr "未添加描述，因为这些图片已不在网站上，或名称已更改：%s。"
+
+msgid "While you were looking at this page, the number of pictures without a description changed. Nothing was added. Look at the new number and press the button again."
+msgstr "在您查看此页面期间，没有描述的图片数量发生了变化。没有添加任何内容。请查看新的数字，然后再按一次按钮。"
+
+msgid "Descriptions removed: %s"
+msgstr "已移除描述：%s"
+
+msgid "Not removed, because a person has changed them: %s."
+msgstr "未移除，因为有人修改了它们：%s。"
+
+msgid "Descriptions brought back: %s"
+msgstr "已恢复描述：%s"
+
+msgid "Do not close this page."
+msgstr "请勿关闭本页面。"
+
+msgid "Descriptions added: %s"
+msgstr "已添加描述：%s"
+
+msgid "Your site could not do it: the description still stands on the picture. Press the button again."
+msgstr "您的网站未能完成此操作：描述仍在图片上。请再按一次按钮。"
+
+msgid "Show these descriptions"
+msgstr "显示这些描述"
+
+msgid "Every picture of this list has a description now."
+msgstr "此列表中的每张图片现在都有描述了。"
+
+msgid "Find a picture"
+msgstr "查找图片"
+
+msgid "For example: apples"
+msgstr "例如：苹果"
+
+msgid "Nothing is found. Try only a part of the word."
+msgstr "没有找到。请只输入词的一部分试试。"
+
+msgid "While you were writing, the plugin added a description of its own. You see it above the field, and your text is still in the field. If you press “Save the description”, your text replaces it."
+msgstr "您写的时候，插件添加了它自己的描述。该描述显示在输入框上方，您的文字仍在输入框中。如果您按“保存描述”，您的文字将替换它。"
+
+msgid "Your site could not save the descriptions. The descriptions already added stay. Press the button again: the plugin goes on with the rest."
+msgstr "您的网站未能保存描述。已经添加的描述会保留。请再按一次按钮：插件会继续处理剩下的部分。"
+
+msgid "Your site did not answer. The descriptions already added stay. Press the button again: the plugin goes on with the rest."
+msgstr "您的网站没有回应。已经添加的描述会保留。请再按一次按钮：插件会继续处理剩下的图片。"
+
+msgid "Your site stopped answering. What is done stays done: press the button again, and the rest follows."
+msgstr "您的网站停止回应了。已完成的部分保持不变：请再按一次按钮，剩下的会接着完成。"
+
+msgid "Descriptions not added: %s"
+msgstr "未添加的描述：%s"
+
+msgid "Nothing is saved yet. The sign “<” stands right before a letter, and a browser takes that for code. Put a space after “<” and press “Save the description” again."
+msgstr "还没有保存任何内容。符号“<”紧挨着一个字母，浏览器会把它当成代码。请在“<”后面加一个空格，再按一次“保存描述”。"
+
+msgid "This will take about %s minute."
+msgid_plural "This will take about %s minutes."
+msgstr[0] "这大约需要 %s 分钟。"
+
+msgid "About %s minute is left."
+msgid_plural "About %s minutes are left."
+msgstr[0] "大约还剩 %s 分钟。"
+
+msgid "Add a description to %s picture"
+msgid_plural "Add descriptions to %s pictures"
+msgstr[0] "为 %s 张图片添加描述"
+
+msgid "Tick %s picture"
+msgid_plural "Tick all %s pictures"
+msgstr[0] "勾选全部 %s 张图片"
+
+msgid "picture: the plugin proposes a description made from its name"
+msgid_plural "pictures: the plugin proposes descriptions made from their names"
+msgstr[0] "张图片：插件根据图片名称提供描述建议"
+
+msgid "%s picture: check the description"
+msgid_plural "%s pictures: check the descriptions"
+msgstr[0] "%s 张图片：请检查描述"
+
+msgid "No such pictures are left"
+msgstr "没有这样的图片了"
+
+msgid "%s picture: describe it yourself"
+msgid_plural "%s pictures: describe them yourself"
+msgstr[0] "%s 张图片：请自己描述"
+
+msgid "%s description is ready"
+msgid_plural "%s descriptions are ready"
+msgstr[0] "%s 条描述已准备好"
+
+msgid "There is no description yet"
+msgstr "还没有描述"
+
+msgid "picture is waiting for your description"
+msgid_plural "pictures are waiting for your description"
+msgstr[0] "张图片在等您写描述"
+
+msgid "Put it back as it was: remove %s description"
+msgid_plural "Put it back as it was: remove %s descriptions"
+msgstr[0] "恢复原样：移除 %s 条描述"
+
+msgid "Bring back %s description"
+msgid_plural "Bring back %s descriptions"
+msgstr[0] "恢复 %s 条描述"
+
+msgid "Remove the ticked %s description"
+msgid_plural "Remove the ticked %s descriptions"
+msgstr[0] "移除勾选的 %s 条描述"
+
+msgid "All descriptions"
+msgstr "所有描述"
+
+msgid "Let your pictures bring readers from Google"
+msgstr "让您的图片从 Google 带来读者"
+
+msgid "Describe the pictures yourself, without AI"
+msgstr "不用 AI，自己描述图片"
+
+msgid "Descriptions from the names of the pictures, without AI"
+msgstr "根据图片名称生成描述，不用 AI"
+
+msgid "The names of your pictures do not say what is in them, so the best description is yours. Write or dictate one short sentence about each picture. The plugin puts it into “Media” and into the articles where this picture stands. This costs nothing."
+msgstr "从您的图片名称看不出图片里有什么，所以最好的描述由您来写。为每张图片写一句简短的话，或者用语音说出来。插件会把它放进“媒体”，也放进使用了这张图片的文章里。完全免费。"
+
+msgid "The plugin does not look at the picture itself, but at its name. If a picture is called “Gold ring”, the plugin makes a description out of it. A name like “IMG_2045” says nothing, so it is better that you describe such a picture. This costs nothing, and nothing is sent anywhere."
+msgstr "插件看的不是图片本身，而是图片名称。如果图片名叫“金戒指”，插件就据此生成描述。而“IMG_2045”这样的名称什么也说明不了，所以这类图片最好由您来描述。完全免费，也不会向任何地方发送任何内容。"
+
+msgid "Every picture you may change has a description"
+msgstr "您有权修改的每张图片都有描述了"
+
+msgid "Every picture on your site has a description"
+msgstr "您网站上的每张图片都有描述"
+
+msgid "There are no pictures on your site yet"
+msgstr "您的网站上还没有图片"
+
+msgid "There is nothing to do now. When you upload a new picture, open this page again."
+msgstr "现在不需要做任何事。上传新图片后，请再次打开此页面。"
+
+msgid "Pictures of other people"
+msgstr "其他人的图片"
+
+msgid "The plugin makes descriptions for new pictures by itself, from their names. You can switch this off in the settings."
+msgstr "插件会根据新图片的名称自动为它们生成描述。您可以在设置中关闭此功能。"
+
+msgid "The plugin can also make descriptions for new pictures by itself, from their names. You switch this on in the settings."
+msgstr "插件也可以根据新图片的名称自动为它们生成描述。您可以在设置中开启此功能。"
+
+msgid "Open the settings of the plugin"
+msgstr "打开插件设置"
+
+msgid "What you get"
+msgstr "您能得到什么"
+
+msgid "New readers from Google."
+msgstr "来自 Google 的新读者。"
+
+msgid "Google understands your pictures better and can show them in its search."
+msgstr "Google 能更好地理解您的图片，并可以在搜索结果中展示它们。"
+
+msgid "Blind people can use your site too."
+msgstr "盲人也能使用您的网站。"
+
+msgid "Their program reads the description of a picture aloud."
+msgstr "他们使用的程序会朗读图片的描述。"
+
+msgid "How it works"
+msgstr "使用方法"
+
+msgid "You write or dictate one short sentence about a picture, for example “Two gold rings on a wooden table”."
+msgstr "您为图片写一句简短的话，或者用语音说出来，例如“木桌上的两枚金戒指”。"
+
+msgid "The plugin makes a short description of a picture from its name, for example “Two gold rings on a wooden table”."
+msgstr "插件根据图片名称生成简短的描述，例如“木桌上的两枚金戒指”。"
+
+msgid "You only check it."
+msgstr "您只需检查一下。"
+
+msgid "On the page itself the description is not seen."
+msgstr "页面上看不到这段描述。"
+
+msgid "Descriptions a person wrote do not change."
+msgstr "由人写的描述不会改变。"
+
+msgid "%s picture without a description was uploaded by another person, and you may not change it. An editor or an administrator of the site can describe it."
+msgid_plural "%s pictures without a description were uploaded by other people, and you may not change them. An editor or an administrator of the site can describe them."
+msgstr[0] "有 %s 张没有描述的图片是别人上传的，您无权修改。网站的编辑或管理员可以为它们添加描述。"
+
+msgid "The plugin understood the name"
+msgstr "插件看懂了名称"
+
+msgid "Waiting for your words"
+msgstr "等您来写"
+
+msgid "Read the description. Does it fit the picture? Tick “It fits”: only the ticked descriptions are added."
+msgstr "请阅读描述。它和图片相符吗？请勾选“相符”：只有勾选过的描述才会添加到网站上。"
+
+msgid "They are made only from the names, nobody has looked at the pictures."
+msgstr "这些描述只是根据名称生成的，没有人看过图片本身。"
+
+msgid "You can change your mind later: every description you add here stands on the tab “All descriptions”, and there you remove one or all of them."
+msgstr "以后随时可以改主意：您在这里添加的每条描述都会列在“所有描述”标签页中，可以在那里移除其中一条或全部。"
+
+msgid "Look at the picture, write or dictate one short sentence and press “Save the description”."
+msgstr "看看图片，写一句简短的话或用语音说出来，然后按“保存描述”。"
+
+msgid "The name is written in other letters than your site, for example “%s”."
+msgstr "名称使用的文字与您网站不同，例如“%s”。"
+
+msgid "Several pictures have the same name, only the number may differ, for example “%s”."
+msgstr "有几张图片名称相同，可能只有编号不同，例如“%s”。"
+
+msgid "The name does not say what is in the picture, for example “%s”."
+msgstr "名称没有说明图片里有什么，例如“%s”。"
+
+msgid "This site cannot keep these letters of the name “%1$s”: %2$s. Write the description without them."
+msgstr "本网站无法保存名称“%1$s”中的这些字符：%2$s。写描述时请不要使用它们。"
+
+msgid "Why the plugin does not offer a description of its own:"
+msgstr "插件为什么不为它们提供描述建议："
+
+msgid "Show the picture bigger"
+msgstr "放大查看图片"
+
+msgid "This is the title of an article. Does it fit the picture?"
+msgstr "这是一篇文章的标题。它和图片相符吗？"
+
+msgid "This description is made from the name of the picture. Does it fit?"
+msgstr "这条描述是根据图片名称生成的。它相符吗？"
+
+msgid "It fits"
+msgstr "相符"
+
+msgid "Open the page of this picture"
+msgstr "打开这张图片的页面"
+
+msgid "I will write it myself"
+msgstr "我自己写"
+
+msgid "In the article: %s"
+msgstr "在文章中：%s"
+
+msgid "On the page: %s"
+msgstr "在页面上：%s"
+
+msgid "Show more pictures"
+msgstr "显示更多图片"
+
+msgid "Done: %s picture now has a description."
+msgid_plural "Done: %s pictures now have descriptions."
+msgstr[0] "完成：%s 张图片现在有描述了。"
+
+msgid "You have not ticked any picture, so no description was added. Tick “It fits” beside a picture and press the button again."
+msgstr "您没有勾选任何图片，因此没有添加任何描述。请勾选图片旁边的“相符”，然后再按一次按钮。"
+
+msgid "Your site could not save the changes. The descriptions of the pictures have not changed. Try again."
+msgstr "您的网站未能保存更改。图片的描述没有变化。请再试一次。"
+
+msgid "Find a description"
+msgstr "查找描述"
+
+msgid "Which descriptions to show"
+msgstr "要显示哪些描述"
+
+msgid "Nothing is found here. Try only a part of the word, or press “All” above."
+msgstr "这里没有找到任何内容。请只输入词的一部分试试，或按上方的“全部”。"
+
+msgid "Tick %s description"
+msgid_plural "Tick all %s descriptions"
+msgstr[0] "勾选全部 %s 条描述"
+
+msgid "%s description ticked"
+msgid_plural "%s descriptions ticked"
+msgstr[0] "已勾选 %s 条描述"
+
+msgid "A description you remove can be brought back at once."
+msgstr "移除的描述可以立即恢复。"
+
+msgid "Tick the description “{w}”"
+msgstr "勾选描述“{w}”"
+
+msgid "Remove the description"
+msgstr "移除描述"
+
+msgid "%s description by a person is not ticked."
+msgid_plural "%s descriptions by a person are not ticked."
+msgstr[0] "%s 条人写的描述未勾选"
+
+msgid "There are no such descriptions now. Choose another list above, or first describe the pictures."
+msgstr "现在没有这样的描述。请在上方选择另一个列表，或先为图片添加描述。"
+
+msgid "The description is removed"
+msgstr "描述已移除"
+
+msgid "%s description is removed"
+msgid_plural "%s descriptions are removed"
+msgstr[0] "已移除 %s 条描述"
+
+msgid "%s description is back"
+msgid_plural "%s descriptions are back"
+msgstr[0] "%s 条描述已恢复"
+
+msgid "Where your descriptions stand"
+msgstr "您的描述用在哪里"
+
+msgid "A description also reaches the pictures that already stand in your articles, old articles too. You do not have to open them."
+msgstr "描述也会应用到文章中已有的图片上，旧文章也一样。您不需要打开这些文章。"
+
+msgid "The text of your articles does not change."
+msgstr "您文章的文字不会改变。"
+
+msgid "If a person wrote a description of a picture in the article itself, that description stays there."
+msgstr "如果有人在文章里为图片写了描述，那条描述会保留在文章中。"
+
+msgid "If you switch off the plugin, the descriptions stay in “Media”, but the pictures in the articles written before are without them again."
+msgstr "如果停用插件，描述仍保留在“媒体”中，但以前写好的文章里的图片会重新变成没有描述。"
+
+msgid "Your site shows readers kept copies of its pages"
+msgstr "您的网站向读者展示的是保存下来的页面副本"
+
+msgid "The plugin %s keeps these copies. Until it makes them anew, Google and readers get the old pages, without the new descriptions."
+msgstr "这些副本由 %s 插件保存。在它重新生成之前，Google 和读者看到的都是旧页面，没有新的描述。"
+
+msgid "When you have finished with the descriptions, press the button."
+msgstr "描述处理完后，请按此按钮。"
+
+msgid "When you have finished with the descriptions, ask the person who runs the site to clear the cache."
+msgstr "描述处理完后，请让管理网站的人清除缓存。"
+
+msgid "Asking for new pages…"
+msgstr "正在请求新页面…"
+
+msgid "Show the new descriptions on all pages"
+msgstr "在所有页面上显示新描述"
+
+msgid "Done: the plugin %s makes every page anew when somebody opens it, with the descriptions."
+msgstr "完成：有人打开页面时，%s 插件会重新生成该页面，并带上描述。"
+
+msgid "The plugin %s did not do it. Open its page and press the button that clears the cache there."
+msgstr "%s 插件没有完成此操作。请打开它的页面，按那里清除缓存的按钮。"
+
+msgid "We do not know which plugin or hosting keeps these copies, so we cannot make them anew ourselves. When you have finished with the descriptions, clear the cache in the place where it was switched on."
+msgstr "我们不知道是哪个插件或主机服务保存了这些副本，因此无法自行重新生成。描述处理完后，请在开启缓存的地方清除缓存。"
+
+msgid "This site cannot keep these letters: %s. Write the description without them. Your text is still in the field."
+msgstr "本网站无法保存这些字符：%s。写描述时请不要使用它们。您的文字仍在输入框中。"
+
+msgid "Now the plugin speaks: %s"
+msgstr "现在插件的语言是：%s"
+
+msgid "The language has not changed: your site did not save the choice. Press once more."
+msgstr "语言没有改变：您的网站没有保存这一选择。请再按一次。"
+
+msgid "The language will change as soon as this work is finished."
+msgstr "这项工作完成后，语言会立即切换。"
+
+msgid "What you typed here is not saved yet and would be lost. Save it first, or press once more to change the language without it."
+msgstr "您在这里输入的内容尚未保存，会丢失。请先保存，或再按一次，不保存直接切换语言。"
+
+msgid "Language of the plugin"
+msgstr "插件语言"
+
+msgid "In which language should the plugin talk to you?"
+msgstr "您希望插件用哪种语言显示？"
+
+msgid "As in WordPress: %s"
+msgstr "与 WordPress 相同：%s"
+
+msgid "Show in this language"
+msgstr "用这种语言显示"
+
+msgid "You have chosen %1$s. This plugin does not speak it yet, so it speaks %2$s."
+msgstr "您选择了%1$s。此插件尚不支持该语言，因此使用%2$s。"
+
+msgid "Chosen once, it works in every Newsagent plugin that has this choice. It is only for you: WordPress and other people on the site keep their language."
+msgstr "只需选择一次，所有提供此选项的 Newsagent 插件都会使用这种语言。它只对您有效：WordPress 和网站上的其他人保持各自的语言。"
+
+msgid "Two copies of the plugin Alt Text are switched on, and only the first copy works. Switch off the second copy."
+msgstr "启用了两个 Alt Text 插件副本，只有第一个在工作。请停用第二个副本。"
+
+msgid "Finds the pictures without a description, for Google and for blind people. Makes a description out of a clear name; the others you write or dictate on one page. Does not change descriptions a person wrote."
+msgstr "找出没有描述的图片，方便 Google 和盲人理解。名称清楚的图片会自动生成描述；其余的由您在一个页面上书写或语音输入。不会改动人写的描述。"
+
+msgid "Newsagent Alt Text"
+msgstr "Newsagent Alt Text"
